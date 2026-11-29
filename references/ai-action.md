@@ -1,5 +1,30 @@
 # AI Action References
 
+## Added 2026-11-29 — 2 new source-linked references
+
+### She Challenged the Wrong Woman — Ai Master
+
+- Category: ai-action
+- Original watch / source: https://www.youtube.com/watch?v=VkuoAJM8j8Y
+- Date/type: 2026-08-10；上传者称 Seedance 2.5；模型未独立验证
+- Action design / study: 都市双人AI动作实验；对照角色表情、身体运动和动作连续性。
+- Camera / editing: 作者声称电影化运镜；实际镜头、质量及播放状态尚未独立验证，作为候选测试素材。
+- AI-video takeaway: 同一角色图、动作约束下比较全景与动态机位。
+- Tags: AI,Seedance,urban
+- Full prompt and provenance: [2026-11-29 curated batch](runs/2026-11-29.md)
+
+### 纯粹玩转AI视频 — 仓库近身格斗
+
+- Category: ai-action
+- Original watch / source: https://www.douyin.com/video/7712752941606811547
+- Date/type: 2026-11-27 15:40；抖音创作者标注AI武侠；具体模型未知
+- Action design / study: 封闭仓库多人冲突；重点研究短促动作节奏与主角可辨识度（据上传者说明）。
+- Camera / editing: 建议选择连续全身片段检查仓库空间及多人位置；实际剪辑未验证。
+- AI-video takeaway: 保持动作全速、固定背景参照、避免角色跳变；新发布候选，画质待看片确认。
+- Tags: AI,warehouse,ensemble
+- Full prompt and provenance: [2026-11-29 curated batch](runs/2026-11-29.md)
+
+
 ## Added 2026-11-28 — 3 new source-linked references
 
 ### White-Haired Swordsman vs Desert Demon — Hesdof
