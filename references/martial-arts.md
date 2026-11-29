@@ -1,5 +1,19 @@
 # Martial Arts / Performance References
 
+## Added 2026-11-29 — 1 new source-linked references
+
+### Ebrar Sena Celik — Traditional Barehands Taolu
+
+- Category: martial-arts
+- Original watch / source: https://euwushu.tv/videos/ebrar-sena-celik-traditional-barehands-taolu
+- Date/type: 2026-02-05；1:52；徒手套路
+- Action design / study: 单人传统套路，适合分离身体重心、姿态轮廓和动作收势。
+- Camera / editing: 优先选全身可见段落；具体镜头未逐帧核验。
+- AI-video takeaway: 先做无剪辑人体运动基准。
+- Tags: taolu,solo,full-body
+- Full prompt and provenance: [2026-11-29 curated batch](runs/2026-11-29.md)
+
+
 ## Added 2026-11-28 — 2 new source-linked references
 
 ### 阮俊强 — 武林风邳州金腰带精英赛 60kg 决赛
