@@ -1,5 +1,20 @@
 # Anime Action References
 
+## Added 2026-11-29 — 1 new source-linked references
+
+### Mob Psycho 100 II — Final Battle (Mob vs Toichiro)
+
+- Category: anime
+- Original watch / source: https://www.youtube.com/watch?v=tNGZCZXgKRc
+- Official animation commentary: https://www.crunchyroll.com/th/news/features/2022/12/29/feature-the-10-best-animation-moments-of-mob-psycho-100
+- Date/type: 2019-04-01；Crunchyroll官方第13集片段
+- Action design / study: 情绪与超能力强度同步升级，碰撞动作与视觉效果形成节奏。
+- Camera / editing: 参考官方动画评论中的动态构图及冲击表现；具体镜头待逐帧确认。
+- AI-video takeaway: 特效随动作与情绪递增，保持角色剪影和空间方位。
+- Tags: anime,psychic,impact-frames
+- Full prompt and provenance: [2026-11-29 curated batch](runs/2026-11-29.md)
+
+
 ## Added 2026-11-28 — 1 new source-linked references
 
 ### The God of High School — Jin Mori vs Han Daewi Side-by-Side
