@@ -1,5 +1,30 @@
 # Stunt & Choreography References
 
+## Added 2026-11-29 — 2 new source-linked references
+
+### Lasko — Season 2 PreViz, Stunt- and Fighttests
+
+- Category: stunt-choreography
+- Original watch / source: https://vimeo.com/126813108
+- Date/type: 经典德国武术电视剧动作预演；编舞人员 Ulrik Bruchholz 上传；确切上传日期未核实
+- Action design / study: 多个排练及预演片段，主创说明部分仅是完整场面的局部。
+- Camera / editing: 研究排练与正式镜头规划的关系；不同测试不要误拼成一个连续镜头。
+- AI-video takeaway: 提取短动作单元，先验证身体运动和空间，再做成片。
+- Tags: previs,rehearsal,TV
+- Full prompt and provenance: [2026-11-29 curated batch](runs/2026-11-29.md)
+
+### Kevin Inouye — Sword & Melee Weapons Stunt Reel
+
+- Category: stunt-choreography
+- Original watch / source: https://vimeo.com/750929811
+- Date/type: 专业特技演员本人作品集；确切上传日期未核实
+- Action design / study: 不同舞台兵器表演形成不同动作轮廓；适合比较道具与身体运动的关系。
+- Camera / editing: 作品集是多段剪辑，按单个连续镜头抽样，不跨切镜推断运动。
+- AI-video takeaway: 道具外观、持握连续性、服装与角色身份控制。
+- Tags: stunt,reel,prop-continuity
+- Full prompt and provenance: [2026-11-29 curated batch](runs/2026-11-29.md)
+
+
 ## Added 2026-11-28 — 2 new source-linked references
 
 ### Andy's First Day In Chicago — LBP Stunts
