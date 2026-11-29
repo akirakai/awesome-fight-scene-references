@@ -1,6 +1,13 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-11-28
+## Latest additions — 2026-11-29
+
+**9 source-linked action references.** Highlights: Bloodline — Tarahar Studio; Marvel's Wolverine — Omega Red Boss Fight; Shinobi Duel — prasenx; Lasko — Season 2 PreViz, Stunt- and Fighttests. Includes original motion prompts and explicit viewing limitations.
+
+[Full 2026-11-29 batch](references/runs/2026-11-29.md) · [Dated index](references/INDEX.md).
+
+
+## Earlier additions — 2026-11-28
 
 **10 curated action references.** Highlights: The God of High School official side-by-side, Loki's Game movement-driven narrative, Geraint boss fight, and code-generated 3D previs.
 
