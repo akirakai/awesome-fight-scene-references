@@ -1,5 +1,19 @@
 # Film / TV Action References
 
+## Added 2026-11-29 — 1 new source-linked references
+
+### Bloodline — Tarahar Studio
+
+- Category: film-tv
+- Original watch / source: https://www.youtube.com/watch?v=1INx9WuBKiw
+- Date/type: 2025-12-27；主创上传的独立动作短片
+- Action design / study: 兄妹联手的故事动机；Rohit Tarahar 编舞及导演。研究双主角合作与情绪反应。
+- Camera / editing: 建议比较双人建立镜头、动作段落与反应镜头；具体切点待看片。
+- AI-video takeaway: 用明确角色关系驱动动作，而非单纯堆砌招式。
+- Tags: indie,siblings,storytelling
+- Full prompt and provenance: [2026-11-29 curated batch](runs/2026-11-29.md)
+
+
 ## Added 2026-11-28 — 1 new source-linked references
 
 ### Loki's Game — a kinetic short film
