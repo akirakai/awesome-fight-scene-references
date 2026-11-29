@@ -1,5 +1,32 @@
 # Game Action References
 
+## Added 2026-11-29 — 2 new source-linked references
+
+### Marvel's Wolverine — Omega Red Boss Fight
+
+- Category: games
+- Original watch / source: https://www.youtube.com/watch?v=fcxREBEMTrQ
+- Date/type: 2026-09-16；第三方4K/60FPS实机；上传者标注三阶段
+- Action design / study: 研究人形Boss不同阶段的动作强度、角色反应与空间变化。
+- Camera / editing: 作者标注1:42、5:37、7:46为三个实机阶段起点；过场与实机分开分析。
+- AI-video takeaway: 按阶段控制速度、环境和镜头，避免把过场跳切当成连续运动。
+- Tags: boss,gameplay,phase
+- Full prompt and provenance: [2026-11-29 curated batch](runs/2026-11-29.md)
+
+### Shinobi Duel — prasenx
+
+- Category: games
+- Original watch / source: https://dropday.ai/c/shinobi-duel
+- Creator project: https://wavedash.com/games/shinobi-duel
+- Original post: https://x.com/prasenx/status/2123146745794441698 (X returned 403)
+- Date/type: 2026-10-08发布；11-18更新及演示帖；AI辅助开发的浏览器游戏，不是文生视频
+- Action design / study: 雪夜屋顶的双角色决斗；架势状态作为可观察的攻防反馈。
+- Camera / editing: 第三人称游戏，适合录制固定摄影条件的重复试验；未实际运行游戏。
+- AI-video takeaway: 用可控游戏状态生成多次预演，再交给视频模型做视觉渲染。
+- Tags: browser,previs,third-person
+- Full prompt and provenance: [2026-11-29 curated batch](runs/2026-11-29.md)
+
+
 ## Added 2026-11-28 — 1 new source-linked references
 
 ### Tides of Annihilation — Geraint Boss Fight
