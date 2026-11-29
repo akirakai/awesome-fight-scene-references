@@ -1,5 +1,17 @@
 # References Index
 
+## 2026-11-29 — 9 curated fight / motion references
+
+- **martial-arts (1):** Ebrar Sena Celik — Traditional Barehands Taolu.
+- **film-tv (1):** Bloodline — Tarahar Studio.
+- **games (2):** Marvel's Wolverine — Omega Red Boss Fight; Shinobi Duel — prasenx.
+- **anime (1):** Mob Psycho 100 II — Final Battle (Mob vs Toichiro).
+- **stunt-choreography (2):** Lasko — Season 2 PreViz, Stunt- and Fighttests; Kevin Inouye — Sword & Melee Weapons Stunt Reel.
+- **ai-action (2):** She Challenged the Wrong Woman — Ai Master; 纯粹玩转AI视频 — 仓库近身格斗.
+
+Batch: [2026-11-29](runs/2026-11-29.md)
+
+
 ## 2026-11-28 — 10 curated fight / motion references
 
 - **martial-arts (2):** 阮俊强 — 武林风邳州金腰带精英赛 60kg 决赛; 11th Sanda World Cup — Day 1 Session 1.
