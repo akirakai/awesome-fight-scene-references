@@ -398,3 +398,16 @@ An original cel-shaded urban fantasy duel with two adult fictional characters on
 - Tags: anime,attack-on-titan,Levi,Kenny,pursuit,environment,screen-direction
 - Full independent motion prompt and provenance: [2026-11-09 curated batch](runs/2026-11-09.md)
 
+## 2026-11-30 — 1 new source-linked references
+
+### SAKAMOTO DAYS — Super Shin!
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=W4WRB32nsv4
+- Provenance: 2025-07-20 Netflix Anime official clip; Shin discovers a new aspect of his powers during the Saw fight.
+- Action design / study focus: Character ability awakening linked to emotional pressure; study pose contrast and reaction beats.
+- Camera / editing study: Official excerpt; compare reaction shots to movement beats, exact shot order not frame-verified.
+- AI-video takeaway: Tie visual effects to the character state rather than adding unrelated particles; preserve identity through the transition.
+- Tags: anime, awakening, character-acting
+- Original Motion Prompt (independent creative suggestion): High-energy anime action scene featuring an original character discovering a supernatural ability, expressive reaction poses, synchronized energy effects and coherent screen direction, continuous rhythm.
+- Full batch: [2026-11-30](runs/2026-11-30.md)
