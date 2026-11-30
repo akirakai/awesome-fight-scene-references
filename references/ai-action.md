@@ -556,3 +556,29 @@ An eight-second original non-graphic staged fight between two adult women in a n
 - Tags: AI,Seedance-2.5,Higgsfield,character-consistency,action-storytelling,2026
 - Full independent motion prompt and provenance: [2026-11-09 curated batch](runs/2026-11-09.md)
 
+## 2026-11-30 — 2 new source-linked references
+
+### Helyz Space — How To Create Realistic AI Fight Scenes (One vs Many)
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=jE91D70oUPI
+- Final result: https://www.youtube.com/watch?v=jE91D70oUPI&t=565s
+- Provenance: 2026-05-16 creator tutorial; Claude, OpenArt motion-reference sheets and Seedance 2.0 credited. Final result chapter 9:25.
+- Action design / study focus: Multiple character references and motion reference sheets provide controllable staging; final result is a tutorial demonstration.
+- Camera / editing study: 4:55 reference sheets, 7:31 video generation, 9:25 result; chapters supplied by creator, not frame-audited.
+- AI-video takeaway: Run the same scene with and without a motion sheet, measure character identity and timing errors.
+- Tags: seedance, motion-sheet, workflow
+- Original Motion Prompt (independent creative suggestion): A fictional multi-performer stunt rehearsal with individually labeled character references, consistent costumes, readable staging and motion-sheet-aligned timing; coherent cuts and no duplicate characters.
+- Full batch: [2026-11-30](runs/2026-11-30.md)
+
+### FINAL IMPACT — Luis
+
+- Category: ai-action
+- Watch / source: https://vimeo.com/1227274204
+- Provenance: Creator Vimeo upload; 11-second AI-generated fantasy clip, model not disclosed.
+- Action design / study focus: Two fictional warriors meet midair; isolate the visual impact pose and energy effects.
+- Camera / editing study: Source explicitly describes slow motion; use as a contrast/control rather than a full-speed choreography reference.
+- AI-video takeaway: Test airborne character scale, contact timing and synchronized effect lighting; compare a full-speed variant separately.
+- Tags: ai-video, impact, slow-motion-control
+- Original Motion Prompt (independent creative suggestion): Two original fantasy performers meet in an airborne theatrical pose over a futuristic desert, synchronized light burst and consistent body proportions; use a brief impact accent and maintain readable silhouettes.
+- Full batch: [2026-11-30](runs/2026-11-30.md)
