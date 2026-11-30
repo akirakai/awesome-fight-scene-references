@@ -653,3 +653,16 @@ A fictional rehearsal in a padded martial-arts studio with two adult stunt actor
 - Tags: ninja,multi-opponent,independent-short,blocking,stunt-performers
 - Full independent motion prompt and provenance: [2026-11-09 curated batch](runs/2026-11-09.md)
 
+## 2026-11-30 — 1 new source-linked references
+
+### The Furious (2026) — Joe Taslim vs Big Hammer Guy
+
+- Category: film-tv
+- Watch / source: https://www.youtube.com/watch?v=oYxnmOHtqMQ
+- Provenance: 2026-06-01 KinoCheck verified channel; clip and trailer credited to Lionsgate. Distinct URL and named matchup from earlier teasers; possible footage overlap.
+- Action design / study focus: Contrast a nimble character with an opponent carrying an oversized theatrical prop; study visual weight and reactions.
+- Camera / editing study: Clip plus trailer, not guaranteed continuous; isolate the named exchange and maintain screen direction.
+- AI-video takeaway: Use differentiated silhouettes, apparent prop inertia and consistent prop size; no real-world combat instruction.
+- Tags: film, prop, momentum
+- Original Motion Prompt (independent creative suggestion): Cinematic fictional stunt exchange between two distinct performers, one carrying an oversized foam stage prop, readable reactions and contrasting motion rhythms, dynamic but coherent framing, no graphic injury.
+- Full batch: [2026-11-30](runs/2026-11-30.md)
