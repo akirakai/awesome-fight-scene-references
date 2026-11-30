@@ -520,3 +520,28 @@ Two adult sanda athletes in a supervised training setting start two metres apart
 - Tags: kickboxing,ONE,2026,real-combat,weight-shift,counterpunch
 - Full independent motion prompt and provenance: [2026-11-09 curated batch](runs/2026-11-09.md)
 
+## 2026-11-30 — 2 new source-linked references
+
+### NTU Chinese Martial Arts Club — traditional weapons showcase
+
+- Category: martial-arts
+- Watch / source: https://www.bilibili.com/video/BV1SW411g7nH/
+- Provenance: 2018-03-24; 12-part performance recording, attributed to the club photography group.
+- Action design / study focus: Different forms and prop silhouettes; compare balance, extension and transitions between poses.
+- Camera / editing study: Multi-part performance footage; inspect an uninterrupted full-body segment rather than combining separate routines.
+- AI-video takeaway: Use fixed character scale and prop geometry, visible foot placement and consistent stage coordinates.
+- Tags: wushu, performance, props
+- Original Motion Prompt (independent creative suggestion): Full-body traditional martial arts stage performance, one continuous camera angle, clearly readable poses and stable prop geometry; natural movement and consistent floor contact.
+- Full batch: [2026-11-30](runs/2026-11-30.md)
+
+### Shaw Brothers — Hong Quan San Lu / 洪拳三路
+
+- Category: martial-arts
+- Watch / source: https://www.bilibili.com/video/BV1ab4y1H7s5/
+- Provenance: 2022-01-10 restoration upload; classic Shaw Brothers martial arts presentation, third-party posting.
+- Action design / study focus: Three distinct Hung Gar forms attributed to Chen Kuan-tai, Alexander Fu and Chi Kuan-chun; compare posture and rhythm.
+- Camera / editing study: Study each separately; the source is a restored presentation, not a single continuous fight. Shot details not checked.
+- AI-video takeaway: Translate style differences into separate character movement profiles without combining different performers into one trajectory.
+- Tags: hung-gar, forms, archival
+- Original Motion Prompt (independent creative suggestion): Three separate traditional martial arts demonstrations, distinct stance and movement rhythms, readable full-body framing, preserve each performer's silhouette and authentic tempo.
+- Full batch: [2026-11-30](runs/2026-11-30.md)
