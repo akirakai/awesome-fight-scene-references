@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-11-30 — 10 curated fight / motion references
+
+- **martial-arts (2):** NTU Chinese Martial Arts Club — traditional weapons showcase; Shaw Brothers — Hong Quan San Lu / 洪拳三路.
+- **film-tv (1):** The Furious (2026) — Joe Taslim vs Big Hammer Guy.
+- **games (2):** DOOM: The Dark Ages — Slayer vs Witch cinematic, Skai Chow; Valsera — Kevin Ngo.
+- **anime (1):** SAKAMOTO DAYS — Super Shin!.
+- **stunt-choreography (2):** Bryan Cartago vs Micah Karns — LBP Fight Practice; Nate Hitpas vs Tony Vittorioso — Fight Practice Round 3.
+- **ai-action (2):** Helyz Space — How To Create Realistic AI Fight Scenes (One vs Many); FINAL IMPACT — Luis.
+
+[Full 2026-11-30 batch](runs/2026-11-30.md)
+
 ## 2026-11-29 — 9 curated fight / motion references
 
 - **martial-arts (1):** Ebrar Sena Celik — Traditional Barehands Taolu.
