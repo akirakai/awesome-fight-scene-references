@@ -456,3 +456,30 @@ A cinematic fantasy game-style seven-second encounter: an original armoured gian
 - Tags: PRAGMATA,2026,cooperative-combat,boss,third-person,scifi
 - Full independent motion prompt and provenance: [2026-11-09 curated batch](runs/2026-11-09.md)
 
+## 2026-11-30 — 2 new source-linked references
+
+### DOOM: The Dark Ages — Slayer vs Witch cinematic, Skai Chow
+
+- Category: games
+- Watch / source: https://vimeo.com/1180112754
+- Provenance: Animator's own portfolio upload; creator credits keyframe polish on the cinematic.
+- Action design / study focus: Study exaggerated fantasy character poses, relative scale and body reactions in a game cutscene.
+- Camera / editing study: Cinematic animation rather than player-controlled gameplay; examine framing and transitions in the source.
+- AI-video takeaway: Use distinct creature and hero silhouettes, consistent character scale and readable motion before adding effects.
+- Tags: game-cinematic, keyframe, fantasy
+- Original Motion Prompt (independent creative suggestion): Fantasy game cinematic with two original contrasting silhouettes, expressive key poses and spatially coherent cuts; preserve creature proportions and synchronized environmental lighting.
+- Full batch: [2026-11-30](runs/2026-11-30.md)
+
+### Valsera — Kevin Ngo
+
+- Category: games
+- Watch / source: https://dropday.ai/c/valsera
+- Original creator post: https://x.com/kevin_t_ngo/status/2121701020598415465 (403 on verification)
+- Playable demo: https://valsera-game.vercel.app
+- Provenance: 2026-11-14 creator-attributed browser action game; video embed and playable demo. Direct X post returns 403 in this environment.
+- Action design / study focus: Human-scale character versus ancient giants; useful as repeatable scale and boss movement reference.
+- Camera / editing study: Interactive camera can be studied by recording a repeatable encounter; precise camera behavior not inspected.
+- AI-video takeaway: Capture matched gameplay references with fixed character scale and environment landmarks; not a conventional AI video.
+- Tags: browser-game, giant, previs
+- Original Motion Prompt (independent creative suggestion): A fictional giant creature and a small fantasy hero in an open landscape, clear size contrast, continuous camera tracking and readable anticipation poses, stable horizon and environmental anchors.
+- Full batch: [2026-11-30](runs/2026-11-30.md)
