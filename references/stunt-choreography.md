@@ -538,3 +538,28 @@ Split-screen training visualization of the SAME ORIGINAL non-contact three-beat 
 - Tags: previs,Richard-Ryan,stunt,blocking,full-body,2016
 - Full independent motion prompt and provenance: [2026-11-09 curated batch](runs/2026-11-09.md)
 
+## 2026-11-30 — 2 new source-linked references
+
+### Bryan Cartago vs Micah Karns — LBP Fight Practice
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/156051624
+- Provenance: Creator upload by LBP Stunts Chicago; Emmanuel Manzanares directs, films, edits and choreographs.
+- Action design / study focus: Contrasting red leather and green jackets make it easy to track the two performers and compare their body movements.
+- Camera / editing study: Professional filmed rehearsal; use a continuous stretch for motion reference and separately assess edits.
+- AI-video takeaway: Use contrasting costume colors as identity anchors during fast movement, preserve left/right screen continuity.
+- Tags: stunt, rehearsal, identity
+- Original Motion Prompt (independent creative suggestion): Two stunt performers in contrasting red and green jackets, continuous theatrical movement, readable body silhouettes, stable costume details and spatial continuity, controlled camera tracking.
+- Full batch: [2026-11-30](runs/2026-11-30.md)
+
+### Nate Hitpas vs Tony Vittorioso — Fight Practice Round 3
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/82467015
+- Provenance: LBP Stunts Chicago creator upload; karate-style training, Emmanuel Manzanares choreography.
+- Action design / study focus: Black and white uniforms offer a clear two-person tracking baseline; study changes between motion and stillness.
+- Camera / editing study: Filmed practice rather than a match; choose a short unbroken section, exact camera path not verified.
+- AI-video takeaway: Separate character identity by outfit and establish full-body motion before testing more complicated camera movement.
+- Tags: karate, stunt, rhythm
+- Original Motion Prompt (independent creative suggestion): Two professional performers in black and white martial arts uniforms, theatrical karate-style choreography, clear silhouette separation, stable feet and full-body camera coverage, natural pauses and accelerations.
+- Full batch: [2026-11-30](runs/2026-11-30.md)
