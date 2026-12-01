@@ -1,5 +1,18 @@
 # Film / TV Action References
 
+## Added 2026-12-01 — 1 new source-linked references
+
+### The Protector — Bruce Chong (action-comedy short)
+
+- Category: film-tv
+- Watch / source: https://www.youtube.com/watch?v=z9l0OHY00b0
+- Date / provenance: 2026-01-08；导演本人上传；不是2005年Tony Jaa同名电影
+- Action design / study: 伦敦约会意外演变成动作喜剧，角色隐藏身份推动情节；Daniel Blackburn 编舞。
+- Camera / editing: 建议比较建立人物关系的镜头、动作段落和喜剧反应镜头；实际切点待看片。
+- AI-video takeaway: 让表情和人物关系驱动动作节奏，而非只堆动作。
+- Original Motion Prompt (independent creative suggestion): Cinematic action-comedy with two original characters, expressive reactions and theatrical stunt choreography, clear spatial continuity, playful editing rhythm, no graphic injury.
+- Full batch: [2026-12-01](runs/2026-12-01.md)
+
 ## Added 2026-11-29 — 1 new source-linked references
 
 ### Bloodline — Tarahar Studio
