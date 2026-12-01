@@ -1,5 +1,18 @@
 # Game Action References
 
+## Added 2026-12-01 — 1 new source-linked references
+
+### Phantom Blade Zero — Donnie Yen Boss Fight + All Cutscenes (Ben-Gun)
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=pjcjEgwclAg
+- Date / provenance: 2026-10-30；第三方实机录制；不同于此前官方演示；备用 https://gridvids.com/ben-gun/phantom-blade-zero-donnie-yen-boss-fight-all-cutscenes-4k-60fps
+- Action design / study: 作者标注多阶段人形 Boss 对决，适合比较同角色的阶段变化。
+- Camera / editing: 章节从 0:00、6:16、11:10、17:07、23:56 开始；29:43 是完整过场。区分游戏镜头与过场，不跨切镜推断运动。备用播放器提示无法播放，YouTube 抓取限流。
+- AI-video takeaway: 对各阶段分别控制动作强度、角色外观和摄影机，避免过场跳切。
+- Original Motion Prompt (independent creative suggestion): Original wuxia game-style theatrical duel, contrasting character silhouettes, consistent costumes across phases, readable third-person camera, coherent environment, full-speed motion.
+- Full batch: [2026-12-01](runs/2026-12-01.md)
+
 ## Added 2026-11-29 — 2 new source-linked references
 
 ### Marvel's Wolverine — Omega Red Boss Fight
