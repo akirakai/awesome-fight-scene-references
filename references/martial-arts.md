@@ -1,5 +1,29 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-01 — 2 new source-linked references
+
+### Yusuf Sadi Acar — Traditional barehand forms of Taolu
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/public/videos/yusuf-sadi-acar-traditional-barehand-forms-of-taolu
+- Date / provenance: 2026-02-05；1:21；EUWUSHU.TV 单人套路
+- Action design / study: 比较重心转换、身体轮廓和动作收势。
+- Camera / editing: 建议选全身可见的连续段落，避免裁掉支撑脚；实际机位未逐帧验证。
+- AI-video takeaway: 用短时单人动作建立人体运动基准。
+- Original Motion Prompt (independent creative suggestion): Full-body traditional martial arts performance, continuous natural tempo, stable floor contact, readable silhouette, fixed camera, no cuts.
+- Full batch: [2026-12-01](runs/2026-12-01.md)
+
+### Ivo Georgiev — Traditional barehand Taolu
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/public/videos/ivo-georgiev-traditional-barehand-taolu
+- Date / provenance: 2026-02-05；4:23；EUWUSHU.TV 单人套路
+- Action design / study: 与上一条不同表演者，适合比较姿态幅度与运动节奏。
+- Camera / editing: 建议分段选择完整动作，不把不同段落拼成单次动作；机位未逐帧验证。
+- AI-video takeaway: 同一摄影条件下测试不同运动风格和脚底稳定性。
+- Original Motion Prompt (independent creative suggestion): An original martial arts performer demonstrates a continuous traditional form, distinct rhythmic changes, clear body outline and grounded feet, stable wide framing.
+- Full batch: [2026-12-01](runs/2026-12-01.md)
+
 ## Added 2026-11-29 — 1 new source-linked references
 
 ### Ebrar Sena Celik — Traditional Barehands Taolu
