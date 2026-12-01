@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-11-30
+## Latest additions — 2026-12-01
+
+**9 source-linked action references.** Highlights: EZ's Blender-to-video production workflow, Stunt Alliance professional previs, Bruce Chong's action comedy and official Fire Force clip. Includes independent motion prompts and verification limitations.
+
+[Full 2026-12-01 batch](references/runs/2026-12-01.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-11-30
 
 **10 source-linked action references.** Highlights: Helyz Space motion-reference sheet workflow, animator-authored DOOM cinematic, Valsera browser gameplay, and LBP stunt rehearsals. Includes original motion prompts and explicit viewing limitations.
 
