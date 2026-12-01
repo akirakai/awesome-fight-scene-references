@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-01 — 9 curated action / motion references
+
+- **martial-arts (2):** Yusuf Sadi Acar — Traditional barehand forms of Taolu; Ivo Georgiev — Traditional barehand Taolu.
+- **film-tv (1):** The Protector — Bruce Chong (action-comedy short).
+- **games (1):** Phantom Blade Zero — Donnie Yen Boss Fight + All Cutscenes (Ben-Gun).
+- **anime (1):** Fire Force Season 3 — Shinra vs Burns.
+- **stunt-choreography (2):** Movie Previz 2 — Stunt Alliance BTS; Sword Concepts — One & Done Stunts Chicago.
+- **ai-action (2):** EZ — 53-second / 57-shot AI fight workflow; Adam也叫吉米 — Seedance 2.0 rooftop action study.
+
+[Full 2026-12-01 batch](runs/2026-12-01.md)
+
 ## 2026-11-30 — 10 curated fight / motion references
 
 - **martial-arts (2):** NTU Chinese Martial Arts Club — traditional weapons showcase; Shaw Brothers — Hong Quan San Lu / 洪拳三路.
