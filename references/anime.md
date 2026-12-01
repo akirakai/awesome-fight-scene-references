@@ -1,5 +1,18 @@
 # Anime Action References
 
+## Added 2026-12-01 — 1 new source-linked references
+
+### Fire Force Season 3 — Shinra vs Burns
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=FbpyTzL9rxw
+- Date / provenance: 2025-05-09；Crunchyroll 官方第6集片段
+- Action design / study: 官方描述强调两种力量对比；适合研究高速运动与稳定姿势的视觉反差。
+- Camera / editing: 建议比较动态角色、稳定角色及特效在画面中的视觉主次；具体镜头顺序待看片。
+- AI-video takeaway: 将火焰特效与角色动作节拍关联，避免用特效遮挡轮廓。
+- Original Motion Prompt (independent creative suggestion): Original 2D anime supernatural duel, contrasting movement styles, readable silhouettes, synchronized flame effects and expressive reaction poses, continuous energetic pacing.
+- Full batch: [2026-12-01](runs/2026-12-01.md)
+
 ## Added 2026-11-29 — 1 new source-linked references
 
 ### Mob Psycho 100 II — Final Battle (Mob vs Toichiro)
