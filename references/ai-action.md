@@ -1,5 +1,29 @@
 # AI Action References
 
+## Added 2026-12-01 — 2 new source-linked references
+
+### EZ — 53-second / 57-shot AI fight workflow
+
+- Category: ai-action
+- Watch / source: https://karasukami.com/news/ez-fight-scene-workflow/
+- Date / provenance: 2026-11-10 技术报道；原作者 https://x.com/EZheng66099/status/2119635159565611421 （403）；非已验证可直接播放的视频
+- Action design / study: 报道转述作者使用简化三块人体模型规划节奏与构图，再由视频模型生成表演。
+- Camera / editing: 据报道，57镜头成片通过大量候选片段选剪；使用Blender轮廓叠加检查构图、生成XML供Resolve编辑。
+- AI-video takeaway: 拆分摄影机和表演控制，逐镜验证构图、状态延续；此条属于工作流参考。
+- Original Motion Prompt (independent creative suggestion): Follow the supplied block-figure previs for framing and timing; render original characters with natural theatrical movement, consistent room geometry and props, preserve shot continuity, no unnecessary slow motion.
+- Full batch: [2026-12-01](runs/2026-12-01.md)
+
+### Adam也叫吉米 — Seedance 2.0 rooftop action study
+
+- Category: ai-action
+- Watch / source: https://www.stevetan.com/resources/prompt-vault/seedance-2-0-action-fight-prompt
+- Date / provenance: 2026-11-14 资料库发布日期；原帖 https://x.com/Adam38363368936/status/2121537568961384863 （403）；模型归属据资料库
+- Action design / study: 15秒多人天台戏，原提示词强调三个角色身份、背景和动作状态持续一致。
+- Camera / editing: 原提示词规划10个短镜头，要求前后镜头状态衔接并保持实时速度；实际成片尚未核验。
+- AI-video takeaway: 用单个动作节拍、清楚的角色轮廓和固定环境参照控制多镜头生成。
+- Original Motion Prompt (independent creative suggestion): Fifteen-second original theatrical rooftop action scene with three distinct performers, consistent outfits and rooftop landmarks, tightly connected shot beats and real-time pace throughout, no random cuts or teleportation.
+- Full batch: [2026-12-01](runs/2026-12-01.md)
+
 ## Added 2026-11-29 — 2 new source-linked references
 
 ### She Challenged the Wrong Woman — Ai Master
