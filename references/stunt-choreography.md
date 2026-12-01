@@ -1,5 +1,29 @@
 # Stunt & Choreography References
 
+## Added 2026-12-01 — 2 new source-linked references
+
+### Movie Previz 2 — Stunt Alliance BTS
+
+- Category: stunt-choreography
+- Watch / source: https://www.youtube.com/watch?v=xKfrd9uP8dk
+- Date / provenance: 2026-05-05；The Stunt Alliance 官方幕后
+- Action design / study: 专业团队公开动作设计和排练至执行过程，适合研究表演时机和动作衔接。
+- Camera / editing: 分开观察排练与执行素材，比较取景是否保持动作可读性；不假定是同一连续长镜头。
+- AI-video takeaway: 将排练、预演、成片分阶段生成并对比。
+- Original Motion Prompt (independent creative suggestion): Professional fictional stunt rehearsal in a controlled studio, readable full-body framing, clear performer timing, consistent floor landmarks, non-contact theatrical choreography.
+- Full batch: [2026-12-01](runs/2026-12-01.md)
+
+### Sword Concepts — One & Done Stunts Chicago
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/1045232525
+- Date / provenance: LBP Stunts Chicago 主创上传；确切发布日期未核实
+- Action design / study: Greg Poljacik 与 Alex Hashioka 编舞，Emmanuel Manzanares 动作预演；多人表演概念测试。
+- Camera / editing: 建议按单个测试片段观察道具和角色轮廓，区分不同排练段落；实际摄影路径未验证。
+- AI-video takeaway: 保持舞台道具外观、角色身份及空间连续性。
+- Original Motion Prompt (independent creative suggestion): Original fantasy performers rehearse theatrical stage-prop choreography, clearly separated silhouettes, consistent prop appearance, smooth full-body camera coverage, no graphic injury.
+- Full batch: [2026-12-01](runs/2026-12-01.md)
+
 ## Added 2026-11-29 — 2 new source-linked references
 
 ### Lasko — Season 2 PreViz, Stunt- and Fighttests
