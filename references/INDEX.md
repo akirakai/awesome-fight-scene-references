@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-02 — 8 curated action / motion references
+
+- **martial-arts (1):** Ivailo Ivanov — Taolu.
+- **film-tv (1):** Cinestudy — Fight At Warehouse / Cutting on Motion.
+- **games (1):** The Blood of Dawnwalker — Combat & Boss Gameplay (Kephket).
+- **anime (1):** BAKI-DOU: The Invincible Samurai Part 2 — Musashi Fight Compilation.
+- **stunt-choreography (2):** Jeremy Marinas vs Brendon Huor and Jimmy Chhiu — Fight Practice (2014); Amy Sturdivant vs Bryan Sloyer — Fight Practice.
+- **ai-action (2):** Roblox Sword Fight Animation — John Kler; Dreamina Seedance 2.0 Makes Action Videos This Smooth With Just 1 Prompt? — MASYAWI ID.
+
+[Full 2026-12-02 batch](runs/2026-12-02.md)
+
 ## 2026-12-01 — 9 curated action / motion references
 
 - **martial-arts (2):** Yusuf Sadi Acar — Traditional barehand forms of Taolu; Ivo Georgiev — Traditional barehand Taolu.
