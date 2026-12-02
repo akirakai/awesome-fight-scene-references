@@ -1,5 +1,19 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-02 — 1 new source-linked references
+
+### Ivailo Ivanov — Taolu
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/public/videos/ivailo-ivanov-taolu
+- Date / provenance: 2026-02-05；EUWUSHU.TV；2:48
+- Action design / study: 单人套路，研究身体姿态、动作节拍与平衡恢复。
+- Camera / editing: 建议选择支撑脚与全身都可见的连续段落，作为无切镜基准。
+- AI-video takeaway: 先验证身体运动再加摄影机运动。
+- Original Motion Prompt (independent creative suggestion): Full-body traditional martial arts performance, natural tempo, stable floor contact, continuous framing and distinct silhouettes.
+- Full batch: [2026-12-02](runs/2026-12-02.md)
+
+
 ## Added 2026-12-01 — 2 new source-linked references
 
 ### Yusuf Sadi Acar — Traditional barehand forms of Taolu
