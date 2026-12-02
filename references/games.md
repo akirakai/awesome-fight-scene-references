@@ -1,5 +1,19 @@
 # Game Action References
 
+## Added 2026-12-02 — 1 new source-linked references
+
+### The Blood of Dawnwalker — Combat & Boss Gameplay (Kephket)
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=tAcjDzcy9iw
+- Date / provenance: 2026-09-10；第三方4K/60fps实机录像，作者标注Duelist难度
+- Action design / study: 多场虚构人形与奇幻敌人战斗，研究体型、动作风格与节奏的差异。
+- Camera / editing: 作者标注0:00 Rurg、1:09 Eastridge Outpost、2:56 Ambrus、4:20 Military Camp；适合逐段观察第三人称构图与环境参照。
+- AI-video takeaway: 保持角色尺寸、环境地标和摄影机视角稳定，单独研究每个战斗片段。
+- Original Motion Prompt (independent creative suggestion): Original fantasy game-style action scene, distinct movement rhythms, stable third-person framing, consistent scale and environmental landmarks.
+- Full batch: [2026-12-02](runs/2026-12-02.md)
+
+
 ## Added 2026-12-01 — 1 new source-linked references
 
 ### Phantom Blade Zero — Donnie Yen Boss Fight + All Cutscenes (Ben-Gun)
