@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-01
+## Latest additions — 2026-12-02
+
+**8 source-linked action references.** Highlights: Cinestudy match-on-action editing exercise, LBP stunt rehearsals, and a recent AI-assisted Roblox animation demo. Includes original motion prompts and viewing limitations.
+
+[Full 2026-12-02 batch](references/runs/2026-12-02.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-01
 
 **9 source-linked action references.** Highlights: EZ's Blender-to-video production workflow, Stunt Alliance professional previs, Bruce Chong's action comedy and official Fire Force clip. Includes independent motion prompts and verification limitations.
 
