@@ -1,5 +1,19 @@
 # Film / TV Action References
 
+## Added 2026-12-02 — 1 new source-linked references
+
+### Cinestudy — Fight At Warehouse / Cutting on Motion
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/996070894
+- Date / provenance: 2019年原始素材；Anjan Shyama 的剪辑练习；原始项目 https://cinestudy.org/2019/10/28/cutting-on-motion-match-cutting/ ；B机素材 https://www.youtube.com/watch?v=XA7Z5L37u0M
+- Action design / study: 同一虚构仓库动作戏具有多机位及多条表演素材，适合研究动作与反应的视觉连接。
+- Camera / editing: 原始课程明确以动作匹配剪辑为目的，比较原始机位与成片的运动方向、动作相位及切点。
+- AI-video takeaway: 用同一预演生成不同机位，检查匹配剪辑；原项目允许按署名条件发布剪辑，不等同于授权AI训练或其他使用。
+- Original Motion Prompt (independent creative suggestion): Fictional warehouse stunt performance, matching body poses across wide and medium shots, consistent screen direction and timing, clean match-on-action edits, no graphic injury.
+- Full batch: [2026-12-02](runs/2026-12-02.md)
+
+
 ## Added 2026-12-01 — 1 new source-linked references
 
 ### The Protector — Bruce Chong (action-comedy short)
