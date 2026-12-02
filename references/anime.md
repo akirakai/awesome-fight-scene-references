@@ -1,5 +1,19 @@
 # Anime Action References
 
+## Added 2026-12-02 — 1 new source-linked references
+
+### BAKI-DOU: The Invincible Samurai Part 2 — Musashi Fight Compilation
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=eSfNyeEfXw8
+- Date / provenance: 2026-07-06；Netflix Anime 官方集锦
+- Action design / study: 宫本武藏与不同虚构对手的对决合集，适合比较角色体态、视觉停顿和夸张反应。
+- Camera / editing: 作为集锦，建议按独立场景研究姿势、反应镜头及节奏，不将不同片段拼成同一动作。
+- AI-video takeaway: 利用姿势与表情反差而非持续运动模糊表现力量感。
+- Original Motion Prompt (independent creative suggestion): Original stylized anime duel, dramatic anticipation poses, expressive reactions, clear silhouettes and brief visual accents, no graphic injury.
+- Full batch: [2026-12-02](runs/2026-12-02.md)
+
+
 ## Added 2026-12-01 — 1 new source-linked references
 
 ### Fire Force Season 3 — Shinra vs Burns
