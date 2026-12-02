@@ -1,5 +1,30 @@
 # AI Action References
 
+## Added 2026-12-02 — 2 new source-linked references
+
+### Roblox Sword Fight Animation — John Kler
+
+- Category: ai-action
+- Watch / source: https://dropday.ai/c/roblox-sword-fight-animation
+- Date / provenance: 2026-11-29；第三方展示页归属于John Kler；原帖 https://x.com/JohnKlerAI/status/2127140596267561445 （本次抓取不可访问）；作者标签为Claude系列
+- Action design / study: 据展示说明为AI辅助的双角色三维剑术动画，作者声称单次生成约6分钟，未独立复现。
+- Camera / editing: 建议观察角色根节点、关键姿势和镜头在同一时间轴的关系；不是传统文生视频。
+- AI-video takeaway: 用三维骨骼动画生成可编辑的运动参考，后续再做视频风格转换。
+- Original Motion Prompt (independent creative suggestion): Two stylized 3D game characters perform a short theatrical animation, consistent joint motion, stable root transforms, clear silhouettes and fixed reference framing.
+- Full batch: [2026-12-02](runs/2026-12-02.md)
+
+### Dreamina Seedance 2.0 Makes Action Videos This Smooth With Just 1 Prompt? — MASYAWI ID
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=uZsv7C4zqvE
+- Date / provenance: 2026-04-09；创作者公开视频教程；模型为作者自述
+- Action design / study: 以单提示词生成动作视频的案例，可作为对照实验，实际输出质量未逐帧核实。
+- Camera / editing: 建议将教程讲解与成片段落区分，关注是否通过切镜或运动模糊掩盖动作不连贯。
+- AI-video takeaway: 同一角色与场景比较纯提示词和运动参考的结果，记录身体比例、空间与节拍一致性。
+- Original Motion Prompt (independent creative suggestion): Original cinematic stunt scene, distinct characters, readable motion, stable screen direction, continuous full-speed pacing, no random cuts or duplicated characters.
+- Full batch: [2026-12-02](runs/2026-12-02.md)
+
+
 ## Added 2026-12-01 — 2 new source-linked references
 
 ### EZ — 53-second / 57-shot AI fight workflow
