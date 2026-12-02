@@ -1,5 +1,30 @@
 # Stunt & Choreography References
 
+## Added 2026-12-02 — 2 new source-linked references
+
+### Jeremy Marinas vs Brendon Huor and Jimmy Chhiu — Fight Practice (2014)
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/282230239
+- Date / provenance: 2014年练习；LBP Stunts Chicago 后续上传；Emmanuel Manzanares 编舞及摄影
+- Action design / study: 三位专业演员的动作练习，适合研究多人表演时机、人物关系和轮廓分离。
+- Camera / editing: 建议从双人或三人同框的可读段落入手，观察出入画和摄影机是否保留空间关系。
+- AI-video takeaway: 三人使用不同服装和稳定的画面身份，控制动作节奏及前后连续性。
+- Original Motion Prompt (independent creative suggestion): Three professional stunt performers in a controlled rehearsal, distinct costumes, readable full-body movement, coordinated theatrical timing and coherent framing.
+- Full batch: [2026-12-02](runs/2026-12-02.md)
+
+### Amy Sturdivant vs Bryan Sloyer — Fight Practice
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/131593832
+- Date / provenance: LBP Stunts Chicago 原始发布；Emmanuel Manzanares 负责编舞、摄影及剪辑
+- Action design / study: 双人训练素材，适合研究表演节拍及身体姿态的连贯变化。
+- Camera / editing: 建议抽取完整双人构图，比较动作前后人物站位及表情反应。
+- AI-video takeaway: 作为低复杂度双人格斗生成基准，减少随机剪辑干扰。
+- Original Motion Prompt (independent creative suggestion): Two original stunt performers rehearse theatrical non-contact choreography, consistent costumes, readable two-person framing, natural momentum and continuous rhythm.
+- Full batch: [2026-12-02](runs/2026-12-02.md)
+
+
 ## Added 2026-12-01 — 2 new source-linked references
 
 ### Movie Previz 2 — Stunt Alliance BTS
