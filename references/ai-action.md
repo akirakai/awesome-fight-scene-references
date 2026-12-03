@@ -1,5 +1,30 @@
 # AI Action References
 
+## Added 2026-12-03 — 2 new source-linked references
+
+### Last Fly — Magnific Creative Hub
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=9BRBYyeVsEk
+- Date / provenance: 2026-10-20，据 https://starbelo.com/use-case/magnific-creative-hub-last-fly-kung-fu-comedy-short/ ；备用 https://rembox.app/title/last-fly ；导演 Janky Mess；具体视频模型未确认
+- Action design / study: 功夫师傅与小苍蝇的荒诞动作喜剧，研究极端尺寸反差与表情反应。
+- Camera / editing: 建议对比微距式构图、人物反应和喜剧停顿；YouTube 原链接抓取未成功。
+- AI-video takeaway: 把动作表现转为喜剧叙事，锁定微小主体位置与尺度。
+- Original Motion Prompt (independent creative suggestion): Original martial arts comedy about a performer and a tiny fantastical rival, playful reactions, consistent scale, readable close-ups and crisp comic timing.
+- Full batch: [2026-12-03](runs/2026-12-03.md)
+
+### Adam也叫吉米 — Seedance 2.0 Realistic Kitchen Fight Scene
+
+- Category: ai-action
+- Watch / source: https://www.stevetan.com/resources/prompt-vault/seedance-2-0-realistic-kitchen-fight-scene-prompt
+- Date / provenance: 2026-11-13 资料页；原帖 https://x.com/Adam38363368936/status/2121238474523394531 （未能抓取）；页面提供示例视频
+- Action design / study: 15秒狭窄后厨虚构动作戏，作者提示词要求10镜头、实时速度及场景状态一致。
+- Camera / editing: 以短镜头和连续空间为提示词设计目标，实际执行效果未看片确认。
+- AI-video takeaway: 用道具状态、环境地标、角色身份及动作相位做连续性质检。
+- Original Motion Prompt (independent creative suggestion): Original cinematic kitchen stunt scene, continuous full-speed theatrical movement, coherent screen direction, persistent prop states and synchronized sound cues, no graphic injury.
+- Full batch: [2026-12-03](runs/2026-12-03.md)
+
+
 ## Added 2026-12-02 — 2 new source-linked references
 
 ### Roblox Sword Fight Animation — John Kler
