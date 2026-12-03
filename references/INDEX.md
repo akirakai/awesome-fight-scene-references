@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-03 — 10 curated action / motion references
+
+- **martial-arts (1):** Artiom Sergijenko — Taolu.
+- **film-tv (2):** RONIN — Jon Fraser; Overtime 3 — James Lee.
+- **games (2):** Invincible VS — Agent Spider Gameplay Trailer; WPCA — Red Mask Standard Spectrum / Field Report 002.
+- **anime (1):** BORUTO — Naruto and Sasuke vs Momoshiki.
+- **stunt-choreography (2):** Marissa Labog vs PeiPei Yuan — Fight Practice; Nate Hitpas vs Alex Hashioka — Fight Practice.
+- **ai-action (2):** Last Fly — Magnific Creative Hub; Adam也叫吉米 — Seedance 2.0 Realistic Kitchen Fight Scene.
+
+[Full 2026-12-03 batch](runs/2026-12-03.md)
+
 ## 2026-12-02 — 8 curated action / motion references
 
 - **martial-arts (1):** Ivailo Ivanov — Taolu.
