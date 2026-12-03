@@ -1,5 +1,19 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-03 — 1 new source-linked references
+
+### Artiom Sergijenko — Taolu
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/public/videos/artiom-sergijenko-taolu
+- Date / provenance: 2026-02-05；EUWUSHU.TV；1:18
+- Action design / study: 单人传统武术套路，研究身体平衡、姿态和节拍。
+- Camera / editing: 建议选取完整全身可见的连续段落，观察支撑脚与画面边界。
+- AI-video takeaway: 建立真实人体运动基准，先固定摄影机，再测试运镜。
+- Original Motion Prompt (independent creative suggestion): Full-body martial arts demonstration, natural tempo, stable floor contact, uninterrupted framing and clear silhouettes.
+- Full batch: [2026-12-03](runs/2026-12-03.md)
+
+
 ## Added 2026-12-02 — 1 new source-linked references
 
 ### Ivailo Ivanov — Taolu
