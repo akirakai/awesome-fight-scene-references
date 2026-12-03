@@ -1,5 +1,30 @@
 # Film / TV Action References
 
+## Added 2026-12-03 — 2 new source-linked references
+
+### RONIN — Jon Fraser
+
+- Category: film-tv
+- Watch / source: https://www.youtube.com/watch?v=4SAT-ggASwg
+- Date / provenance: 2025-03-31 导演上传；2024 Fighting Spirit Film Festival 英国最佳摄影奖；动作设计 Tom Nguyen
+- Action design / study: 极简武士对决，研究姿态、停顿和情绪张力。
+- Camera / editing: 建议对照全景空间与人物近景，分析剪辑如何强化冲突。
+- AI-video takeaway: 用统一光线、清晰剪影和情绪节拍营造电影感。
+- Original Motion Prompt (independent creative suggestion): Original minimalist samurai-inspired theatrical duel, expressive silhouettes, deliberate anticipation, coherent framing and natural movement.
+- Full batch: [2026-12-03](runs/2026-12-03.md)
+
+### Overtime 3 — James Lee
+
+- Category: film-tv
+- Watch / source: https://www.dailymotion.com/video/xb6ixrm
+- Date / provenance: James Lee 上传页；导演兼摄影剪辑 James Lee；动作编排 Lau Chee Hong；具体上传日期未确认
+- Action design / study: MMA风格的虚构双人动作短片，研究表演节奏与身体惯性。
+- Camera / editing: 建议观察不同景别的动作可读性及反应镜头的衔接。
+- AI-video takeaway: 建立写实双人表演、服装及背景一致性的测试。
+- Original Motion Prompt (independent creative suggestion): Two original stunt performers in a gritty cinematic scene, expressive reactions, coherent screen direction, natural momentum and consistent costumes.
+- Full batch: [2026-12-03](runs/2026-12-03.md)
+
+
 ## Added 2026-12-02 — 1 new source-linked references
 
 ### Cinestudy — Fight At Warehouse / Cutting on Motion
