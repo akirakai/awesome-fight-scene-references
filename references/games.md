@@ -1,5 +1,30 @@
 # Game Action References
 
+## Added 2026-12-03 — 2 new source-linked references
+
+### Invincible VS — Agent Spider Gameplay Trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=WOCA2A8C854
+- Date / provenance: 2026-12-01 PlayStation 官方；https://invinciblevs.com/game-updates/agent-spider-gameplay-trailer-invincible-vs
+- Action design / study: 蜘蛛丝式空中移动与角色对白，研究夸张运动和角色个性。
+- Camera / editing: 格斗游戏实机预告，建议比较侧视构图与演出镜头切换。含成人暴力内容。
+- AI-video takeaway: 保持空中轨迹、角色尺度及丝线特效连续；选择非血腥段落。
+- Original Motion Prompt (independent creative suggestion): Original acrobatic superhero game animation, clear aerial trajectories, consistent tether effects, readable side-view composition and playful expressive reactions, no graphic injury.
+- Full batch: [2026-12-03](runs/2026-12-03.md)
+
+### WPCA — Red Mask Standard Spectrum / Field Report 002
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=WPmv0-BNYZw
+- Date / provenance: 2026-11-30 官方7分钟实机发布；https://www.gematsu.com/2026/11/wpca-world-phasebound-control-authority-red-mask-standard-spectrum-gameplay ；备用 https://www.youtube.com/watch?v=7sSvOaEM6C4（12月1日 GameTrailers）
+- Action design / study: 超自然巨型Boss对决，研究角色与怪物的体型、运动幅度及节奏反差。
+- Camera / editing: 完整实机战斗适合观察第三人称构图及环境地标；非正式电影成片。
+- AI-video takeaway: 在动态摄影中锁定巨型角色尺寸与空间参照。
+- Original Motion Prompt (independent creative suggestion): Original supernatural game boss encounter, consistent creature scale, readable third-person framing, stable environmental landmarks and distinct motion rhythms.
+- Full batch: [2026-12-03](runs/2026-12-03.md)
+
+
 ## Added 2026-12-02 — 1 new source-linked references
 
 ### The Blood of Dawnwalker — Combat & Boss Gameplay (Kephket)
