@@ -1,5 +1,30 @@
 # Stunt & Choreography References
 
+## Added 2026-12-03 — 2 new source-linked references
+
+### Marissa Labog vs PeiPei Yuan — Fight Practice
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/133157941
+- Date / provenance: LBP Stunts Chicago 原始发布；Emmanuel Manzanares 编舞、摄影、剪辑；上传日期未确认
+- Action design / study: 两名专业演员的周末动作训练，适合低复杂度双人参考。
+- Camera / editing: 建议选取双方同框的连续段落，研究表演反应与切镜前后的姿态。
+- AI-video takeaway: 锁定两人外形与空间关系，检验动作复刻是否引入随机动作。
+- Original Motion Prompt (independent creative suggestion): Two distinct professional stunt performers, continuous theatrical choreography, natural body motion, coherent framing and consistent spatial relationships.
+- Full batch: [2026-12-03](runs/2026-12-03.md)
+
+### Nate Hitpas vs Alex Hashioka — Fight Practice
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/878597527
+- Date / provenance: LBP Stunts Chicago 原始发布；Emmanuel Manzanares 编舞、摄影、剪辑；上传日期未确认
+- Action design / study: 双人动作排练，配乐取自 Samurai Champloo 原声；研究动作与音乐的节奏关系。
+- Camera / editing: 建议观察音乐重拍、动作姿态与剪辑点是否对齐。
+- AI-video takeaway: 先锁定动作参考时间轴，再用原创或获授权音轨做节奏匹配。
+- Original Motion Prompt (independent creative suggestion): Two original theatrical stunt performers, clear poses, consistent motion timing, rhythmic editorial accents and stable identities.
+- Full batch: [2026-12-03](runs/2026-12-03.md)
+
+
 ## Added 2026-12-02 — 2 new source-linked references
 
 ### Jeremy Marinas vs Brendon Huor and Jimmy Chhiu — Fight Practice (2014)
