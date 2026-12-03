@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-02
+## Latest additions — 2026-12-03
+
+**10 source-linked action references.** Includes recent gameplay, classic stunt rehearsal and AI action research where available, original motion prompts and verification limitations.
+
+[Full 2026-12-03 batch](references/runs/2026-12-03.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-02
 
 **8 source-linked action references.** Highlights: Cinestudy match-on-action editing exercise, LBP stunt rehearsals, and a recent AI-assisted Roblox animation demo. Includes original motion prompts and viewing limitations.
 
