@@ -1,5 +1,19 @@
 # Anime Action References
 
+## Added 2026-12-03 — 1 new source-linked references
+
+### BORUTO — Naruto and Sasuke vs Momoshiki
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=v_q3HcUCUkc
+- Date / provenance: 2024-11-25 Crunchyroll 官方短片；原作第65集
+- Action design / study: 双主角协作对抗，研究不同角色的动作语言与同步节拍。
+- Camera / editing: 短视频节选，建议观察角色轮廓、构图和动作方向；不等于完整原片。
+- AI-video takeaway: 让两名角色有清晰而不同的运动特征，并保持视觉焦点。
+- Original Motion Prompt (independent creative suggestion): Original anime team-up action, distinct character silhouettes, coordinated theatrical timing, expressive poses and coherent screen direction.
+- Full batch: [2026-12-03](runs/2026-12-03.md)
+
+
 ## Added 2026-12-02 — 1 new source-linked references
 
 ### BAKI-DOU: The Invincible Samurai Part 2 — Musashi Fight Compilation
