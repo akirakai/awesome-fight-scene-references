@@ -1,5 +1,20 @@
 # Film / TV Action References
 
+## Added 2026-12-04 — 1 new source-linked references
+
+### Street Fighter (2026) — Blanka vs Ryu
+
+- Category: film-tv
+- Watch / source: https://www.youtube.com/watch?v=gY2vJKgV6-I
+- Date / provenance: JoBlo Movie Clips 2026-12-01；索引 https://allsnsrank.com/youtube/video/gY2vJKgV6-I ；官方短版 https://www.youtube.com/watch?v=URubLy-Sr-E ；授权预告 https://www.youtube.com/watch?v=jj1jfmGGovo ；https://www.pushsquare.com/news/2026/07/blankas-introduction-in-the-street-fighter-movie-is-just-perfect
+- Action design / study: 游戏改编的虚构角色对抗，重点是体态反差、表演与超能力特效的连接。
+- Camera / editing: 以电影节选研究全景交代、人物反应与电光效果；不同版本可能有画面交集。12月1日版无法直接抓取，官方短版为备用。
+- AI-video takeaways: 特效照明一致、角色剪影与体型差异、动作和反应同步。
+- Tags: film-tv, motion-reference, visual-continuity
+- Motion prompt (original creative suggestion): Two original arcade-inspired adult characters perform stylized cinematic stunt choreography, contrasting silhouettes, synchronized electric light effects, coherent reaction shots and full-speed motion.
+- Full batch: [2026-12-04](runs/2026-12-04.md)
+
+
 ## Added 2026-12-03 — 2 new source-linked references
 
 ### RONIN — Jon Fraser
