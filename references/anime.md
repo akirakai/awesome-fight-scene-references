@@ -1,5 +1,20 @@
 # Anime Action References
 
+## Added 2026-12-04 — 1 new source-linked references
+
+### BAKI-DOU — Climax PV
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=KTGFXDgmzYY
+- Date / provenance: 2026-12-03 12:00；TMS官方视频索引 https://yutura.net/channel/19684/video/KTGFXDgmzYY/ ；报道 https://mantan-web.jp/article/20261202dog00m200032000a.html
+- Action design / study: 宫本武藏过往对决回顾及与刃牙决战预告；研究不同角色的姿态、表情和视觉张力。
+- Camera / editing: 预告蒙太奇，适合研究回顾到新冲突的节奏与构图，不是完整最终决战；可能与已收录武藏集锦重叠部分画面。直接抓取失败。
+- AI-video takeaways: 夸张关键姿势、情绪铺垫、反应剪辑与角色轮廓。
+- Tags: anime, motion-reference, visual-continuity
+- Motion prompt (original creative suggestion): A stylized anime montage of original adult arena rivals, expressive key poses, clear silhouettes, rhythmic reaction shots and escalating visual tension, no graphic injury.
+- Full batch: [2026-12-04](runs/2026-12-04.md)
+
+
 ## Added 2026-12-03 — 1 new source-linked references
 
 ### BORUTO — Naruto and Sasuke vs Momoshiki
