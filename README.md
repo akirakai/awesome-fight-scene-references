@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-03
+## Latest additions — 2026-12-04
+
+**8 source-linked action references.** Highlights: December 3 Bandai Namco DLC and BAKI-DOU climax PV, December 1 AI arena model comparison, and a 15-second cross-location action study. Includes original motion prompts and verification limitations.
+
+[Full 2026-12-04 batch](references/runs/2026-12-04.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-03
 
 **10 source-linked action references.** Includes recent gameplay, classic stunt rehearsal and AI action research where available, original motion prompts and verification limitations.
 
