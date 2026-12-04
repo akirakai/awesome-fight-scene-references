@@ -1,5 +1,20 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-04 — 1 new source-linked references
+
+### Eyup Sah Ozturk — Traditional Barehand Taolu
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/public/videos/eyup-sah-ozturk-traditional-barehand-taolu
+- Date / provenance: 2026-02-05；EUWUSHU.TV；3:42
+- Action design / study: 单人传统武术套路；研究重心转换、收势和动作轮廓。
+- Camera / editing: 建议取全身可见的连续段落，观察脚底与画面边缘；具体机位未逐帧核验。
+- AI-video takeaways: 单人运动基准、脚底稳定、真实动作速度。
+- Tags: martial-arts, motion-reference, visual-continuity
+- Motion prompt (original creative suggestion): An original adult martial arts performer demonstrates a flowing theatrical form in full-body framing, stable ground contact, natural momentum and consistent rhythm.
+- Full batch: [2026-12-04](runs/2026-12-04.md)
+
+
 ## Added 2026-12-03 — 1 new source-linked references
 
 ### Artiom Sergijenko — Taolu
