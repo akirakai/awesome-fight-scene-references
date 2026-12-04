@@ -1,5 +1,32 @@
 # Game Action References
 
+## Added 2026-12-04 — 2 new source-linked references
+
+### MY HERO ACADEMIA: All's Justice — Nezu & Spinner DLC Trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=FnFQovnqSHM
+- Date / provenance: 2026-12-03；BANDAI NAMCO Europe 官方；发行公告 https://www.gamespress.com/en-US/MY-HERO-ACADEMIA-ALLS-JUSTICE-RELEASES-NEW-DLC-CHARACTER-NEZU-ALONG-WI ；美版 https://youtu.be/z_3lmFrIyCQ
+- Action design / study: 角色技能展示；小体型智慧型角色与不同风格角色的反差。
+- Camera / editing: 角色展示型预告，适合比较技能特写、第三人称战斗视角和剪辑节拍，而非作为不间断动作实录。
+- AI-video takeaways: 小角色保持尺寸一致、技能特效不遮挡主要动作、不同角色独立运动语言。
+- Tags: games, motion-reference, visual-continuity
+- Motion prompt (original creative suggestion): Two original stylized arena characters with contrasting proportions demonstrate distinct theatrical movement styles, readable third-person framing and synchronized visual effects.
+- Full batch: [2026-12-04](runs/2026-12-04.md)
+
+### 腾讯《狩》— 首支PV及实机演示
+
+- Category: games
+- Watch / source: https://www.bilibili.com/video/BV1931AzhE1q/
+- Date / provenance: 2026-11-25；报道 https://automaton-china.com/all/article/news/20261125-32732-teng-xun-dong-zuo-xin-zuo-shou/ ；B站直接抓取未成功
+- Action design / study: 街头风格3D近战竞技结合跑酷和高光演出机制 SHOTIME；研究场景移动与人物动作的衔接。
+- Camera / editing: 建议比较实机连续视角和高光演出镜头的切换；报道将两段指向同一B站入口，未核实分P。
+- AI-video takeaways: 立体场景连续性、角色造型稳定、跟拍与演出切换。
+- Tags: games, motion-reference, visual-continuity
+- Motion prompt (original creative suggestion): Original streetwear-clad adult game characters move through a colorful urban arena in a stylized action performance, coherent tracking camera, consistent environmental landmarks and energetic transitions.
+- Full batch: [2026-12-04](runs/2026-12-04.md)
+
+
 ## Added 2026-12-03 — 2 new source-linked references
 
 ### Invincible VS — Agent Spider Gameplay Trailer
