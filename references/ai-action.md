@@ -1,5 +1,32 @@
 # AI Action References
 
+## Added 2026-12-04 — 2 new source-linked references
+
+### Bare-handed Fight Through Three Places — boke_ai / Kling 4.0
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2112740231497859258/
+- Date / provenance: 2026-10-21；15秒；原帖 https://x.com/boke_ai/status/2112740231497859258 ；模型由来源归属
+- Action design / study: 两名女性角色在公寓走廊、玄关与室外楼梯间进行连续虚构动作表演；研究跨空间运动。
+- Camera / editing: 来源描述为连续动作；重点检查跨空间跟拍、场景连接、人物出入画以及切镜前后状态；未确认是否真正无剪辑。
+- AI-video takeaways: 场景拓扑、固定地标、衣着和人物状态连续。
+- Tags: ai-action, motion-reference, visual-continuity
+- Motion prompt (original creative suggestion): A 15-second continuous cinematic stunt performance by two original adult characters moving through connected interior and exterior sets, coherent camera tracking, stable geography and persistent costume details.
+- Full batch: [2026-12-04](runs/2026-12-04.md)
+
+### Arena Fight — Heather Cooper / Kling 4.0 vs Seedance 2.5
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2127869372375134345/
+- Date / provenance: 2026-12-01；33.6秒对照；原帖 https://x.com/HBCoop_/status/2127869372375134345 ；Niji 8设计角色和竞技场，来源归属两种视频模型
+- Action design / study: 机器人与有角幻想战士的动作对照，研究角色体型、剪影和重量感。
+- Camera / editing: 建议对比相同设计素材下的镜头可读性、反应节奏和角色一致性；非严格控制变量的评测，未核实模型优劣。
+- AI-video takeaways: 统一角色和场景参考，分模型比较动作连续性、相机、特效。
+- Tags: ai-action, motion-reference, visual-continuity
+- Motion prompt (original creative suggestion): An original android and horned fantasy performer share a stylized arena stage, contrasting silhouettes, believable theatrical momentum, readable camera framing and consistent character proportions.
+- Full batch: [2026-12-04](runs/2026-12-04.md)
+
+
 ## Added 2026-12-03 — 2 new source-linked references
 
 ### Last Fly — Magnific Creative Hub
