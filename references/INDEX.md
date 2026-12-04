@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-04 — 8 curated action / motion references
+
+- **martial-arts (1):** Eyup Sah Ozturk — Traditional Barehand Taolu.
+- **film-tv (1):** Street Fighter (2026) — Blanka vs Ryu.
+- **games (2):** MY HERO ACADEMIA: All's Justice — Nezu & Spinner DLC Trailer; 腾讯《狩》— 首支PV及实机演示.
+- **anime (1):** BAKI-DOU — Climax PV.
+- **stunt-choreography (1):** Alex Hashioka vs Bryan Sloyer — Karambit Fight Practice.
+- **ai-action (2):** Bare-handed Fight Through Three Places — boke_ai / Kling 4.0; Arena Fight — Heather Cooper / Kling 4.0 vs Seedance 2.5.
+
+[Full batch](runs/2026-12-04.md)
+
 ## 2026-12-03 — 10 curated action / motion references
 
 - **martial-arts (1):** Artiom Sergijenko — Taolu.
