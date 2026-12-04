@@ -1,5 +1,20 @@
 # Stunt & Choreography References
 
+## Added 2026-12-04 — 1 new source-linked references
+
+### Alex Hashioka vs Bryan Sloyer — Karambit Fight Practice
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/94641856
+- Date / provenance: LBP Stunts Chicago；Emmanuel Manzanares 编舞、摄影、剪辑；上传日期未确认
+- Action design / study: 专业虚构道具表演，灰色卫衣与白色连帽衫提供清晰的视觉区分。
+- Camera / editing: 建议选择双人同框段落检查轮廓分离、动作衔接和道具连续性；非实战教程。
+- AI-video takeaways: 衣服颜色锁定、角色身份、道具外观和自然表演节拍。
+- Tags: stunt-choreography, motion-reference, visual-continuity
+- Motion prompt (original creative suggestion): Two original adult stunt performers in contrasting gray and white outfits perform a rehearsed cinematic exchange with harmless stage props, readable framing, consistent identities and natural reactions.
+- Full batch: [2026-12-04](runs/2026-12-04.md)
+
+
 ## Added 2026-12-03 — 2 new source-linked references
 
 ### Marissa Labog vs PeiPei Yuan — Fight Practice
