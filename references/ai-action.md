@@ -1,5 +1,18 @@
 # AI Action References
 
+## Added 2026-12-05 — 1 new source-linked references
+
+### Dead End — Vu TC Nguyen / Seedance 2.5
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=flTgEYK8Y4w
+- Date / provenance: 2026-08-25；作者公开约84秒、20个追踪任务、约9个一次生成保留项；Seedance 2.5 via Kie、Nano Banana Pro、Topaz、DaVinci Resolve
+- Action design / study: 写实虚构巷道动作短片；价值在可复用的首尾参考图锁定和候选筛选流程。
+- Camera / editing: 作者说明先锁首尾参考图、480p生成含原生音频、剪辑后对保留片段升至1080；具体运镜待看片。
+- AI-video takeaways: 首尾帧约束、低分辨率试生成、生成失败分类与成片后处理；成本为作者报告的 credits，不等于货币。
+- Original Motion Prompt (independent creative suggestion): Follow the supplied start and end reference frames for a fictional cinematic stunt scene. Preserve character identity, environment geometry, action timing and screen direction. Maintain natural full-speed motion and coherent editing with synchronized sound; no arbitrary slow motion.
+- Full batch: [2026-12-05](runs/2026-12-05.md)
+
 ## Added 2026-12-04 — 2 new source-linked references
 
 ### Bare-handed Fight Through Three Places — boke_ai / Kling 4.0
