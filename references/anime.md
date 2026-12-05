@@ -1,5 +1,29 @@
 # Anime Action References
 
+## Added 2026-12-05 — 2 new source-linked references
+
+### The Ribbon Hero — Sapphire Defeats the Nergal
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=O10Ak6ZQa70
+- Date / provenance: 2026-08-08；Netflix Anime 官方
+- Action design / study: 超能力觉醒与怪物对抗，研究人物情绪、力量表现和体型反差。
+- Camera / editing: 建议比较人物反应与效果镜头的节奏；具体剪辑待看片。
+- AI-video takeaways: 能量特效同步、角色轮廓和情绪递进。
+- Original Motion Prompt (independent creative suggestion): Original anime heroine confronting a mythical creature, expressive key poses, clearly readable silhouettes, synchronized supernatural effects and coherent screen direction.
+- Full batch: [2026-12-05](runs/2026-12-05.md)
+
+### He Who Stole Breath — Layth NKL Rose
+
+- Category: anime
+- Watch / source: https://vimeo.com/1100300391
+- Date / provenance: 2025 年英国独立动画；导演、动画、声音与剪辑：Layth NKL Rose；预告 https://vimeo.com/1100310833
+- Action design / study: 风与火两种元素角色的运动对比；作者明确实验冲击帧、视觉节奏与特效。
+- Camera / editing: 建议逐段研究 impact frames、色彩对比及特效出现与消失的时机。
+- AI-video takeaways: 通过简化角色轮廓突出特效，短暂冲击帧、不同角色的运动语言。
+- Original Motion Prompt (independent creative suggestion): Two original elemental fantasy performers in a surreal arena, wind and fire visual motifs, distinct silhouettes, brief stylized impact frames, synchronized effects and expressive continuous motion.
+- Full batch: [2026-12-05](runs/2026-12-05.md)
+
 ## Added 2026-12-04 — 1 new source-linked references
 
 ### BAKI-DOU — Climax PV
