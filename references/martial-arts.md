@@ -1,5 +1,18 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-05 — 1 new source-linked references
+
+### Duilian — IWUF Official Choreographed Sparring
+
+- Category: martial-arts
+- Watch / source: https://www.youtube.com/watch?v=rKfLxmMj7SM
+- Date / provenance: 2024-11-20；WUSHU TV / IWUF 官方
+- Action design / study: 对练表演，以同步、腾跃、翻滚和落地形成节奏。
+- Camera / editing: 建议选双人同框的连续段落，研究完整身体轮廓；具体机位未逐帧核验。
+- AI-video takeaways: 双角色动作时间轴、落地稳定性、全身可读性。
+- Original Motion Prompt (independent creative suggestion): Two original adult wushu performers in a choreographed exhibition, synchronized theatrical movements and acrobatic poses, full-body framing, stable floor contact, natural momentum and continuous tempo.
+- Full batch: [2026-12-05](runs/2026-12-05.md)
+
 ## Added 2026-12-04 — 1 new source-linked references
 
 ### Eyup Sah Ozturk — Traditional Barehand Taolu
