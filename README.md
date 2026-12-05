@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-04
+## Latest additions — 2026-12-05
+
+**9 source-linked action references.** Highlights: Burn Nor Blaze and Elta official gameplay, independent elemental animation, and Dead End's documented Seedance workflow. Includes independent motion prompts and verification limitations.
+
+[Full 2026-12-05 batch](references/runs/2026-12-05.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-04
 
 **8 source-linked action references.** Highlights: December 3 Bandai Namco DLC and BAKI-DOU climax PV, December 1 AI arena model comparison, and a 15-second cross-location action study. Includes original motion prompts and verification limitations.
 
