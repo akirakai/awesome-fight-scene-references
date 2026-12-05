@@ -1,5 +1,29 @@
 # Stunt & Choreography References
 
+## Added 2026-12-05 — 2 new source-linked references
+
+### Jim Priz vs Alex Hashioka — Fight Practice
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/55709113
+- Date / provenance: LBP Stunts Chicago；Emmanuel Manzanares 编舞、摄影、剪辑；上传日期未确认
+- Action design / study: 专业双人排练，黑色与条纹服装便于跟踪角色。
+- Camera / editing: 建议选择双人连续同框片段建立运动参考，比较姿势与动作反应；机位待看片。
+- AI-video takeaways: 高速角色身份锁定、动作节拍、空间连续性。
+- Original Motion Prompt (independent creative suggestion): Two original adult stunt performers in contrasting black and striped outfits, continuous theatrical choreography, clear full-body poses, stable identities and natural movement timing.
+- Full batch: [2026-12-05](runs/2026-12-05.md)
+
+### Thief vs Enforcer
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/299318006
+- Date / provenance: Benjamin N Redic II；Erica Mungor 和 Angelica-Naia Gabor；上传日期未确认
+- Action design / study: 围绕虚构物件争夺的双人动作场景，研究表演动机与道具状态。
+- Camera / editing: 建议观察双人构图、道具出入画和动作匹配剪辑；具体镜头未核验。
+- AI-video takeaways: 女性角色身份一致性、道具持久性与动作叙事。
+- Original Motion Prompt (independent creative suggestion): Two original adult stunt performers in a fictional artifact-themed scene, readable theatrical choreography, consistent prop appearance and location, coherent camera coverage and expressive reactions.
+- Full batch: [2026-12-05](runs/2026-12-05.md)
+
 ## Added 2026-12-04 — 1 new source-linked references
 
 ### Alex Hashioka vs Bryan Sloyer — Karambit Fight Practice
