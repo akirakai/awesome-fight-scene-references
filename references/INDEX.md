@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-05 — 9 curated action / motion references
+
+- **martial-arts (1):** Duilian — IWUF Official Choreographed Sparring.
+- **film-tv (1):** CALL ME DADA — Martial Arts Action Short.
+- **games (2):** Burn Nor Blaze — Gameplay Reveal; Elta: Defy All Gods — Companion Gameplay Trailer.
+- **anime (2):** The Ribbon Hero — Sapphire Defeats the Nergal; He Who Stole Breath — Layth NKL Rose.
+- **stunt-choreography (2):** Jim Priz vs Alex Hashioka — Fight Practice; Thief vs Enforcer.
+- **ai-action (1):** Dead End — Vu TC Nguyen / Seedance 2.5.
+
+[Full batch](runs/2026-12-05.md)
+
 ## 2026-12-04 — 8 curated action / motion references
 
 - **martial-arts (1):** Eyup Sah Ozturk — Traditional Barehand Taolu.
