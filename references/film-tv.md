@@ -1,5 +1,18 @@
 # Film / TV Action References
 
+## Added 2026-12-05 — 1 new source-linked references
+
+### CALL ME DADA — Martial Arts Action Short
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/1080810869
+- Date / provenance: Dan Smith / Evocative Films；曼谷拍摄；Ron Smoorenburg 动作编舞；日期未确认
+- Action design / study: 低预算独立动作黑色喜剧，研究人物性格与动作表演反差。
+- Camera / editing: 建议比较全景、中景和喜剧反应镜头的节拍；实际镜头顺序待看片。
+- AI-video takeaways: 低预算场景质感、角色表演与动作结合、喜剧反应节奏。
+- Original Motion Prompt (independent creative suggestion): A compact cinematic action-comedy scene with original adult stunt performers, expressive reaction beats, clear silhouettes, grounded locations and coherent match-on-action editing.
+- Full batch: [2026-12-05](runs/2026-12-05.md)
+
 ## Added 2026-12-04 — 1 new source-linked references
 
 ### Street Fighter (2026) — Blanka vs Ryu
