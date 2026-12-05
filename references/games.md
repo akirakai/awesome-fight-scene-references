@@ -1,5 +1,29 @@
 # Game Action References
 
+## Added 2026-12-05 — 2 new source-linked references
+
+### Burn Nor Blaze — Gameplay Reveal
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=bHfK5Lggm9o
+- Date / provenance: 库洛游戏 2026-12-03 官方日文公告；12月2日媒体报道 https://www.invenglobal.com/articles/29447/kuro-games-reveals-new-multiplayer-action-title-burn-nor-blaze ；官方新闻稿 https://prtimes.jp/main/html/rd/p/000000038.000144940.html
+- Action design / study: 四角色协同挑战大型 Boss，角色个性化动作与团队特效。
+- Camera / editing: 实机与部分演出混合，建议研究第三人称镜头、团队同框和空间比例。
+- AI-video takeaways: 多人身份稳定、巨型角色尺度、特效分层和位置连续性。
+- Original Motion Prompt (independent creative suggestion): Four distinct original fantasy characters and one colossal fictional creature in an industrial fantasy arena, clearly separated silhouettes, coordinated theatrical movement, consistent scale, controlled tracking camera and layered effects.
+- Full batch: [2026-12-05](runs/2026-12-05.md)
+
+### Elta: Defy All Gods — Companion Gameplay Trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=7RwLLzOXXuo
+- Date / provenance: 2026-12-03；Focus Entertainment 官方；https://www.focus-entmt.com/en/news/elta-defy-all-gods-featured-at-the-pc-gaming-show-with-a-new-gameplay-trailer-ahead-of-the-february-2-release
+- Action design / study: 人类主角与龙神伙伴共同移动和表演，元素能力与平台动作结合。
+- Camera / editing: 建议研究横向关卡构图、双主体同步和效果出现的时机；预告不是连续实录。
+- AI-video takeaways: 主角与非人类伙伴的运动同步、元素特效与角色位置绑定。
+- Original Motion Prompt (independent creative suggestion): An original fantasy hero and small dragon companion traverse a side-view fantasy arena, coordinated theatrical movement, readable silhouettes, consistent companion scale and synchronized elemental light effects.
+- Full batch: [2026-12-05](runs/2026-12-05.md)
+
 ## Added 2026-12-04 — 2 new source-linked references
 
 ### MY HERO ACADEMIA: All's Justice — Nezu & Spinner DLC Trailer
