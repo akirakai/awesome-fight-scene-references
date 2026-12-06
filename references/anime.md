@@ -1,5 +1,18 @@
 # Anime Action References
 
+## Added 2026-12-06 — 1 new source-linked references
+
+### Scissor Seven Season 5 — Taking the Fight to New Heights
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=J8AHh8DpoKc
+- Date / provenance: 2026-02-23；Netflix Anime 官方，《伍六七》第五季
+- Action design / study: 伍六七与欧阳赞在飞剑交通工具上发生冲突，移动平台提供特殊的动作与喜剧条件。
+- Camera / editing: 建议对比随平台运动的镜头与背景视差；具体切镜未核验。
+- AI-video takeaways: 平台相对坐标、背景视差、角色稳定性与喜剧节奏。
+- Original Motion Prompt (independent creative suggestion): Two original animated performers in a playful aerial stunt exchange on a fantastical moving platform, coherent background parallax, expressive reactions and stable relative positions.
+- Full batch: [2026-12-06](runs/2026-12-06.md)
+
 ## Added 2026-12-05 — 2 new source-linked references
 
 ### The Ribbon Hero — Sapphire Defeats the Nergal
