@@ -1,5 +1,18 @@
 # Film / TV Action References
 
+## Added 2026-12-06 — 1 new source-linked references
+
+### Hogger — stunt scene behind the scenes
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/679361898
+- Date / provenance: 2022 年短片；导演 Stephen Koepfer；完整电影入口 https://vimeo.com/675724667 （未能独立打开）
+- Action design / study: 真实片场特技表演，武术学校被布置成酒吧；适合研究表演和场景设计的关系。
+- Camera / editing: 幕后素材而非完整打斗成片，建议对比排练、机位与成片；具体镜头待看片。
+- AI-video takeaways: 场景锚点、道具状态、演员运动与摄影机分离控制。
+- Original Motion Prompt (independent creative suggestion): A fictional theatrical stunt scene in a compact bar set, stable furniture layout, consistent performer appearances and readable movements, coherent camera framing.
+- Full batch: [2026-12-06](runs/2026-12-06.md)
+
 ## Added 2026-12-05 — 1 new source-linked references
 
 ### CALL ME DADA — Martial Arts Action Short
