@@ -1,5 +1,18 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-06 — 1 new source-linked references
+
+### IWUF 3rd Taolu World Cup — Majdurano Sain / Abel Lim
+
+- Category: martial-arts
+- Watch / source: https://www.youtube.com/watch?v=pnNiepv4yYw
+- Date / provenance: 2025-04-01；WUSHU TV (IWUF) 官方，男子对练金牌表演
+- Action design / study: 双人预编排套路，可研究同步动作与腾跃、落地的节奏；具体动作顺序未核验。
+- Camera / editing: 建议截取双人全身同框的连续段，避免比赛镜头切换破坏动作参考。
+- AI-video takeaways: 双角色姿势时间轴、身体轮廓、脚底稳定性。
+- Original Motion Prompt (independent creative suggestion): Two original adult performers in a synchronized wushu exhibition, readable full-body silhouettes, consistent timing and grounded landings, steady wide framing.
+- Full batch: [2026-12-06](runs/2026-12-06.md)
+
 ## Added 2026-12-05 — 1 new source-linked references
 
 ### Duilian — IWUF Official Choreographed Sparring
