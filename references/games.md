@@ -1,5 +1,29 @@
 # Game Action References
 
+## Added 2026-12-06 — 2 new source-linked references
+
+### SlashZero — STELLAR Character Gameplay Showcase
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=tv-8z7j1EeM
+- Date / provenance: 2026-12-03；PlayStation 官方；资料 https://www.gematsu.com/2026/12/slashzero-stellar-reveal-trailer-screenshots
+- Action design / study: 拳击风格角色的快速位移与停顿，研究角色独特运动语言。
+- Camera / editing: 3D 横版游戏视角；建议研究稳定侧向构图、人物剪影与特效分层。
+- AI-video takeaways: 横向运动方向、短促加速节拍、风格化特效。
+- Original Motion Prompt (independent creative suggestion): Original stylized cyberpunk arcade characters, crisp lateral composition, rhythmic accelerations and expressive key poses, consistent silhouettes and restrained visual effects.
+- Full batch: [2026-12-06](runs/2026-12-06.md)
+
+### Tenjutsu — PC Gaming Show Most Wanted 2026 gameplay trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=UBqG4esOro8
+- Date / provenance: 2026-12-03；PC Gamer 嵌入原视频 https://www.pcgamer.com/games/roguelike/with-slick-kinetic-combat-and-dead-cells-dna-tenjutsu-looks-like-one-of-the-coolest-games-of-2027-in-this-new-trailer/ ；10月28日发行商备用视频 https://www.youtube.com/watch?v=N_1R-Q-CS68
+- Action design / study: 连续快速动作、环境反馈与风格化运动惯性。
+- Camera / editing: 媒体明确描述三分之四视角；建议研究固定空间参照下的多人动态构图。
+- AI-video takeaways: 多角色轨迹、房间空间连续性、像素动画节拍。
+- Original Motion Prompt (independent creative suggestion): An original top-down pixel-art action sequence in a compact fictional room, consistent three-quarter camera, readable character trajectories, lively environmental reactions and coherent animation timing.
+- Full batch: [2026-12-06](runs/2026-12-06.md)
+
 ## Added 2026-12-05 — 2 new source-linked references
 
 ### Burn Nor Blaze — Gameplay Reveal
