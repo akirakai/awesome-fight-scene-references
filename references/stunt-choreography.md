@@ -1,5 +1,29 @@
 # Stunt & Choreography References
 
+## Added 2026-12-06 — 2 new source-linked references
+
+### Fight Demo — Yana Gold
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/336169803
+- Date / provenance: Tyler Williams 原始发布；日期未确认；作者称排练教学3小时、拍摄不到4小时
+- Action design / study: 三人表演（2 vs 1），研究不同演员经验下的编舞可读性。
+- Camera / editing: 建议选三人同框片段，比较反应节拍与镜头切换；未核验具体运镜。
+- AI-video takeaways: 三人身份锁定、不同角色运动节拍、表演反应。
+- Original Motion Prompt (independent creative suggestion): Three original adult stunt performers in a rehearsed cinematic sequence, distinct costumes, readable silhouettes and consistent positions, natural reaction timing and continuous tempo.
+- Full batch: [2026-12-06](runs/2026-12-06.md)
+
+### Deconstructing a Fight Sequence — Division pre-production
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/14882400
+- Date / provenance: Sen3Productions 原始发布；Zachary Leo 动作编舞；日期未确认
+- Action design / study: 独立短片 Division 的动作设计过程，研究从编排到拍摄的转换。
+- Camera / editing: 幕后过程素材；建议区分排练镜头与正式机位，而非将幕后剪辑当作连续动作。
+- AI-video takeaways: 动作预演、关键姿势、摄影机与表演解耦。
+- Original Motion Prompt (independent creative suggestion): A cinematic previs of a fictional stunt performance, clear key poses, stable character blocking and repeatable camera framing, preserve timing between rehearsal and final render.
+- Full batch: [2026-12-06](runs/2026-12-06.md)
+
 ## Added 2026-12-05 — 2 new source-linked references
 
 ### Jim Priz vs Alex Hashioka — Fight Practice
