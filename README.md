@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-05
+## Latest additions — 2026-12-06
+
+**8 source-linked action references.** Highlights: December 3 SlashZero STELLAR and Tenjutsu trailers, Scissor Seven aerial-platform action, Yana Gold stunt demo and a two-image Seedance workflow. Includes original motion prompts and verification limitations.
+
+[Full 2026-12-06 batch](references/runs/2026-12-06.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-05
 
 **9 source-linked action references.** Highlights: Burn Nor Blaze and Elta official gameplay, independent elemental animation, and Dead End's documented Seedance workflow. Includes independent motion prompts and verification limitations.
 
