@@ -1,5 +1,18 @@
 # AI Action References
 
+## Added 2026-12-06 — 1 new source-linked references
+
+### Tadango / Studio Fake — I Made This Entire Action Scene With Just 2 Images
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=2brlSGxRa-Q
+- Date / provenance: 2026-06-02；作者公开 Seedance 2 via Runway 与 LumaFusion；00:11 成片、02:01 第一段7镜头拆解、04:58 评价
+- Action design / study: 两张角色参考图生成废墟涩谷的虚构动作场景，分两个视频文件制作。
+- Camera / editing: 作者公开多镜头设计与分段生成过程；建议检查跨段角色状态、构图及场景一致性。
+- AI-video takeaways: 少量角色参考图、分段生成、跨段连续性、音效与动作同步。
+- Original Motion Prompt (independent creative suggestion): Use two original character reference images for a cinematic fictional stunt sequence in a ruined city intersection. Keep identities, lighting and scene geometry consistent across two clips, with coherent camera movement, match-on-action cuts and full-speed motion.
+- Full batch: [2026-12-06](runs/2026-12-06.md)
+
 ## Added 2026-12-05 — 1 new source-linked references
 
 ### Dead End — Vu TC Nguyen / Seedance 2.5
