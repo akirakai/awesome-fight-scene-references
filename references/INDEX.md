@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-06 — 8 curated action / motion references
+
+- **martial-arts (1):** IWUF 3rd Taolu World Cup — Majdurano Sain / Abel Lim.
+- **film-tv (1):** Hogger — stunt scene behind the scenes.
+- **games (2):** SlashZero — STELLAR Character Gameplay Showcase; Tenjutsu — PC Gaming Show Most Wanted 2026 gameplay trailer.
+- **anime (1):** Scissor Seven Season 5 — Taking the Fight to New Heights.
+- **stunt-choreography (2):** Fight Demo — Yana Gold; Deconstructing a Fight Sequence — Division pre-production.
+- **ai-action (1):** Tadango / Studio Fake — I Made This Entire Action Scene With Just 2 Images.
+
+Batch: [references/runs/2026-12-06.md](runs/2026-12-06.md)
+
 ## 2026-12-05 — 9 curated action / motion references
 
 - **martial-arts (1):** Duilian — IWUF Official Choreographed Sparring.
