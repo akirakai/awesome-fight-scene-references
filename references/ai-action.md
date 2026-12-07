@@ -1,5 +1,29 @@
 # AI Action References
 
+## Added 2026-12-07 — 2 new source-linked references
+
+### Kitchen fight scene — Seedance 2.5 vs Gemini Omni 1.2 Flash
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2118978187707486571/
+- Date / provenance: 2026-11-07；@fxmqs 原帖 https://x.com/fxmqs/status/2118978187707486571 ；10.1秒并排视频。
+- Action design / study: 同一厨房动作提示词对照；作者偏好 Seedance，具体动作质量未独立验证。
+- Camera / editing: 上下并排比较，可检查镜头变化、角色与背景一致性；提示词全文未公开。
+- AI-video takeaways: 双屏同步质检、道具持续性、相同输入下的运动差异。
+- Original Motion Prompt (independent creative suggestion): A fictional kitchen stunt sequence, stable set geometry, distinct character identities, continuous full-speed theatrical action and coherent camera framing.
+- Full batch: [2026-12-07](runs/2026-12-07.md)
+
+### Airah — 30-second elevator martial arts prompt
+
+- Category: ai-action
+- Watch / source: https://x.com/HeyAirahAi/status/2121583698747548118
+- Date / provenance: 2026-11-14 作者发布，据11月15日解析 https://tau-home.com/en/post/seedance-2-5-cinematic-action-prompt-structure/ ；Seedance 2.5
+- Action design / study: 六段式电梯场景，研究从叙事铺垫到连续动作的过渡。
+- Camera / editing: 时间窗口、视觉风格和一致性约束分开；成片及原帖播放未独立验证。
+- AI-video takeaways: 封闭场景几何、门状态、人物连续性；可测试简短提示词与分段提示词。
+- Original Motion Prompt (independent creative suggestion): A cinematic fictional elevator stunt scene with stable room geometry, coherent door states, expressive character reactions and consistent temporal continuity.
+- Full batch: [2026-12-07](runs/2026-12-07.md)
+
 ## Added 2026-12-06 — 1 new source-linked references
 
 ### Tadango / Studio Fake — I Made This Entire Action Scene With Just 2 Images

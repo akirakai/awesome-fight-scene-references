@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-07 — 8 curated action / motion references
+
+- **martial-arts (1):** 8th Nordic Open Wushu Championships — Taolu 1 Morning Session.
+- **film-tv (1):** Xing Yi Quan Short Film — Keith Min.
+- **games (1):** Blighted — Developer Overview & Demo Announcement.
+- **anime (2):** Cyberpunk: Edgerunners 2 — The Fight For Capri; Demon Slayer: Infinity Castle I — Shinobu vs. Doma.
+- **stunt-choreography (1):** Fight Choreography practices — Jim Ng.
+- **ai-action (2):** Kitchen fight scene — Seedance 2.5 vs Gemini Omni 1.2 Flash; Airah — 30-second elevator martial arts prompt.
+
+Batch: [references/runs/2026-12-07.md](runs/2026-12-07.md)
+
 ## 2026-12-06 — 8 curated action / motion references
 
 - **martial-arts (1):** IWUF 3rd Taolu World Cup — Majdurano Sain / Abel Lim.

@@ -1,5 +1,18 @@
 # Game Action References
 
+## Added 2026-12-07 — 1 new source-linked references
+
+### Blighted — Developer Overview & Demo Announcement
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=d_COe3KAIes
+- Date / provenance: 2026-12-03；Drinkbox Studios 官方；备用 https://www.youtube.com/watch?v=GmLX91UNhew ；试玩 https://store.steampowered.com/app/5517610/Blighted_Demo/
+- Action design / study: 奇幻动作 RPG，研究角色与大型怪物的体型反差、动作节拍与视觉反馈。
+- Camera / editing: 等距视角游戏；建议使用试玩录制连续片段而非依赖预告蒙太奇。
+- AI-video takeaways: 角色尺度、稳定视角、特效与运动同步。
+- Original Motion Prompt (independent creative suggestion): A stylized isometric fantasy action animation with clear character silhouettes, stable camera geometry, readable creature scale and synchronized visual effects.
+- Full batch: [2026-12-07](runs/2026-12-07.md)
+
 ## Added 2026-12-06 — 2 new source-linked references
 
 ### SlashZero — STELLAR Character Gameplay Showcase

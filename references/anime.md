@@ -1,5 +1,29 @@
 # Anime Action References
 
+## Added 2026-12-07 — 2 new source-linked references
+
+### Cyberpunk: Edgerunners 2 — The Fight For Capri
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=YwgTPwxPZ9A
+- Date / provenance: 2026-11-05；Netflix Anime 官方
+- Action design / study: 垃圾场冲突，研究人物性格和动作表演、环境参与叙事的方式。
+- Camera / editing: 建议检查背景地标、反应镜头与跨切镜方向，具体镜头未核验。
+- AI-video takeaways: 场景拓扑、角色身份、表情与动作节奏。
+- Original Motion Prompt (independent creative suggestion): Original cyberpunk animated characters in a cluttered salvage yard, coherent environmental landmarks, expressive reactions and continuous screen direction.
+- Full batch: [2026-12-07](runs/2026-12-07.md)
+
+### Demon Slayer: Infinity Castle I — Shinobu vs. Doma
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=CaiHSM_aA90
+- Date / provenance: 2026-08-17；Aniplex USA 官方片段
+- Action design / study: 角色带着强烈情绪相遇；研究姿态、情绪与奇幻特效之间的联系。
+- Camera / editing: 建议比较人物反应、空间构图与高速动作表现；片段可能包含对话，非完整决战。
+- AI-video takeaways: 情绪驱动动作、色彩层次、人物与背景分离。
+- Original Motion Prompt (independent creative suggestion): An original anime fantasy confrontation, expressive character acting, coherent spatial composition, restrained layered effects and readable key poses.
+- Full batch: [2026-12-07](runs/2026-12-07.md)
+
 ## Added 2026-12-06 — 1 new source-linked references
 
 ### Scissor Seven Season 5 — Taking the Fight to New Heights

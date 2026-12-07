@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-06
+## Latest additions — 2026-12-07
+
+**8 source-linked action references.** Nordic Open wushu, Blighted gameplay, professional stunt practice, anime and AI comparison / prompt studies. Includes original prompts and source-verification limits.
+
+[Full 2026-12-07 batch](references/runs/2026-12-07.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-06
 
 **8 source-linked action references.** Highlights: December 3 SlashZero STELLAR and Tenjutsu trailers, Scissor Seven aerial-platform action, Yana Gold stunt demo and a two-image Seedance workflow. Includes original motion prompts and verification limitations.
 

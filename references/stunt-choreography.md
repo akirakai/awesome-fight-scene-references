@@ -1,5 +1,18 @@
 # Stunt & Choreography References
 
+## Added 2026-12-07 — 1 new source-linked references
+
+### Fight Choreography practices — Jim Ng
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/56727019
+- Date / provenance: Jim Ng 原始发布；Leo Kei Angelos 拍摄剪辑；日期未确认。
+- Action design / study: 纽约特技演员集体排练，研究搭档表演、身体轮廓与节奏差异。
+- Camera / editing: 练习合集，建议选单组连续片段，不将不同 take 拼成同一动作轨迹。
+- AI-video takeaways: 全身姿态、演员一致性与排练动作时间轴。
+- Original Motion Prompt (independent creative suggestion): Rehearsed theatrical stunt practice with distinct adult performers, readable full-body movement, natural reaction timing and consistent framing.
+- Full batch: [2026-12-07](runs/2026-12-07.md)
+
 ## Added 2026-12-06 — 2 new source-linked references
 
 ### Fight Demo — Yana Gold

@@ -1,5 +1,18 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-07 — 1 new source-linked references
+
+### 8th Nordic Open Wushu Championships — Taolu 1 Morning Session
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/8th-nordic-open-wushu-championships-taolu-1-morning-session
+- Date / provenance: 2026-12-06；Sweden Kung Fu & Wushu Federation 转播；2:06:50
+- Action design / study: 单人套路的身体轮廓、腾跃落地与重心转换；这是整场赛事而非一段打戏。
+- Camera / editing: 建议选连续全身同框的15秒；具体机位和时间点未看片确认。
+- AI-video takeaways: 稳定脚底、完整身体、动作节奏。
+- Original Motion Prompt (independent creative suggestion): A continuous full-body wushu exhibition, grounded landings, expressive silhouettes, steady wide framing and natural tempo.
+- Full batch: [2026-12-07](runs/2026-12-07.md)
+
 ## Added 2026-12-06 — 1 new source-linked references
 
 ### IWUF 3rd Taolu World Cup — Majdurano Sain / Abel Lim

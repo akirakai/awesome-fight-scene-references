@@ -1,5 +1,18 @@
 # Film / TV Action References
 
+## Added 2026-12-07 — 1 new source-linked references
+
+### Xing Yi Quan Short Film — Keith Min
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/82440845
+- Date / provenance: LBP Stunts Chicago 原始发布；Jon Truei 导演，Keith Min 表演；发布日期未确认。
+- Action design / study: 形意拳风格的虚构多人动作短片，研究不同演员的运动轮廓和表演反应。
+- Camera / editing: 建议观察多人同框与单人反应镜头如何交接；实际剪辑未核验。
+- AI-video takeaways: 多人身份一致、动作表演与空间可读性。
+- Original Motion Prompt (independent creative suggestion): A fictional martial arts exhibition with distinct adult stunt performers, readable ensemble staging, coherent screen direction and expressive reactions.
+- Full batch: [2026-12-07](runs/2026-12-07.md)
+
 ## Added 2026-12-06 — 1 new source-linked references
 
 ### Hogger — stunt scene behind the scenes
