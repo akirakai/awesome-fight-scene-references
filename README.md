@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-07
+## Latest additions — 2026-12-08
+
+**8 source-linked action references.** White Crane martial arts, After You Please action comedy, BONDish, Hudson gameplay, Black Clover, a stunt re-edit and an AI sparring comparison. Includes original motion prompts and verification limits.
+
+[Full 2026-12-08 batch](references/runs/2026-12-08.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-07
 
 **8 source-linked action references.** Nordic Open wushu, Blighted gameplay, professional stunt practice, anime and AI comparison / prompt studies. Includes original prompts and source-verification limits.
 
