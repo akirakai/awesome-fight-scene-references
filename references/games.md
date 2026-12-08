@@ -1,5 +1,18 @@
 # Game Action References
 
+## Added 2026-12-08 — 1 new source-linked references
+
+### Overwatch — Hudson New Hero Gameplay Trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=XfKANGcZTtw
+- Date / provenance: 2026-12-05；PlayOverwatch 官方；备用 https://www.youtube.com/watch?v=sIqVNeYvJuE （Xbox 官方同一预告）。
+- Action design / study: 侦探角色的机动演出，包含雨伞、空中位移和烟雾等风格化效果；研究轮廓与环境反馈。
+- Camera / editing: 实机预告而非连续完整打戏，建议观察角色演出、第一人称视角与特效遮挡之间的关系；具体剪辑待核验。
+- AI-video takeaways: 移动摄影、烟雾层次、道具轮廓和角色识别。
+- Original Motion Prompt (independent creative suggestion): A stylized original detective character in a fictional game action showcase, distinctive umbrella silhouette, fluid aerial motion, layered atmospheric smoke and readable camera composition.
+- Full batch: [2026-12-08](runs/2026-12-08.md)
+
 ## Added 2026-12-07 — 1 new source-linked references
 
 ### Blighted — Developer Overview & Demo Announcement
