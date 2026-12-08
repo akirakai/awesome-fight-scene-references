@@ -1,5 +1,18 @@
 # AI Action References
 
+## Added 2026-12-08 — 1 new source-linked references
+
+### Sparring Scene Reference — Topview T1 vs Seedance 2.5
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2117582868654481544/
+- Date / provenance: 2026-11-03；@davidsaimastery 原帖 https://x.com/davidsaimastery/status/2117582868654481544 ；20.1秒对照。
+- Action design / study: 两款模型使用相同双人表演场景参考；适合比较角色一致性、动作反应和自然节奏。
+- Camera / editing: 上下并排，上方 Topview T1、下方 Seedance 2.5；作者未宣布胜者，提示词全文未公开。
+- AI-video takeaways: 双屏同步质检、动作参考遵循度、人物比例及镜头稳定性。
+- Original Motion Prompt (independent creative suggestion): Follow an authorized reference of two adult stunt performers, preserve their appearances, theatrical choreography, movement timing and camera trajectory, natural full-speed motion and coherent spatial continuity.
+- Full batch: [2026-12-08](runs/2026-12-08.md)
+
 ## Added 2026-12-07 — 2 new source-linked references
 
 ### Kitchen fight scene — Seedance 2.5 vs Gemini Omni 1.2 Flash
