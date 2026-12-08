@@ -1,5 +1,29 @@
 # Stunt & Choreography References
 
+## Added 2026-12-08 — 2 new source-linked references
+
+### Shawn Bernal vs Craig Henningsen — Color Correction Test Re-Edit
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/13645119
+- Date / provenance: LBP Stunts Chicago 原始发布；原动作素材拍于2009年；重剪发布日期未确认。
+- Action design / study: 同一段真人动作素材通过新增 take、重剪和蓝色调改变氛围，适合研究动作本身和后期表达的差别。
+- Camera / editing: 作者说明重剪更偏向音乐、色彩与效果所塑造的情绪；适合比较剪辑节拍与动作可读性。
+- AI-video takeaways: 将动作生成、色彩风格、配乐和剪辑作为可独立控制的变量。
+- Original Motion Prompt (independent creative suggestion): A fictional two-performer stunt scene with readable movement and stable identities; preserve the reference timing while applying a cool blue cinematic grade and coherent editorial rhythm.
+- Full batch: [2026-12-08](runs/2026-12-08.md)
+
+### Transporter The Series — Fight Choreography Featurette
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/62338742
+- Date / provenance: Michael Daniele Driscoll 发布的电视剧幕后专题；日期未确认。
+- Action design / study: 专业影视动作编排幕后，适合研究排练如何转化成镜头表演；不是完整单场打戏。
+- Camera / editing: 建议对照幕后排练和成片示例的景别、姿态、动作连续性，具体镜头待看片。
+- AI-video takeaways: Previs、角色表演、摄影机轨迹与最终剪辑的分层控制。
+- Original Motion Prompt (independent creative suggestion): A fictional professional stunt rehearsal on a controlled film set, distinct adult performers, clear full-body movement, consistent spatial layout and matched cinematic coverage.
+- Full batch: [2026-12-08](runs/2026-12-08.md)
+
 ## Added 2026-12-07 — 1 new source-linked references
 
 ### Fight Choreography practices — Jim Ng
