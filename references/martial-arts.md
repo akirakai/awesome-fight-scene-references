@@ -1,5 +1,18 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-08 — 1 new source-linked references
+
+### British Kung Fu Enthusiast Trains in Yongchun White Crane
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/british-kung-fu-enthusiast-trains-in-yongchun-white-crane-in-china
+- Date / provenance: 2026-12-04；New China TV，经 EUWUSHU.TV 发布；2:10。
+- Action design / study: 传统永春白鹤拳训练报道，适合研究表演者的姿态、身体轮廓与自然节奏；不是连续双人打戏。
+- Camera / editing: 建议从报道中筛选全身同框的连续展示，避开采访及蒙太奇；实际机位未核验。
+- AI-video takeaways: 真实人体运动基准、脚底稳定性、动作风格。
+- Original Motion Prompt (independent creative suggestion): An original adult martial arts performer demonstrating a traditional form, clear full-body silhouette, grounded foot placement, natural tempo and steady framing.
+- Full batch: [2026-12-08](runs/2026-12-08.md)
+
 ## Added 2026-12-07 — 1 new source-linked references
 
 ### 8th Nordic Open Wushu Championships — Taolu 1 Morning Session
