@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-08 — 8 curated action / motion references
+
+- **martial-arts (1):** British Kung Fu Enthusiast Trains in Yongchun White Crane.
+- **film-tv (2):** After You, Please. — Paul Rosescu; BONDish — Del Mak / Nicole Alexander.
+- **games (1):** Overwatch — Hudson New Hero Gameplay Trailer.
+- **anime (1):** Black Clover Second Season — Magna vs Dante.
+- **stunt-choreography (2):** Shawn Bernal vs Craig Henningsen — Color Correction Test Re-Edit; Transporter The Series — Fight Choreography Featurette.
+- **ai-action (1):** Sparring Scene Reference — Topview T1 vs Seedance 2.5.
+
+Batch: [references/runs/2026-12-08.md](runs/2026-12-08.md)
+
 ## 2026-12-07 — 8 curated action / motion references
 
 - **martial-arts (1):** 8th Nordic Open Wushu Championships — Taolu 1 Morning Session.
