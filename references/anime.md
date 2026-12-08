@@ -1,5 +1,18 @@
 # Anime Action References
 
+## Added 2026-12-08 — 1 new source-linked references
+
+### Black Clover Second Season — Magna vs Dante
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=-i1W8t-ZvHk
+- Date / provenance: 2026-11-10；Crunchyroll 官方；第5集片段。
+- Action design / study: 角色在魔力耗尽后仍坚持对抗，适合研究人物意志、动作表现及力量差异。
+- Camera / editing: 建议比较角色表情、反应镜头、关键姿势与特效节拍；不把建议描述为已验证镜头。
+- AI-video takeaways: 情绪驱动的动作、人物轮廓与奇幻特效分层、节奏强弱。
+- Original Motion Prompt (independent creative suggestion): An original fantasy anime confrontation with expressive determination, contrasting character silhouettes, readable key poses, layered magical effects and coherent visual rhythm.
+- Full batch: [2026-12-08](runs/2026-12-08.md)
+
 ## Added 2026-12-07 — 2 new source-linked references
 
 ### Cyberpunk: Edgerunners 2 — The Fight For Capri
