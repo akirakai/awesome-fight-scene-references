@@ -1,5 +1,29 @@
 # Film / TV Action References
 
+## Added 2026-12-08 — 2 new source-linked references
+
+### After You, Please. — Paul Rosescu
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/677433978
+- Date / provenance: 导演兼摄影 Paul Rosescu 原始发布；具体发布日期未确认。作者称一天拍摄，动作提前排练两周。
+- Action design / study: 两名陌生人在停车缴费机前因过度礼让引发冲突，适合研究日常行为与动作喜剧之间的戏剧反差。
+- Camera / editing: 作者称只有监控视角提前规划，其余镜头现场发挥；建议比较固定客观机位与临场摄影的表现力。
+- AI-video takeaways: 以日常道具为叙事锚点、反应表演、喜剧节拍与固定视角对照。
+- Original Motion Prompt (independent creative suggestion): Two original adult performers in a fictional parking-lot action comedy, polite gestures turn into exaggerated theatrical movement, clear reactions and coherent screen direction, contrast a fixed surveillance-style composition with cinematic coverage.
+- Full batch: [2026-12-08](runs/2026-12-08.md)
+
+### BONDish — Del Mak / Nicole Alexander
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/382433901
+- Date / provenance: Del Mak 原始发布；Nicole Alexander 导演；具体发布日期未确认。
+- Action design / study: 多地点动作短片，从都市追逐到城堡对决；研究不同环境、演员表演与叙事节奏的配合。
+- Camera / editing: 作者明确称针对城堡的房间、楼梯等设计摄影机运动和角度；具体镜头与切点待看片。
+- AI-video takeaways: 跨空间场景锚点、摄影轨迹与演员运动分离、连续服装和光线。
+- Original Motion Prompt (independent creative suggestion): An original cinematic stunt sequence across connected architectural interiors, distinct adult characters, consistent costumes, clear location landmarks, coherent tracking and natural theatrical motion.
+- Full batch: [2026-12-08](runs/2026-12-08.md)
+
 ## Added 2026-12-07 — 1 new source-linked references
 
 ### Xing Yi Quan Short Film — Keith Min
