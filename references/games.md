@@ -1,5 +1,29 @@
 # Game Action References
 
+## Added 2026-12-09 — 2 new source-linked references
+
+### Marvel Rivals — Lord of Darkness / Dracula Character Reveal
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=qYObbMEqybE
+- Date / provenance: 2026-12-08；Marvel Rivals 官方。备用 IGN 同一预告：https://www.youtube.com/watch?v=Wxp4qix5Kzc
+- Action design / study: 角色化身蝙蝠飞行与奇幻魔法演出；研究角色运动形态变化。
+- Camera / editing: 角色揭晓预告；建议观察第三人称构图、角色轮廓及魔法特效层次。非完整打戏。
+- AI-video takeaways: 形态转换、空中轨迹、奇幻粒子与人物辨识度。
+- Original Motion Prompt (independent creative suggestion): An original dark fantasy game character showcase, fluid transformation into a flock of stylized bats, coherent camera tracking, readable silhouette and layered magical effects.
+- Full batch: [2026-12-09](runs/2026-12-09.md)
+
+### Acts of Blood — Official PC Release Date Trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=6lzKxd7OHVc
+- Date / provenance: 2026-10-14；IGN Fall Fan Fest；预告标注 PC 发售日 2026-12-04。Xbox 官方另一预告：https://www.youtube.com/watch?v=Fm5ajj3EZsc
+- Action design / study: 印尼都市题材第三人称近身动作游戏，研究多个虚构角色的反应节奏与移动惯性；可能含强烈暴力画面。
+- Camera / editing: 实机预告；建议抽取第三人称连续镜头并避开血腥特写。
+- AI-video takeaways: 屏幕方向、环境反馈、多角色身份一致性。
+- Original Motion Prompt (independent creative suggestion): An original third-person cinematic game stunt sequence in an urban setting, distinct character silhouettes, readable movement timing, coherent tracking and stable spatial relationships, no graphic injury.
+- Full batch: [2026-12-09](runs/2026-12-09.md)
+
 ## Added 2026-12-08 — 1 new source-linked references
 
 ### Overwatch — Hudson New Hero Gameplay Trailer

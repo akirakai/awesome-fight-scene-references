@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-08
+## Latest additions — 2026-12-09
+
+**9 source-linked action references.** Shaolin group performance, action comedy, Dracula reveal, urban action gameplay, professional stunt scene, and two AI model comparisons (rain alley and live-action/anime transition). Includes original motion prompts and verification limits.
+
+[Full 2026-12-09 batch](references/runs/2026-12-09.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-08
 
 **8 source-linked action references.** White Crane martial arts, After You Please action comedy, BONDish, Hudson gameplay, Black Clover, a stunt re-edit and an AI sparring comparison. Includes original motion prompts and verification limits.
 

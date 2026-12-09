@@ -1,5 +1,18 @@
 # Stunt & Choreography References
 
+## Added 2026-12-09 — 1 new source-linked references
+
+### Relentless — Darren Holmquist
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/156598200
+- Date / provenance: 导演兼剪辑、动作编舞 Darren Holmquist 发布；原素材拍于2013年，未完成长片中的独立动作片段。
+- Action design / study: 两名特技表演者的风格化街头动作；适合研究写实身体运动和表演反应。
+- Camera / editing: 作者列有三位摄影人员，建议比较不同机位的运动方向及剪辑连贯性；不推断实际覆盖方式。
+- AI-video takeaways: 动态摄影、人物轮廓、动作匹配剪辑。
+- Original Motion Prompt (independent creative suggestion): Two original adult stunt performers in a fictional urban set, natural full-speed theatrical movement, coherent screen direction and match-on-action editing, no graphic injury.
+- Full batch: [2026-12-09](runs/2026-12-09.md)
+
 ## Added 2026-12-08 — 2 new source-linked references
 
 ### Shawn Bernal vs Craig Henningsen — Color Correction Test Re-Edit

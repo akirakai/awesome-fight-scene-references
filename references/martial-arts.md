@@ -1,5 +1,18 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-09 — 1 new source-linked references
+
+### Shaolin Kung Fu Show | Full Performance (2026)
+
+- Category: martial-arts
+- Watch / source: https://www.youtube.com/watch?v=ls_bTjjN6hs
+- Date / provenance: 2026-07-07；Wudang Shaolin Dream 学校发布。
+- Action design / study: 传统套路、器械展示、腾跃与集体同步演出；适合研究真实人体运动。
+- Camera / editing: 现场表演录像，建议挑选完整全身及集体队形镜头，具体机位待看片确认。
+- AI-video takeaways: 全身轮廓、脚底稳定、群体同步与落地节拍。
+- Original Motion Prompt (independent creative suggestion): A traditional martial arts stage demonstration, readable full-body silhouettes, grounded foot placement, synchronized ensemble movement and natural tempo.
+- Full batch: [2026-12-09](runs/2026-12-09.md)
+
 ## Added 2026-12-08 — 1 new source-linked references
 
 ### British Kung Fu Enthusiast Trains in Yongchun White Crane

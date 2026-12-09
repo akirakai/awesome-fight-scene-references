@@ -1,5 +1,29 @@
 # AI Action References
 
+## Added 2026-12-09 — 2 new source-linked references
+
+### Rain-soaked Tokyo alley fight — Seedance 2.5 vs Wan 3.0 Prime
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2113804887075217742/
+- Date / provenance: 2026-10-24；@NaoyaCreates 原帖 https://x.com/NaoyaCreates/status/2113804887075217742 ；通过 Flova AI，同提示词、8秒、16:9、720p。
+- Action design / study: 同雨夜巷道动作场景双模型对照；研究人物运动与潮湿环境一致性。
+- Camera / editing: 并排比较；建议检查镜头轨迹、雨水与反光的时序。原文未公开完整提示词，也未宣布胜者。
+- AI-video takeaways: 可复现参数、雨水环境反馈、角色与背景一致性。
+- Original Motion Prompt (independent creative suggestion): Eight-second fictional stunt scene in a rain-soaked urban alley, coherent camera movement, stable character identities, consistent wet-surface reflections and continuous natural-speed performance.
+- Full batch: [2026-12-09](runs/2026-12-09.md)
+
+### Fight that switches between live action and anime — Seedance 2.5 vs Wan 3.0 Prime
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2112876555068432409/
+- Date / provenance: 2026-10-21；SeaArt 平台账号原帖 https://x.com/SeaArt_Ai/status/2112876555068432409 ；对照页面视频30秒。
+- Action design / study: 两名女性角色的动作表演在真人与动画风格之间切换；研究风格迁移是否保持原动作。
+- Camera / editing: 上下双屏对照，上 Seedance、下 Wan；建议对齐转换前后人物姿态、构图与运动相位。无独立胜者，完整提示词未公开。
+- AI-video takeaways: 跨风格时序一致性、角色轮廓、摄影机连续性。
+- Original Motion Prompt (independent creative suggestion): Two original adult stunt performers in a fictional action sequence, transition from live-action cinematography to hand-drawn anime while preserving pose, movement phase, screen direction, camera framing and character identity; continue at natural speed.
+- Full batch: [2026-12-09](runs/2026-12-09.md)
+
 ## Added 2026-12-08 — 1 new source-linked references
 
 ### Sparring Scene Reference — Topview T1 vs Seedance 2.5

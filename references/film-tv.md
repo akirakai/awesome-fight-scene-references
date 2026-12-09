@@ -1,5 +1,29 @@
 # Film / TV Action References
 
+## Added 2026-12-09 — 2 new source-linked references
+
+### The Booty Call — Márcio E. Gonçalves
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/53712740
+- Date / provenance: 导演本人发布；具体发布日期未确认；作者称致敬功夫电影与情景喜剧。
+- Action design / study: 朋友之间的戏剧矛盾驱动动作喜剧；研究人物关系如何决定表演节奏。
+- Camera / editing: 导演同时负责剪辑及特效；建议观察情景喜剧铺垫与动作反应镜头的衔接。
+- AI-video takeaways: 日常情境、反应表演、喜剧节拍。
+- Original Motion Prompt (independent creative suggestion): An original fictional action comedy, ordinary conversation escalates into playful staged movement, expressive reactions and coherent comedic editing, no graphic injury.
+- Full batch: [2026-12-09](runs/2026-12-09.md)
+
+### ALL-IN — Tyler Williams
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/54123434
+- Date / provenance: Tyler Williams 发布；2012 Action On Film Festival 最佳短片动作编舞奖（作者资料）；Super 16mm 拍摄。
+- Action design / study: MMA 题材独立动作短片；研究写实表演与角色动机。
+- Camera / editing: 16毫米胶片质感；建议观察动作景别与叙事镜头的切换，具体镜头待验证。
+- AI-video takeaways: 胶片颗粒、身体惯性、情绪驱动的动作。
+- Original Motion Prompt (independent creative suggestion): Original cinematic stunt drama on a Super 16mm-inspired look, natural body momentum, readable staged movement, expressive character reactions and coherent editorial rhythm.
+- Full batch: [2026-12-09](runs/2026-12-09.md)
+
 ## Added 2026-12-08 — 2 new source-linked references
 
 ### After You, Please. — Paul Rosescu

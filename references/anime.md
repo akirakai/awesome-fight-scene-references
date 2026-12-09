@@ -1,5 +1,18 @@
 # Anime Action References
 
+## Added 2026-12-09 — 1 new source-linked references
+
+### The Exiled Heavy Knight Knows How to Game the System — Elymas vs Malice
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=imKViHpbGUY
+- Date / provenance: 2026-09-17；Crunchyroll 官方，第12集片段。
+- Action design / study: 宿敌对决，角色职业及身份设定带来动作语言差异；研究角色决心的视觉表现。
+- Camera / editing: 建议比较关键姿势、人物反应及奇幻效果之间的剪辑节拍，未逐帧核验。
+- AI-video takeaways: 角色剪影、情绪与关键姿势、特效分层。
+- Original Motion Prompt (independent creative suggestion): An original fantasy anime duel, distinct silhouettes and movement personalities, expressive determination, readable key poses and coherent visual rhythm.
+- Full batch: [2026-12-09](runs/2026-12-09.md)
+
 ## Added 2026-12-08 — 1 new source-linked references
 
 ### Black Clover Second Season — Magna vs Dante

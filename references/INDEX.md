@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-09 — 9 curated action / motion references
+
+- **martial-arts (1):** Shaolin Kung Fu Show | Full Performance (2026).
+- **film-tv (2):** The Booty Call — Márcio E. Gonçalves; ALL-IN — Tyler Williams.
+- **games (2):** Marvel Rivals — Lord of Darkness / Dracula Character Reveal; Acts of Blood — Official PC Release Date Trailer.
+- **anime (1):** The Exiled Heavy Knight Knows How to Game the System — Elymas vs Malice.
+- **stunt-choreography (1):** Relentless — Darren Holmquist.
+- **ai-action (2):** Rain-soaked Tokyo alley fight — Seedance 2.5 vs Wan 3.0 Prime; Fight that switches between live action and anime — Seedance 2.5 vs Wan 3.0 Prime.
+
+Batch: [references/runs/2026-12-09.md](runs/2026-12-09.md)
+
 ## 2026-12-08 — 8 curated action / motion references
 
 - **martial-arts (1):** British Kung Fu Enthusiast Trains in Yongchun White Crane.
