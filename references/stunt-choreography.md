@@ -1,5 +1,28 @@
 # Stunt & Choreography References
 
+## Added 2026-12-10 — 2 new source-linked references
+
+### Brendon Huor vs Andy Le — Shaw Bros. Style
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/34799833
+- Date / provenance: LBP Stunts Chicago 发布；Emmanuel Manzanares 编舞及动作指导；具体日期未核实。
+- Action design: 邵氏风格双人功夫表演，关注姿势与节奏的复古风格。
+- Camera / edit: 建议比较全身构图与中景动作匹配，研究传统港片动作可读性。
+- AI takeaway: 复古功夫电影美术、双人身份与动作一致性。
+- Original motion prompt: Retro Hong Kong kung fu cinema aesthetic, two distinct adult stunt performers, readable body poses, preserve reference choreography and camera rhythm.
+
+### Michelle A. Martins — Fight Demo
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/87155295
+- Date / provenance: LBP Stunts Chicago；Michelle A. Martins 与 Bryan Sloyer；Emmanuel Manzanares 编舞、摄影与剪辑。
+- Action design: 双人专业特技演出；观察动作同步、表演反应。
+- Camera / edit: 建议研究两人同框、轮廓分离及连续剪辑。
+- AI takeaway: 女性角色动作复刻、角色身份锁定。
+- Original motion prompt: Two distinct adult stunt performers in a staged action demo, natural momentum, readable silhouettes and consistent identities, preserve reference motion.
+
+
 ## Added 2026-12-09 — 1 new source-linked references
 
 ### Relentless — Darren Holmquist

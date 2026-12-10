@@ -1,5 +1,18 @@
 # Anime Action References
 
+## Added 2026-12-10 — 1 new source-linked references
+
+### PSYREN — I'll Only Fight at 50% Power
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=OhJ2gc6z8uQ
+- Date / provenance: 2026-12-09；Crunchyroll 官方，第7集 Kagetora 教学片段。
+- Action design: 能力差异与训练情节；关注人物表情及动作节拍。
+- Camera / edit: 建议研究关键姿势、反应镜头与二维动画节奏。
+- AI takeaway: 角色运动风格、情绪反馈、动画关键帧。
+- Original motion prompt: Hand-drawn anime training scene, expressive key poses, distinct character movement, crisp reaction cuts and consistent screen direction.
+
+
 ## Added 2026-12-09 — 1 new source-linked references
 
 ### The Exiled Heavy Knight Knows How to Game the System — Elymas vs Malice

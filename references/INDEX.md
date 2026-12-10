@@ -1,5 +1,15 @@
 # References Index
 
+## 2026-12-10 — 7 curated action / motion references
+
+- **film-tv (2):** BAD HIT — David Wayne Smith; Nothing To Lose — Target Practice Pictures.
+- **games (1):** ANANTA — 8 Minutes of Single-Player Gameplay.
+- **anime (1):** PSYREN — I'll Only Fight at 50% Power.
+- **stunt-choreography (2):** Brendon Huor vs Andy Le — Shaw Bros. Style; Michelle A. Martins — Fight Demo.
+- **ai-action (1):** Clone Brawl — the bytepit Seedance 2.5 workflow.
+
+Batch: [references/runs/2026-12-10.md](runs/2026-12-10.md)
+
 ## 2026-12-09 — 9 curated action / motion references
 
 - **martial-arts (1):** Shaolin Kung Fu Show | Full Performance (2026).

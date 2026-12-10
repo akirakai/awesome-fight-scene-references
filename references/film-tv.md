@@ -1,5 +1,28 @@
 # Film / TV Action References
 
+## Added 2026-12-10 — 2 new source-linked references
+
+### BAD HIT — David Wayne Smith
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/478376706
+- Date / provenance: Egg Films 发布；具体上传日期未核实。编舞 Bronwin October。
+- Action design: 暗色迷宫场景和角色异常状态推动动作叙事。
+- Camera / edit: 研究低照度下动作可读性、人物与背景分离及音效剪辑。
+- AI takeaway: 环境连续、主角状态变化、低光质感。
+- Original motion prompt: Cinematic low-light action short, distinct silhouettes in a maze-like set, consistent environment and expressive reactions, coherent match-on-action editing.
+
+### Nothing To Lose — Target Practice Pictures
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/114529423
+- Date / provenance: 制作方发布；具体上传日期未核实。
+- Action design: 导演将道德冲突转化为非语言的双人动作表演。
+- Camera / edit: 建议关注反应镜头、表演停顿与镜头切换如何传递人物立场。
+- AI takeaway: 情绪推动编舞，动作与叙事统一。
+- Original motion prompt: Two adult theatrical performers communicate a moral conflict through expressive movement, contrasting reactions and coherent cinematic framing; preserve motion reference.
+
+
 ## Added 2026-12-09 — 2 new source-linked references
 
 ### The Booty Call — Márcio E. Gonçalves

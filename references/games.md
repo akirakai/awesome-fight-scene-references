@@ -1,5 +1,18 @@
 # Game Action References
 
+## Added 2026-12-10 — 1 new source-linked references
+
+### ANANTA — 8 Minutes of Single-Player Gameplay
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=0UFzxtsvVWs
+- Date / provenance: 2026-12-07；AMD Gaming 官方频道；04:52 战斗与武术，05:38 角色切换。
+- Action design: 都市动作、不同角色运动语言。
+- Camera / edit: 利用公开章节直达战斗段，研究第三人称构图及角色切换。
+- AI takeaway: 都市空间连续性、角色辨识、运动轨迹。
+- Original motion prompt: Urban action-game cinematic, readable third-person framing, consistent character silhouettes and continuous environment, preserve reference movement.
+
+
 ## Added 2026-12-09 — 2 new source-linked references
 
 ### Marvel Rivals — Lord of Darkness / Dracula Character Reveal

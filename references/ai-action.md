@@ -1,5 +1,18 @@
 # AI Action References
 
+## Added 2026-12-10 — 1 new source-linked references
+
+### Clone Brawl — the bytepit Seedance 2.5 workflow
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=o_1SKvpvs0g
+- Date / provenance: 2026-09-08；作者公开教程，Omni Reference；源自真人特技表演。
+- Action design: 同一套编舞迁移到不同角色外观和环境，再剪辑成跨世界连续动作。
+- Camera / edit: 研究跨场景剪辑的运动相位、方向与人物身份。
+- AI takeaway: 动作与视觉风格解耦；同一动作参考多版本生成。
+- Original motion prompt: Re-render the supplied theatrical motion reference in distinct cinematic worlds; preserve movement phases, identities, camera trajectory and screen direction across transitions.
+
+
 ## Added 2026-12-09 — 2 new source-linked references
 
 ### Rain-soaked Tokyo alley fight — Seedance 2.5 vs Wan 3.0 Prime

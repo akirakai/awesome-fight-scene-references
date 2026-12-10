@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-09
+## Latest additions — 2026-12-10
+
+**7 source-linked action references.** BAD HIT — David Wayne Smith; Nothing To Lose — Target Practice Pictures; ANANTA — 8 Minutes of Single-Player Gameplay; PSYREN — I'll Only Fight at 50% Power; Brendon Huor vs Andy Le — Shaw Bros. Style; Michelle A. Martins — Fight Demo; Clone Brawl — the bytepit Seedance 2.5 workflow. Includes original motion prompts and verification limits.
+
+[Full 2026-12-10 batch](references/runs/2026-12-10.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-09
 
 **9 source-linked action references.** Shaolin group performance, action comedy, Dracula reveal, urban action gameplay, professional stunt scene, and two AI model comparisons (rain alley and live-action/anime transition). Includes original motion prompts and verification limits.
 
