@@ -1,5 +1,29 @@
 # Anime Action References
 
+## Added 2026-12-11 — 2 new source-linked references
+
+### Cage Match — Bryan Lee
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=yksbSIQjzwM
+- Date / provenance: 2025-02-16；Bizaar Studios 获作者授权发布。
+- Action design: 上班族在狭小电梯中遭遇荒诞的拳击式冲突，动作服务于喜剧。
+- Camera / edit: 建议研究狭小空间的构图、人物反应与喜剧节拍，不假定具体镜头数量。
+- AI takeaway: 环境几何锁定、表情反差、15秒叙事结构。
+- Original motion prompt: Animated elevator comedy, expressive adult characters, readable silhouettes, consistent cramped geometry and a playful visual punchline.
+- Full batch: [2026-12-11](runs/2026-12-11.md)
+
+### Momo — Fighting Sequence Rough Animation
+
+- Category: anime
+- Watch / source: https://vimeo.com/397208121
+- Date / provenance: Ellis Kayin CHAN 发布；台湾国立美术馆制作的短片 Momo 的动作粗动画；上传日期未核实。
+- Action design: 粗动画适合研究关键姿势、动作轮廓、运动相位和表演节奏。
+- Camera / edit: 建议对照粗动画与最终渲染，关注分镜和时间轴而非材质；最终版未核实。
+- AI takeaway: 黑白预演控制、姿势与渲染解耦。
+- Original motion prompt: Follow the rough animation reference, preserving silhouettes, pose timing and camera composition; change rendering only.
+- Full batch: [2026-12-11](runs/2026-12-11.md)
+
 ## Added 2026-12-10 — 1 new source-linked references
 
 ### PSYREN — I'll Only Fight at 50% Power

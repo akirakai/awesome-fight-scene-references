@@ -1,5 +1,18 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-11 — 1 new source-linked references
+
+### 35th Senior National Wushu Championship — Day 3 Session 1
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/35th-senior-national-wushu-championship-day-3-session-1
+- Date / provenance: 2026-12-11；印度武术协会视频，EUWUSHU.TV 嵌入，1:06:36；原视频 https://www.youtube.com/watch?v=82dv-dpC6i0
+- Action design: 套路竞赛，研究全身姿态、重心、腾跃及收势的运动节拍。
+- Camera / edit: 赛事转播；建议选取无遮挡的连续全身画面，具体机位及片段未测量。
+- AI takeaway: 以真实运动作为人体姿态和脚底稳定性基准。
+- Original motion prompt: Full-body athletic routine, natural balance and momentum, stable framing, preserve reference motion and timing.
+- Full batch: [2026-12-11](runs/2026-12-11.md)
+
 ## Added 2026-12-09 — 1 new source-linked references
 
 ### Shaolin Kung Fu Show | Full Performance (2026)

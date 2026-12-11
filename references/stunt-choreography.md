@@ -1,5 +1,18 @@
 # Stunt & Choreography References
 
+## Added 2026-12-11 — 1 new source-linked references
+
+### LBP Stunts Chicago Fight Practices (2008)
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/15271616
+- Date / provenance: LBP Stunts Chicago；2008年夏季训练合集；多名编舞及特技演员参与。
+- Action design: 多组舞台动作练习，可作为不同表演者的姿态和节奏素材池。
+- Camera / edit: 合集而非单一连续镜头；建议截取独立短段，避免跨段身份混淆。
+- AI takeaway: 多参考片段对照、动作节拍和角色轮廓。
+- Original motion prompt: Use one continuous theatrical rehearsal excerpt as motion reference; preserve performer identities, natural-speed timing and readable full-body motion.
+- Full batch: [2026-12-11](runs/2026-12-11.md)
+
 ## Added 2026-12-10 — 2 new source-linked references
 
 ### Brendon Huor vs Andy Le — Shaw Bros. Style

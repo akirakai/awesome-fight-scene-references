@@ -1,5 +1,18 @@
 # AI Action References
 
+## Added 2026-12-11 — 1 new source-linked references
+
+### Which AI Handles Combat Best? Veo 3.1 vs Kling 2.6 vs Seedance 1.5 Pro
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=6rkoiA8vRSA
+- Date / provenance: 2026-01-25；Blukokoro 作者自评对照实验，非最新模型或独立评测。
+- Action design: 多种虚构动作场景，比较人体运动、物理表现及生成稳定性。
+- Camera / edit: 公开分章节对照：00:42 评分方法；00:56 动作部分；03:20 该部分评分；08:42 总评。
+- AI takeaway: 建立多模型统一质检维度：身份、运动、镜头、时序；不将作者排名视为当前模型结论。
+- Original motion prompt: Generate the same non-graphic theatrical action reference across models, preserving identities, timing, camera trajectory and visual continuity.
+- Full batch: [2026-12-11](runs/2026-12-11.md)
+
 ## Added 2026-12-10 — 1 new source-linked references
 
 ### Clone Brawl — the bytepit Seedance 2.5 workflow

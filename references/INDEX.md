@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-11 — 8 curated action / motion references
+
+- **martial-arts (1):** 35th Senior National Wushu Championship — Day 3 Session 1.
+- **film-tv (2):** Vince Pays — 2 Gymnast Girls vs 1 Martial Arts Guy (4K Remaster); Those Who Go To Hell — Daniel vs Jonny's Team (Episode 4).
+- **games (1):** Street Fighter 6 — Tifa Gameplay Trailer.
+- **anime (2):** Cage Match — Bryan Lee; Momo — Fighting Sequence Rough Animation.
+- **stunt-choreography (1):** LBP Stunts Chicago Fight Practices (2008).
+- **ai-action (1):** Which AI Handles Combat Best? Veo 3.1 vs Kling 2.6 vs Seedance 1.5 Pro.
+
+Batch: [references/runs/2026-12-11.md](runs/2026-12-11.md)
+
 ## 2026-12-10 — 7 curated action / motion references
 
 - **film-tv (2):** BAD HIT — David Wayne Smith; Nothing To Lose — Target Practice Pictures.

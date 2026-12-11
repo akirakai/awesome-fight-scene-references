@@ -1,5 +1,29 @@
 # Film / TV Action References
 
+## Added 2026-12-11 — 2 new source-linked references
+
+### Vince Pays — 2 Gymnast Girls vs 1 Martial Arts Guy (4K Remaster)
+
+- Category: film-tv
+- Watch / source: https://www.youtube.com/watch?v=4a_zY_E3GIw
+- Date / provenance: 2026-02-15；Whirlwind Action 官方修复版；原拍摄于2006–2007年；Micah Brock 编舞。
+- Action design: 将平衡木体操的运动风格融入三人虚构动作表演，研究不同运动背景的角色表现。
+- Camera / edit: 建议关注三人轮廓分离、全身构图和动作匹配剪辑；来源说明使用 AI 超分修复。
+- AI takeaway: 体操式柔韧性、多人身份保持、风格化运动。
+- Original motion prompt: Three distinct adult stunt performers, gymnastics-inspired theatrical movement, readable silhouettes, continuous natural-speed reference timing.
+- Full batch: [2026-12-11](runs/2026-12-11.md)
+
+### Those Who Go To Hell — Daniel vs Jonny's Team (Episode 4)
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/43285550
+- Date / provenance: LBP Stunts Chicago；Emmanuel Manzanares 编舞、导演、摄影、剪辑；The Stunt People 参与编舞；上传日期未核实。
+- Action design: 系列最终集的扩展预告，多人表演围绕主要角色展开。
+- Camera / edit: 建议研究全景建立空间、角色反应与多人剪辑连续性；具体镜头未独立观看核实。
+- AI takeaway: 多人角色追踪与动作叙事。
+- Original motion prompt: Cinematic ensemble stunt performance on a fictional set, distinct identities, coherent screen direction and expressive reactions.
+- Full batch: [2026-12-11](runs/2026-12-11.md)
+
 ## Added 2026-12-10 — 2 new source-linked references
 
 ### BAD HIT — David Wayne Smith

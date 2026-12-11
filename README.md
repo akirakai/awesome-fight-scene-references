@@ -1,6 +1,12 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-10
+## Latest additions — 2026-12-11
+
+**8 source-linked action references.** 35th Senior National Wushu Championship — Day 3 Session 1; Vince Pays — 2 Gymnast Girls vs 1 Martial Arts Guy (4K Remaster); Those Who Go To Hell — Daniel vs Jonny's Team (Episode 4); Street Fighter 6 — Tifa Gameplay Trailer; Cage Match — Bryan Lee; Momo — Fighting Sequence Rough Animation; LBP Stunts Chicago Fight Practices (2008); Which AI Handles Combat Best? Veo 3.1 vs Kling 2.6 vs Seedance 1.5 Pro. Includes original motion prompts and verification limits.
+
+[Full 2026-12-11 batch](references/runs/2026-12-11.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-10
 
 **7 source-linked action references.** BAD HIT — David Wayne Smith; Nothing To Lose — Target Practice Pictures; ANANTA — 8 Minutes of Single-Player Gameplay; PSYREN — I'll Only Fight at 50% Power; Brendon Huor vs Andy Le — Shaw Bros. Style; Michelle A. Martins — Fight Demo; Clone Brawl — the bytepit Seedance 2.5 workflow. Includes original motion prompts and verification limits.
 

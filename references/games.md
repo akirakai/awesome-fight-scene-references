@@ -1,5 +1,18 @@
 # Game Action References
 
+## Added 2026-12-11 — 1 new source-linked references
+
+### Street Fighter 6 — Tifa Gameplay Trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=Qdw-FGfclxc
+- Date / provenance: 2026-12-10（北美）；12月11日日本官方新闻稿 https://prtimes.jp/main/html/rd/p/000006229.000013450.html ；日版 https://www.youtube.com/watch?v=HyrqPlMfySo
+- Action design: 蒂法的虚构武术动作与魔法效果融合，两种服装展示；研究角色运动语言和动作风格。
+- Camera / edit: 横向格斗游戏构图；建议区分常规实机与技能演出镜头，分析角色轮廓可读性。
+- AI takeaway: 女性动作角色身份一致、全身运动与特效同步。
+- Original motion prompt: Stylized side-view cinematic game action, consistent character silhouettes, expressive movement rhythm and synchronized fantasy effects.
+- Full batch: [2026-12-11](runs/2026-12-11.md)
+
 ## Added 2026-12-10 — 1 new source-linked references
 
 ### ANANTA — 8 Minutes of Single-Player Gameplay
