@@ -1,5 +1,29 @@
 # AI Action References
 
+## Added 2026-12-12 — 2 new source-linked references
+
+### Packed-train action scene — MiniMax H3 vs Seedance 2.5
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2090279841136542026/
+- Date / provenance: 2026-08-20 @nukegala83；原帖 https://x.com/nukegala83/status/2090279841136542026 ；15.1秒与约20秒两段，同提示词不同帖子。
+- Action design / study focus: 狭窄列车内虚构动作场景；作者称 H3 结果仅出现一名愤怒男子，适合研究指令遵循失败。
+- Camera / edit: 两个独立生成结果，不是完全控制的实验；建议关注拥挤环境下的角色辨识与镜头可读性。
+- AI takeaway: 增加角色数量、场景几何、运动时间轴等验收项；不据此给模型做总体排名。
+- Original motion prompt (independent creative suggestion): A fictional cinematic action performance in a crowded train set, clearly identified adult performers, consistent carriage geometry and reference-aligned motion, no extra protagonists.
+- Full batch: [2026-12-12](runs/2026-12-12.md)
+
+### Fight action — Kling 4.0 / Vidu Q4 / MiniMax H3 / Seedance 2.5
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2114316541441560717/
+- Date / provenance: 2026-10-25 @boke_ai；原帖 https://x.com/boke_ai/status/2114316541441560717 ；3分20秒合集，同提示词，完整原提示词未公开。
+- Action design / study focus: 四款模型的虚构武术动作结果；作者偏好 Kling 4.0，并指出抽象指令容易失效。
+- Camera / edit: 依次呈现的多模型对照，建议按相同动作片段比较身体运动与摄影机轨迹。
+- AI takeaway: 区分动作遵循、身份、运镜、时序一致性；作者评价不是独立评测。
+- Original motion prompt (independent creative suggestion): Use an identical non-graphic theatrical motion reference across models; preserve exact timing, performer identities, screen direction and camera trajectory.
+- Full batch: [2026-12-12](runs/2026-12-12.md)
+
 ## Added 2026-12-11 — 1 new source-linked references
 
 ### Which AI Handles Combat Best? Veo 3.1 vs Kling 2.6 vs Seedance 1.5 Pro

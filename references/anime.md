@@ -1,5 +1,18 @@
 # Anime Action References
 
+## Added 2026-12-12 — 1 new source-linked references
+
+### Le Million Tribute — Mattia Zoppo
+
+- Category: anime
+- Watch / source: https://vimeo.com/547480624
+- Date / provenance: 作者上传，《我的英雄学院》通形未吏生同人粗动画；非官方动画。
+- Action design / study focus: 作者明确以动作时间控制和透视为研究重点。
+- Camera / edit: 粗动画适合单独研究景别、透视变化与运动节拍；具体镜头未逐帧核验。
+- AI takeaway: 将动态粗分镜用作动作条件，独立控制最终角色外观和画风。
+- Original motion prompt (independent creative suggestion): Use the supplied rough animation as a motion guide, preserve timing, perspective and camera path while rendering original character designs.
+- Full batch: [2026-12-12](runs/2026-12-12.md)
+
 ## Added 2026-12-11 — 2 new source-linked references
 
 ### Cage Match — Bryan Lee

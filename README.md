@@ -1,6 +1,19 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-11
+## Latest additions — 2026-12-12
+
+**9 source-linked action references.**
+
+- **martial-arts (1):** The Art of Beautiful Aikido — Ryuji Shirakawa Part 2.
+- **film-tv (1):** REMAIN — Maria Martinez (2013).
+- **games (2):** Guilty Gear Strive — Ragna the Bloodedge Character Reveal; Assassin's Creed Origins — Fight Exploration.
+- **anime (1):** Le Million Tribute — Mattia Zoppo.
+- **stunt-choreography (2):** Czech Action Crew — SHE HAD NO MERCY! AMAZING FIGHT!; Violent Test Footage — 16mm Fight Choreography.
+- **ai-action (2):** Packed-train action scene — MiniMax H3 vs Seedance 2.5; Fight action — Kling 4.0 / Vidu Q4 / MiniMax H3 / Seedance 2.5.
+
+[Full 2026-12-12 batch](references/runs/2026-12-12.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-11
 
 **8 source-linked action references.** 35th Senior National Wushu Championship — Day 3 Session 1; Vince Pays — 2 Gymnast Girls vs 1 Martial Arts Guy (4K Remaster); Those Who Go To Hell — Daniel vs Jonny's Team (Episode 4); Street Fighter 6 — Tifa Gameplay Trailer; Cage Match — Bryan Lee; Momo — Fighting Sequence Rough Animation; LBP Stunts Chicago Fight Practices (2008); Which AI Handles Combat Best? Veo 3.1 vs Kling 2.6 vs Seedance 1.5 Pro. Includes original motion prompts and verification limits.
 

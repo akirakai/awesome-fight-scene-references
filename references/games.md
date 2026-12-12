@@ -1,5 +1,29 @@
 # Game Action References
 
+## Added 2026-12-12 — 2 new source-linked references
+
+### Guilty Gear Strive — Ragna the Bloodedge Character Reveal
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=mmkrNqA5XvQ
+- Date / provenance: 2026-12-10 IGN 发布官方预告；TGA 新角色演示，12月11日 DLC。
+- Action design / study focus: 跨作品角色动作语言，研究夸张姿态与动画特效。
+- Camera / edit: 格斗游戏预告；建议区分常规横向视角与技能演出。
+- AI takeaway: 人物轮廓、动作节奏、特效与关键姿势同步。
+- Original motion prompt (independent creative suggestion): Stylized fighting-game animation, consistent character silhouette, expressive anticipation poses and synchronized fantasy effects, coherent screen direction.
+- Full batch: [2026-12-12](runs/2026-12-12.md)
+
+### Assassin's Creed Origins — Fight Exploration
+
+- Category: games
+- Watch / source: https://vimeo.com/455930751
+- Date / provenance: nakimushi 作者上传，为动画团队制作的动作探索视频；日期未核实。
+- Action design / study focus: 游戏角色与不同敌人原型的表演探索；研究运动风格差异。
+- Camera / edit: 开发期动作素材而非正式游戏预告；建议将各段单独作为参考。
+- AI takeaway: 动作预演到成片的映射、角色运动差异、道具外观连续。
+- Original motion prompt (independent creative suggestion): Render a fictional game animation study with distinct adult character archetypes, preserve reference motion phases and prop geometry, clear silhouettes.
+- Full batch: [2026-12-12](runs/2026-12-12.md)
+
 ## Added 2026-12-11 — 1 new source-linked references
 
 ### Street Fighter 6 — Tifa Gameplay Trailer

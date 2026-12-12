@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-12 — 9 curated action / motion references
+
+- **martial-arts (1):** The Art of Beautiful Aikido — Ryuji Shirakawa Part 2.
+- **film-tv (1):** REMAIN — Maria Martinez (2013).
+- **games (2):** Guilty Gear Strive — Ragna the Bloodedge Character Reveal; Assassin's Creed Origins — Fight Exploration.
+- **anime (1):** Le Million Tribute — Mattia Zoppo.
+- **stunt-choreography (2):** Czech Action Crew — SHE HAD NO MERCY! AMAZING FIGHT!; Violent Test Footage — 16mm Fight Choreography.
+- **ai-action (2):** Packed-train action scene — MiniMax H3 vs Seedance 2.5; Fight action — Kling 4.0 / Vidu Q4 / MiniMax H3 / Seedance 2.5.
+
+Batch: [references/runs/2026-12-12.md](runs/2026-12-12.md)
+
 ## 2026-12-11 — 8 curated action / motion references
 
 - **martial-arts (1):** 35th Senior National Wushu Championship — Day 3 Session 1.

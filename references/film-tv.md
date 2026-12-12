@@ -1,5 +1,18 @@
 # Film / TV Action References
 
+## Added 2026-12-12 — 1 new source-linked references
+
+### REMAIN — Maria Martinez (2013)
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/224748298
+- Date / provenance: John Nicolo Fernandez 原作者发布；2013 Urban Action Showcase 最佳打斗及动作短片提名（作者说明）。
+- Action design / study focus: 女性主角动作短片，研究角色表演与动作叙事的结合。
+- Camera / edit: 导演同时负责摄影剪辑；建议对照动作与反应镜头，具体机位未核验。
+- AI takeaway: 女性角色身份锁定、动作与情绪的一致性。
+- Original motion prompt (independent creative suggestion): Cinematic fictional action drama with an adult female lead, expressive reactions, readable poses, coherent cuts and consistent wardrobe.
+- Full batch: [2026-12-12](runs/2026-12-12.md)
+
 ## Added 2026-12-11 — 2 new source-linked references
 
 ### Vince Pays — 2 Gymnast Girls vs 1 Martial Arts Guy (4K Remaster)

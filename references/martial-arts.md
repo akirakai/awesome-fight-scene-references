@@ -1,5 +1,18 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-12 — 1 new source-linked references
+
+### The Art of Beautiful Aikido — Ryuji Shirakawa Part 2
+
+- Category: martial-arts
+- Watch / source: https://www.youtube.com/watch?v=ApUjHlR1Yug
+- Date / provenance: 2026-11-27 BUDO JAPAN 原始视频；英文网站 12月11日推荐 https://budojapan.com/ ；日文原文 https://webhiden.jp/gallery/20261127/
+- Action design / study focus: 双人合气道形稽古，研究配合、转体与身体姿态变化。
+- Camera / edit: 教学演示而非电影打戏；建议截取完整双人全身画面，关注运动衔接。
+- AI takeaway: 双人同步、自然重心与表演反应。
+- Original motion prompt (independent creative suggestion): Two adult performers in a coordinated martial arts demonstration, flowing full-body motion, natural balance and synchronized reactions, stable framing.
+- Full batch: [2026-12-12](runs/2026-12-12.md)
+
 ## Added 2026-12-11 — 1 new source-linked references
 
 ### 35th Senior National Wushu Championship — Day 3 Session 1

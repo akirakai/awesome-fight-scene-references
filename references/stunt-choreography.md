@@ -1,5 +1,29 @@
 # Stunt & Choreography References
 
+## Added 2026-12-12 — 2 new source-linked references
+
+### Czech Action Crew — SHE HAD NO MERCY! AMAZING FIGHT!
+
+- Category: stunt-choreography
+- Watch / source: https://www.youtube.com/watch?v=llmiiUGvQXk
+- Date / provenance: 2026-02-12 Czech Action Crew 发布；Daniel Bodlák 编舞、摄影、剪辑。
+- Action design / study focus: 健身房舞台格斗，多名专业特技表演者，研究多人动作辨识度与表演节拍。
+- Camera / edit: 排练素材；建议选取连续全身段落，检查不同人物的屏幕方向。
+- AI takeaway: 多人身份锁定、连贯身体运动、表演反应。
+- Original motion prompt (independent creative suggestion): Multiple adult stunt performers in a gym, distinct outfits, readable body motion, synchronized theatrical reactions, continuous reference timing.
+- Full batch: [2026-12-12](runs/2026-12-12.md)
+
+### Violent Test Footage — 16mm Fight Choreography
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/853264318
+- Date / provenance: Frankie Turiano 作者上传；16mm AatonXTR 拍摄，Dylan Hintz 特技协调。
+- Action design / study focus: 电影动作测试素材，研究动作轮廓与身体惯性。
+- Camera / edit: 16mm 胶片摄影是来源确认事实；建议研究运动模糊、颗粒和剪辑可读性。
+- AI takeaway: 同一动作参考的写实数字版与胶片风格版对照。
+- Original motion prompt (independent creative suggestion): Non-graphic theatrical stunt test, authentic 16mm film texture, readable motion blur, preserve reference timing and camera framing.
+- Full batch: [2026-12-12](runs/2026-12-12.md)
+
 ## Added 2026-12-11 — 1 new source-linked references
 
 ### LBP Stunts Chicago Fight Practices (2008)
