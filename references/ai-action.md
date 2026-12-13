@@ -1,5 +1,30 @@
 # AI Action References
 
+## Added 2026-12-13 — 2 new source-linked references
+
+### Higgsfield AI — Corridor Fight / Realistic AI Short Film Workflow
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=wFbgrPmVXb0&t=651s
+- Date / provenance: 2026-10-24；Higgsfield AI 官方教程。10:11 编舞，10:51 走廊成片，11:10 拼接，15:20 人物站位，16:02 新角度，17:09 完整短片。完整链接 https://www.youtube.com/watch?v=wFbgrPmVXb0
+- Action design / study focus: 以 Seedance 2.5、Claude 和 Cinema Studio 制作动作短片，研究站位与动作参考。
+- Camera / edit: 公开多 take 拼接、隐藏切点及新角度工作流；章节来自作者。
+- AI takeaway: 把生成、剪辑、角色一致性、镜头扩展分别评估。
+- Original motion prompt (independent creative suggestion): Preserve reference motion and character identities across a fictional corridor scene, with coherent screen direction, matched movement phases and seamless editorial transitions.
+- Full batch: [2026-12-13](runs/2026-12-13.md)
+
+### Meta Instincts — 3 Techniques to Make AI Fight Scenes Look EPIC
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=SdtaDI8plF4&t=660s
+- Date / provenance: 2026-10-05；Meta Instincts 作者教程，Pippit 赞助；Seedance 2.5。04:38 动作库、06:11 速度变化、07:45 运镜、09:41 修剪失败片段、11:00 成片。完整链接 https://www.youtube.com/watch?v=SdtaDI8plF4
+- Action design / study focus: 用同一虚构动作项目展示动作素材库、速度设计与成片筛选。
+- Camera / edit: 作者明确讲解跟拍、环绕和剪辑修整；建议独立对照运动与摄影变量。
+- AI takeaway: 用短提示词锁定运镜，建立可重复的运动参考和剪辑评估。
+- Original motion prompt (independent creative suggestion): Keep the supplied motion reference intact, use a coherent tracking camera and readable silhouettes, preserve movement phases and consistent character appearance.
+- Full batch: [2026-12-13](runs/2026-12-13.md)
+
+
 ## Added 2026-12-12 — 2 new source-linked references
 
 ### Packed-train action scene — MiniMax H3 vs Seedance 2.5

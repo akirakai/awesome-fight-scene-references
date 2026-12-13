@@ -1,6 +1,19 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-12
+## Latest additions — 2026-12-13
+
+**8 source-linked action references.**
+
+- **martial-arts (1):** 35th Senior National Wushu Championship — Day 5, Itanagar.
+- **film-tv (2):** The Fight — Simon Berry / April Hughes; Fight Scene — Jim Ford.
+- **games (1):** Injustice 3 — Official Reveal Trailer.
+- **anime (1):** Fight Sequence — Zion (Maya animation).
+- **stunt-choreography (1):** Stunt Training With Brendon Huor and Andy Long.
+- **ai-action (2):** Higgsfield AI — Corridor Fight / Realistic AI Short Film Workflow; Meta Instincts — 3 Techniques to Make AI Fight Scenes Look EPIC.
+
+[Full 2026-12-13 batch](references/runs/2026-12-13.md) · [Dated index](references/INDEX.md).
+
+## Earlier additions — 2026-12-12
 
 **9 source-linked action references.**
 

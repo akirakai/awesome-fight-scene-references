@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-13 — 8 curated action / motion references
+
+- **martial-arts (1):** 35th Senior National Wushu Championship — Day 5, Itanagar.
+- **film-tv (2):** The Fight — Simon Berry / April Hughes; Fight Scene — Jim Ford.
+- **games (1):** Injustice 3 — Official Reveal Trailer.
+- **anime (1):** Fight Sequence — Zion (Maya animation).
+- **stunt-choreography (1):** Stunt Training With Brendon Huor and Andy Long.
+- **ai-action (2):** Higgsfield AI — Corridor Fight / Realistic AI Short Film Workflow; Meta Instincts — 3 Techniques to Make AI Fight Scenes Look EPIC.
+
+Batch: [references/runs/2026-12-13.md](runs/2026-12-13.md)
+
 ## 2026-12-12 — 9 curated action / motion references
 
 - **martial-arts (1):** The Art of Beautiful Aikido — Ryuji Shirakawa Part 2.

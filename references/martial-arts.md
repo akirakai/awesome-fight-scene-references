@@ -1,5 +1,19 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-13 — 1 new source-linked references
+
+### 35th Senior National Wushu Championship — Day 5, Itanagar
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/35th-senior-national-wushu-championship-day-5-itanagar
+- Date / provenance: 2026-12-13；Wushu Association of India，EUWUSHU.TV 收录，1:42:26；不同于此前 Day 3。
+- Action design / study focus: 套路比赛，适合研究全身姿态、起落和运动节奏。
+- Camera / edit: 赛事录像；建议选择无遮挡的连续全身景别，不假定具体机位。
+- AI takeaway: 真实人体重心、脚底稳定与动作连续性。
+- Original motion prompt (independent creative suggestion): Full-body martial arts performance, stable framing, natural balance, clear silhouettes and continuous motion.
+- Full batch: [2026-12-13](runs/2026-12-13.md)
+
+
 ## Added 2026-12-12 — 1 new source-linked references
 
 ### The Art of Beautiful Aikido — Ryuji Shirakawa Part 2

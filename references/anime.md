@@ -1,5 +1,19 @@
 # Anime Action References
 
+## Added 2026-12-13 — 1 new source-linked references
+
+### Fight Sequence — Zion (Maya animation)
+
+- Category: anime
+- Watch / source: https://vimeo.com/1144201057
+- Date / provenance: Zion 作者上传，使用 Autodesk Maya 动画与渲染；作者未注明发布日期。
+- Action design / study focus: 作者明确研究时间控制、动作间距、预备姿势、节奏反差和重量感。
+- Camera / edit: 建议把连续运动与镜头变化分开评估，具体机位未核验。
+- AI takeaway: 以动态粗动画/3D 参考约束动作相位与角色间距。
+- Original motion prompt (independent creative suggestion): Use the supplied 3D motion reference to preserve timing, spacing, anticipation, readable poses and believable weight; render original character designs.
+- Full batch: [2026-12-13](runs/2026-12-13.md)
+
+
 ## Added 2026-12-12 — 1 new source-linked references
 
 ### Le Million Tribute — Mattia Zoppo

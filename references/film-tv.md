@@ -1,5 +1,30 @@
 # Film / TV Action References
 
+## Added 2026-12-13 — 2 new source-linked references
+
+### The Fight — Simon Berry / April Hughes
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/85939359
+- Date / provenance: 作者 Simon 上传；Simon Berry 编导，Adam Ruddick 剪辑；一天内用 RED Epic 和 Canon C300 拍摄。
+- Action design / study focus: 以 April Hughes 为核心的动作短片，适合研究角色表演与多人构图。
+- Camera / edit: 双机型拍摄并不等于同步双机；建议检查景别切换及画面方向。
+- AI takeaway: 角色一致性、不同摄影素材的视觉匹配。
+- Original motion prompt (independent creative suggestion): Cinematic fictional stunt performance, distinct character silhouettes, coherent screen direction and consistent lighting across cuts.
+- Full batch: [2026-12-13](runs/2026-12-13.md)
+
+### Fight Scene — Jim Ford
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/72393157
+- Date / provenance: Jim Ford 官方作者页；Ryan Convery 摄影剪辑；曾入选多个电影节（作者说明）。
+- Action design / study focus: 日常人物遭遇突发冲突的叙事短片，研究情绪变化和动作表演。
+- Camera / edit: 建议观察日常叙事如何过渡至动作段落，以及反应镜头的节奏。
+- AI takeaway: 用表演动机驱动动作，保留环境空间与人物情绪。
+- Original motion prompt (independent creative suggestion): An ordinary evening turns into a fictional theatrical action scene, with expressive reactions, readable movement and coherent spatial continuity.
+- Full batch: [2026-12-13](runs/2026-12-13.md)
+
+
 ## Added 2026-12-12 — 1 new source-linked references
 
 ### REMAIN — Maria Martinez (2013)

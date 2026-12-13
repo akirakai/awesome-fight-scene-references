@@ -1,5 +1,19 @@
 # Stunt & Choreography References
 
+## Added 2026-12-13 — 1 new source-linked references
+
+### Stunt Training With Brendon Huor and Andy Long
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/9853357
+- Date / provenance: LBP Stunts Chicago 原作者上传；Panasonic HVX 200 拍摄，Andreas Nguyen / Emmanuel Manzanares 编舞。
+- Action design / study focus: 训练馆里的多人特技和双人排练，研究表演者之间的运动同步。
+- Camera / edit: 多人参与摄影与剪辑；建议挑选完整连续的全身片段作参考，不假定为单镜头。
+- AI takeaway: 低复杂度背景下的人体运动参考、身份稳定、动作衔接。
+- Original motion prompt (independent creative suggestion): Follow the supplied theatrical stunt reference, preserving performer identities, full-body poses, movement timing and camera trajectory.
+- Full batch: [2026-12-13](runs/2026-12-13.md)
+
+
 ## Added 2026-12-12 — 2 new source-linked references
 
 ### Czech Action Crew — SHE HAD NO MERCY! AMAZING FIGHT!

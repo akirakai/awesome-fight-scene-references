@@ -1,5 +1,19 @@
 # Game Action References
 
+## Added 2026-12-13 — 1 new source-linked references
+
+### Injustice 3 — Official Reveal Trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=gkBKupFHmWc
+- Date / provenance: 2026-12-10；Injustice 官方频道，TGA 发布；为揭晓预告，非完整实机对局。
+- Action design / study focus: 超级英雄冲突的角色造型与幻想动作演出，研究不同人物的视觉语言。
+- Camera / edit: 电影化预告；建议关注音乐与动作高光的配合，实际镜头未逐帧确认。
+- AI takeaway: 角色轮廓、服装连续性、特效与节拍。
+- Original motion prompt (independent creative suggestion): Stylized superhero action trailer with original characters, distinct silhouettes, synchronized fantasy effects and rhythmically coherent editing.
+- Full batch: [2026-12-13](runs/2026-12-13.md)
+
+
 ## Added 2026-12-12 — 2 new source-linked references
 
 ### Guilty Gear Strive — Ragna the Bloodedge Character Reveal
