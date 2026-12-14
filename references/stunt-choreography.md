@@ -1,5 +1,19 @@
 # Stunt & Choreography References
 
+## Added 2026-12-14 — 1 new source-linked references
+
+### Nate Vs. Justin — Stunt Practice Footage
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/18860490
+- Date / provenance: LBP Stunts Chicago 原作者上传；Justin Strack 白裤、Nate Hitpas 红短裤；作者称为后续短片预演素材，包含训练馆 tricking 录像。
+- Action design / study focus: 双人排练与体能特技，服装颜色便于追踪人物。
+- Camera / edit: 排练合集，不假定连续单镜头；选择完整全身短段，观察遮挡与动作衔接。
+- AI takeaway: 双人身份区分、低复杂度运动参考、动态 Previs 对照。
+- Tags: stunt, rehearsal, identity
+- Original motion prompt (independent creative suggestion): Follow the supplied professional stunt rehearsal as a motion reference. Keep both original performers visually distinct, preserve full-body movement timing and maintain spatial continuity.
+- Full batch: [2026-12-14](runs/2026-12-14.md)
+
 ## Added 2026-12-13 — 1 new source-linked references
 
 ### Stunt Training With Brendon Huor and Andy Long
