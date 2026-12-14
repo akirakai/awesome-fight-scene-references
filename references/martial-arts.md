@@ -1,5 +1,19 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-14 — 1 new source-linked references
+
+### India Senior Nationals — 51-second Taolu Routine Highlights
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/taolu-routine-highlights-at-indias-senior-nationals-2
+- Date / provenance: 2026-12-14；EUWUSHU.TV，原始录像来自 Wushu Association of India；51 秒。与此前赛事长录像来自同一赛事，可能存在画面重叠。
+- Action design / study focus: 单人套路，适合研究完整身体姿态、重心、动作间的自然过渡。
+- Camera / edit: 赛事精选短段；建议检查全身是否始终可见及镜头有无切换，不假定具体机位。
+- AI takeaway: 短时长运动参考、身体比例、落地稳定、真实节奏。
+- Tags: taolu, full-body, timing
+- Original motion prompt (independent creative suggestion): Use the supplied performance reference to preserve full-body poses, motion timing and natural weight shifts. Keep the performer clearly framed and the floor contact stable.
+- Full batch: [2026-12-14](runs/2026-12-14.md)
+
 ## Added 2026-12-13 — 1 new source-linked references
 
 ### 35th Senior National Wushu Championship — Day 5, Itanagar
