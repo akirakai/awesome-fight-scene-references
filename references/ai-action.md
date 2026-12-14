@@ -1,5 +1,19 @@
 # AI Action References
 
+## Added 2026-12-14 — 1 new source-linked references
+
+### Charlie Driscoll — AI Fight Reference to MetaHuman Mocap
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=W1jg61P1r4s&t=28s
+- Date / provenance: 2026-07-02 作者教程；完整 https://www.youtube.com/watch?v=W1jg61P1r4s；作者称以 Seedance 2.0 生成动作参考，并在 UE5.8 / MetaHuman Animator 中捕捉、清理动作。00:28 夜店成片，06:39 生成参考，09:50 四段原始参考，47:22 双人动作清理。章节依作者说明。
+- Action design / study focus: 从 AI 动作视频提取多角色运动，转成可编辑动画，研究运动相位与身份分离。
+- Camera / edit: 作者采用固定摄影机的参考素材；可比较固定机位素材与最终剪辑。
+- AI takeaway: AI 视频→动作捕捉→骨骼动画→重渲染，允许针对运动缺陷迭代；多人物捕捉为作者变通方案，不保证普遍可复现。
+- Tags: ai-video, mocap, metahuman, fixed-camera
+- Original motion prompt (independent creative suggestion): Generate a fictional two-performer staged motion reference in a fixed full-body view, with distinct costumes, clear silhouettes and consistent floor contact. Maintain natural timing and avoid camera cuts.
+- Full batch: [2026-12-14](runs/2026-12-14.md)
+
 ## Added 2026-12-13 — 2 new source-linked references
 
 ### Higgsfield AI — Corridor Fight / Realistic AI Short Film Workflow
