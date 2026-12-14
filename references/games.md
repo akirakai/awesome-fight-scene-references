@@ -1,5 +1,19 @@
 # Game Action References
 
+## Added 2026-12-14 — 1 new source-linked references
+
+### Vindictus: Defying Fate — TGA 2026 Gameplay Trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=tv7RjzQB-Y8
+- Date / provenance: 2026-12-10 官方频道上传；Nexon 12-11 官方新闻 https://live-jp.nexon.com/news/136062?category=0 确认 TGA 实机新预告；备用 https://www.youtube.com/watch?v=0PgQ82XHrRQ 。此前已收录 11-12 游戏概览，此为不同版本，可能部分画面重叠。
+- Action design / study focus: 大型幻想 Boss、多角色战斗风格与协同演出。
+- Camera / edit: 实机预告的多环境剪辑；建议研究第三人称画面中的大小反差及镜头切换，不当作连续原始对局。
+- AI takeaway: 尺度对比、角色轮廓、运动重量感、环境一致性。
+- Tags: gameplay, boss, scale
+- Original motion prompt (independent creative suggestion): A cinematic fantasy gameplay-style scene with an original hero and a colossal fictional creature, clear scale contrast, readable motion, stable spatial landmarks and coherent camera tracking.
+- Full batch: [2026-12-14](runs/2026-12-14.md)
+
 ## Added 2026-12-13 — 1 new source-linked references
 
 ### Injustice 3 — Official Reveal Trailer
