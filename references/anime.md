@@ -1,5 +1,31 @@
 # Anime Action References
 
+## Added 2026-12-14 — 2 new source-linked references
+
+### Who's Next? — Janee' Roberts / Maya Game Cinematics
+
+- Category: anime
+- Watch / source: https://vimeo.com/1115340777
+- Date / provenance: 作者 Vimeo 上传；Maya 制作，作者公开布局、自拍参考、blocking、时间控制、补间及细节迭代过程；发布日期未确认。
+- Action design / study focus: 游戏电影化动作动画，作者强调运动弧线、间距与关键姿势。
+- Camera / edit: 作者先建立布局和摄影机，再制作人物动作；适合对照构图和运动时间轴。
+- AI takeaway: 动态 Previs、关键帧与补间、镜头约束和动画渲染解耦。
+- Tags: 3d-animation, previs, arcs
+- Original motion prompt (independent creative suggestion): Use the supplied animated previs for timing, pose silhouettes, spacing and camera trajectory. Render original characters while preserving the movement phases and composition.
+- Full batch: [2026-12-14](runs/2026-12-14.md)
+
+### Fight Scene2 (Rough Animation) — Shiro Ninja / Studio Gattai
+
+- Category: anime
+- Watch / source: https://vimeo.com/14431781
+- Date / provenance: 作者称为个人二维动画项目的粗动画续段，未核实发布日期。
+- Action design / study focus: 简化线条动作预演，适合研究关键姿势、动作过渡及节奏。
+- Camera / edit: 建议提取画面布局和角色相对位置；具体镜头未逐帧核实。
+- AI takeaway: 黑白动态参考、减少材质干扰、检查关键姿势是否一致。
+- Tags: 2d, rough-animation, motion-reference
+- Original motion prompt (independent creative suggestion): Render the supplied rough 2D action animation in an original visual style while preserving pose timing, motion arcs, layout and shot order.
+- Full batch: [2026-12-14](runs/2026-12-14.md)
+
 ## Added 2026-12-13 — 1 new source-linked references
 
 ### Fight Sequence — Zion (Maya animation)
