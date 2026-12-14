@@ -1,5 +1,31 @@
 # Film / TV Action References
 
+## Added 2026-12-14 — 2 new source-linked references
+
+### Rewind (2019) — Breakfall Studios
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/353405461
+- Date / provenance: Stephen Koepfer 原作者页面；2019 年短片，页面列出 2019 Urban Action Showcase 最佳短片打斗奖和 International Action Film Awards 动作编舞奖。
+- Action design / study focus: 双人对决与人物冲突；研究表演反应如何成为叙事节拍。
+- Camera / edit: Joe Bearese 摄影、Matthew Kaplowitz 剪辑；建议比较全身镜头与反应镜头的关系，具体切点未核实。
+- AI takeaway: 双人身份锁定、运动与情绪同步、动作匹配剪辑。
+- Tags: narrative, duo, reaction
+- Original motion prompt (independent creative suggestion): Two original fictional performers in a dramatic staged action scene. Match the supplied reference timing and camera language, with readable silhouettes, coherent reactions and no graphic injury.
+- Full batch: [2026-12-14](runs/2026-12-14.md)
+
+### Blackout — Toni Hipwell
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/658399114
+- Date / provenance: 导演 Toni Hipwell 的 Vimeo；页面注明 2022 Megaflix 动作电影、摄影和特技场景获奖。
+- Action design / study focus: 间谍题材，老派角色的处事方式引发冲突；研究动作与人物性格的对应。
+- Camera / edit: 导演兼摄影、剪辑；建议关注人物反应、景别变化、音效节拍，未逐帧核验。
+- AI takeaway: 角色表演驱动动作、电影摄影与风格化音效。
+- Tags: spy, acting, edit
+- Original motion prompt (independent creative suggestion): Create a fictional spy-film stunt scene with distinct character attitudes, expressive reactions and coherent camera coverage. Preserve reference motion and screen direction.
+- Full batch: [2026-12-14](runs/2026-12-14.md)
+
 ## Added 2026-12-13 — 2 new source-linked references
 
 ### The Fight — Simon Berry / April Hughes
