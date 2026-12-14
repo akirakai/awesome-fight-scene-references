@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-14 — 8 curated action / motion references
+
+- **martial-arts (1):** India Senior Nationals — 51-second Taolu Routine Highlights.
+- **film-tv (2):** Rewind (2019) — Breakfall Studios; Blackout — Toni Hipwell.
+- **games (1):** Vindictus: Defying Fate — TGA 2026 Gameplay Trailer.
+- **anime (2):** Who's Next? — Janee' Roberts / Maya Game Cinematics; Fight Scene2 (Rough Animation) — Shiro Ninja / Studio Gattai.
+- **stunt-choreography (1):** Nate Vs. Justin — Stunt Practice Footage.
+- **ai-action (1):** Charlie Driscoll — AI Fight Reference to MetaHuman Mocap.
+
+Batch: [2026-12-14 full reference list](runs/2026-12-14.md)
+
 ## 2026-12-13 — 8 curated action / motion references
 
 - **martial-arts (1):** 35th Senior National Wushu Championship — Day 5, Itanagar.
