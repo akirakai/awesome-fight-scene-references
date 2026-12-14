@@ -1,5 +1,18 @@
 # Awesome Fight Scene References
 
+## Latest additions — 2026-12-14
+
+**8 source-linked action references.**
+
+- **martial-arts (1):** India Senior Nationals — 51-second Taolu Routine Highlights.
+- **film-tv (2):** Rewind (2019) — Breakfall Studios; Blackout — Toni Hipwell.
+- **games (1):** Vindictus: Defying Fate — TGA 2026 Gameplay Trailer.
+- **anime (2):** Who's Next? — Janee' Roberts / Maya Game Cinematics; Fight Scene2 (Rough Animation) — Shiro Ninja / Studio Gattai.
+- **stunt-choreography (1):** Nate Vs. Justin — Stunt Practice Footage.
+- **ai-action (1):** Charlie Driscoll — AI Fight Reference to MetaHuman Mocap.
+
+Full batch: [2026-12-14](references/runs/2026-12-14.md) · [Dated index](references/INDEX.md)
+
 ## Latest additions — 2026-12-13
 
 **8 source-linked action references.**
