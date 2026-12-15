@@ -1,5 +1,19 @@
 # Stunt & Choreography References
 
+## Added 2026-12-15 — 1 new source-linked references
+
+### The Fight — Priyank Sharda Borkar / Kamlesh Bhagat
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/566759827
+- Date / provenance: 2016 年实验性动作编舞；Kamlesh Bhagat 构思及表演，Aayush Gupta 摄影，Priyank Borkar 剪辑。上传日期未确认；与 Simon Berry 同名短片不同。
+- Action design / study focus: 独立动作编舞，研究表演动作与后期节奏。
+- Camera / edit: 观察动作匹配切点、全身构图和镜头方向，具体镜头未核实。
+- AI takeaway: 分离动作、摄影与剪辑三个控制变量。
+- Tags: stunt, choreography, experimental
+- Original motion prompt (independent creative suggestion): Follow the supplied staged performance, preserving timing, readable silhouettes, spatial continuity and camera rhythm; no invented movements or slow motion.
+- Full batch: [2026-12-15](runs/2026-12-15.md)
+
 ## Added 2026-12-14 — 1 new source-linked references
 
 ### Nate Vs. Justin — Stunt Practice Footage

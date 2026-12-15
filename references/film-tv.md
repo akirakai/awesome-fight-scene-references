@@ -1,5 +1,19 @@
 # Film / TV Action References
 
+## Added 2026-12-15 — 1 new source-linked references
+
+### Bellator — Dragon Fight Sequence (Daniel Grudovich)
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/1117314692
+- Date / provenance: 导演兼动画师 Daniel Grudovich 原作者页面，称为获奖短片片段，基于自制绿幕素材；发布日期未确认。
+- Action design / study focus: 真人与幻想生物的尺度反差及表演反应。
+- Camera / edit: 绿幕合成；建议观察视线、虚拟生物位置与镜头透视是否统一。
+- AI takeaway: 分层生成，锁定比例、光线及空间坐标。
+- Tags: dragon, compositing, scale
+- Original motion prompt (independent creative suggestion): An original fantasy performer and stylized dragon in a theatrical scene, consistent eyelines, scale, lighting and camera perspective.
+- Full batch: [2026-12-15](runs/2026-12-15.md)
+
 ## Added 2026-12-14 — 2 new source-linked references
 
 ### Rewind (2019) — Breakfall Studios

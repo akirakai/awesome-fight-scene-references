@@ -1,5 +1,18 @@
 # Awesome Fight Scene References
 
+## Latest additions — 2026-12-15
+
+**9 source-linked action references.**
+
+- **martial-arts (1):** Asmita Wushu League — 51-second Sanda bout highlights.
+- **film-tv (1):** Bellator — Dragon Fight Sequence (Daniel Grudovich).
+- **games (2):** Soulframe — Open Preludes TGA gameplay trailer; Melee combat test — Kyle King / UE4 mocap + keyframes.
+- **anime (2):** Fight Scene — Test Animation 001 (Nathan Rennick); A Wild Last Boss Appeared! — Episode 18 fight clip.
+- **stunt-choreography (1):** The Fight — Priyank Sharda Borkar / Kamlesh Bhagat.
+- **ai-action (2):** Higgsfield AI — Blender to Seedance 2.5 action workflow; Round Table Animation — I Gave AI My Fight Animation.
+
+Full batch: [2026-12-15](references/runs/2026-12-15.md) · [Dated index](references/INDEX.md).
+
 ## Latest additions — 2026-12-14
 
 **8 source-linked action references.**

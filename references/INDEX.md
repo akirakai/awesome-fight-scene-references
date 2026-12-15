@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-15 — 9 curated action / motion references
+
+- **martial-arts (1):** Asmita Wushu League — 51-second Sanda bout highlights.
+- **film-tv (1):** Bellator — Dragon Fight Sequence (Daniel Grudovich).
+- **games (2):** Soulframe — Open Preludes TGA gameplay trailer; Melee combat test — Kyle King / UE4 mocap + keyframes.
+- **anime (2):** Fight Scene — Test Animation 001 (Nathan Rennick); A Wild Last Boss Appeared! — Episode 18 fight clip.
+- **stunt-choreography (1):** The Fight — Priyank Sharda Borkar / Kamlesh Bhagat.
+- **ai-action (2):** Higgsfield AI — Blender to Seedance 2.5 action workflow; Round Table Animation — I Gave AI My Fight Animation.
+
+Batch: [2026-12-15](runs/2026-12-15.md)
+
 ## 2026-12-14 — 8 curated action / motion references
 
 - **martial-arts (1):** India Senior Nationals — 51-second Taolu Routine Highlights.

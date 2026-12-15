@@ -1,5 +1,31 @@
 # AI Action References
 
+## Added 2026-12-15 — 2 new source-linked references
+
+### Higgsfield AI — Blender to Seedance 2.5 action workflow
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=rxsPhMGkvTw
+- Date / provenance: 2026-08-28 Higgsfield AI 官方发布；低模动画、3D 摄影机与 blocking 驱动鸟居场景动作生成。
+- Action design / study focus: 低模预演与最终动作画面的对应。
+- Camera / edit: 3D 摄影机跟踪与布局作为条件；建议逐镜比较预演与成片。
+- AI takeaway: 动态 Previs、角色与场景替换、摄影机控制及运动质检。
+- Tags: blender, seedance, camera, previs
+- Original motion prompt (independent creative suggestion): Render the low-poly previs as a cinematic original fantasy scene. Preserve camera path, blocking, pose timing and spatial layout; change only appearance and rendering.
+- Full batch: [2026-12-15](runs/2026-12-15.md)
+
+### Round Table Animation — I Gave AI My Fight Animation
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=FPNofJU4OoE
+- Date / provenance: 2026-11-22；第三方说明索引：https://zolotube.com/watch?v=FPNofJU4OoE 。原 YouTube 页本次抓取受限；据索引，使用 UE5 原始动画及 Higgsfield / Seedance 2.0，含赞助。01:01 动作表现、04:39 摄影机、05:09 电影化、09:30 AI 参考。
+- Action design / study focus: 同一手工动画分别测试表现力、摄影和视觉效果。
+- Camera / edit: 运镜作为单独实验变量；对照原始动画与生成时间轴。
+- AI takeaway: AI→动画参考反馈；运动与风格增强解耦，非严格模型排名。
+- Tags: animation-to-video, seedance, ab-test
+- Original motion prompt (independent creative suggestion): Enhance only the visual presentation of the supplied theatrical animation. Preserve movement phases, character positions, shot timing and camera direction.
+- Full batch: [2026-12-15](runs/2026-12-15.md)
+
 ## Added 2026-12-14 — 1 new source-linked references
 
 ### Charlie Driscoll — AI Fight Reference to MetaHuman Mocap

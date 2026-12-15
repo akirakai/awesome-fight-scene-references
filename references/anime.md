@@ -1,5 +1,31 @@
 # Anime Action References
 
+## Added 2026-12-15 — 2 new source-linked references
+
+### Fight Scene — Test Animation 001 (Nathan Rennick)
+
+- Category: anime
+- Watch / source: https://vimeo.com/1021666389
+- Date / provenance: Nathan Rennick 原作者页面，首次双人打斗动画试验，参考武术演员及自拍姿势；日期未确认。
+- Action design / study focus: 真人参考向双人动画的姿态转换与动作过渡。
+- Camera / edit: 观察全身轮廓、运动方向和关键姿势连续性；机位未核实。
+- AI takeaway: 动态 Previs 与真人参考对照，保持身份、动作相位和人体比例。
+- Tags: animation, reference, previs
+- Original motion prompt (independent creative suggestion): Translate the supplied two-character rough animation into a stylized scene, preserving pose silhouettes, timing, screen direction and movement continuity.
+- Full batch: [2026-12-15](runs/2026-12-15.md)
+
+### A Wild Last Boss Appeared! — Episode 18 fight clip
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=jLUWzYV5KF4
+- Date / provenance: 2026-10-31 Crunchyroll 官方上传，第18集节选。
+- Action design / study focus: 夸张角色反应、多人关系与动画喜剧节奏。
+- Camera / edit: 建议观察宽景与表情反应的剪辑关系、轮廓及视觉重心。
+- AI takeaway: 用表情和停顿塑造性格，保持身份与画面方向。
+- Tags: anime, reaction, comedy
+- Original motion prompt (independent creative suggestion): A non-graphic animated theatrical confrontation, distinct silhouettes, playful reaction beats and coherent screen direction.
+- Full batch: [2026-12-15](runs/2026-12-15.md)
+
 ## Added 2026-12-14 — 2 new source-linked references
 
 ### Who's Next? — Janee' Roberts / Maya Game Cinematics

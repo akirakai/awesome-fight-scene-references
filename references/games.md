@@ -1,5 +1,31 @@
 # Game Action References
 
+## Added 2026-12-15 — 2 new source-linked references
+
+### Soulframe — Open Preludes TGA gameplay trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=yShQhpGjqm4
+- Date / provenance: 2026-12-10 官方发布；发行方 12-11 新闻确认实机预告：https://www.gamespress.com/Digital-Extremes-Returns-to-The-Game-Awards-with-Two-Major-Gameplay-Tr
+- Action design / study focus: 幻想角色与环境；选实际动作段落研究角色运动语言。
+- Camera / edit: 实机预告剪辑，非完整对局；研究环境构图与镜头方向。
+- AI takeaway: 自然场景空间锚点、角色轮廓及幻想效果分层。
+- Tags: gameplay, fantasy, trailer
+- Original motion prompt (independent creative suggestion): An original fantasy adventurer in a coherent woodland setting, readable motion, stable terrain landmarks and spatially consistent framing.
+- Full batch: [2026-12-15](runs/2026-12-15.md)
+
+### Melee combat test — Kyle King / UE4 mocap + keyframes
+
+- Category: games
+- Watch / source: https://vimeo.com/1108555834
+- Date / provenance: 作者 Kyle King 独立开发测试，非已发行游戏；日期未确认。作者本人动捕并在 UE4 重建，手工制作摄影机与第一人称动画。
+- Action design / study focus: 动捕与关键帧动画混合，第一人称运动表现。
+- Camera / edit: 摄影机单独手工动画；比较视角运动、身体遮挡与画面可读性。
+- AI takeaway: 将摄影机与骨骼运动分别控制。
+- Tags: first-person, mocap, keyframes
+- Original motion prompt (independent creative suggestion): Use a staged first-person animation reference; preserve camera path, body motion phases and environment layout without adding new actions.
+- Full batch: [2026-12-15](runs/2026-12-15.md)
+
 ## Added 2026-12-14 — 1 new source-linked references
 
 ### Vindictus: Defying Fate — TGA 2026 Gameplay Trailer

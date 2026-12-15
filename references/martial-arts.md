@@ -1,5 +1,19 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-15 — 1 new source-linked references
+
+### Asmita Wushu League — 51-second Sanda bout highlights
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/sanda-bout-highlights-at-indias-asmita-wushu-league
+- Date / provenance: 2026-12-15 EUWUSHU.TV 发布；Wushu Association of India 原始录像，真实竞技散打精选。
+- Action design / study focus: 双人运动、重心变化与自然间歇。
+- Camera / edit: 赛事精选；选择双方全身可见的连续镜头，未核实机位。
+- AI takeaway: 运动相位、脚底接触、轮廓与真实节奏。
+- Tags: sanda, sports, full-body
+- Original motion prompt (independent creative suggestion): Two adult stunt performers in a staged sporting demonstration, readable full-body silhouettes, natural weight shifts and continuous motion, no graphic injury.
+- Full batch: [2026-12-15](runs/2026-12-15.md)
+
 ## Added 2026-12-14 — 1 new source-linked references
 
 ### India Senior Nationals — 51-second Taolu Routine Highlights
