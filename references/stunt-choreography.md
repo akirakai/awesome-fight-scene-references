@@ -1,5 +1,31 @@
 # Stunt & Choreography References
 
+## Added 2026-12-16 — 2 new source-linked references
+
+### THE FIXER — Jerry Quill vs Bryan Sloyer
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/79645468
+- Date / provenance: LBP Stunts Chicago 原作者；Emmanuel Manzanares 负责编舞、导演、摄影和剪辑；发布日期未核实。
+- Action design / study focus: 双人特技表演及两种角色身份的对比。
+- Camera / edit: 建议研究动作匹配剪辑、全身构图与视线，具体机位未验证。
+- AI takeaway: 人物身份、运动时间轴与镜头遵循。
+- Tags: stunt-demo, two-performers, match-on-action
+- Original Motion Prompt (independent creative suggestion): Two distinct adult stunt performers in a fictional confrontation, preserve reference timing, screen direction and readable reactions, no invented cuts.
+- Full batch: [2026-12-16](runs/2026-12-16.md)
+
+### Stunt Alliance — Fight Scene Previz by Lee Huang
+
+- Category: stunt-choreography
+- Watch / source: https://www.youtube.com/watch?v=urzIp7i-yjY
+- Date / provenance: 2026-12-07 发布，1:06；频道索引 https://digitalcreators.jp/en/channel/en/UC-C4EMFwjms8NCsYJhnWhEQ/videos/ 确认；直接页面抓取受限。
+- Action design / study focus: 专业特技动作预演，建议研究表演节奏与镜头调度。
+- Camera / edit: 建议对比预演镜头的全身覆盖和动作衔接，未核实具体机位。
+- AI takeaway: 短段真人动态参考、角色替换与运动一致性。
+- Tags: stunt, previs, camera-awareness
+- Original Motion Prompt (independent creative suggestion): Render the supplied theatrical stunt previs with original characters, retain timing, poses, camera trajectory and coherent spatial relationships.
+- Full batch: [2026-12-16](runs/2026-12-16.md)
+
 ## Added 2026-12-15 — 1 new source-linked references
 
 ### The Fight — Priyank Sharda Borkar / Kamlesh Bhagat

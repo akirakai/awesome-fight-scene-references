@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-16 — 10 curated action / motion references
+
+- **martial-arts (1):** Asmita Wushu League — 43-second Taolu Weapon Routine.
+- **film-tv (2):** Love Tap — Jill-Michele Meleán; WASTERS — Awards Trailer (2019 short).
+- **games (1):** KINGDOM HEARTS IV — TGA 2026 Trailer.
+- **anime (2):** DARK MACHINE THE ANIMATION — Episode 10 Battle Preview; Fatemeh Ghadyani — 3D Animation Reel 2026 (00:05–00:21).
+- **stunt-choreography (2):** THE FIXER — Jerry Quill vs Bryan Sloyer; Stunt Alliance — Fight Scene Previz by Lee Huang.
+- **ai-action (2):** Emily — Seedance 2.0 Shaw Brothers-style tournament; Lala — Grok Imagine Video 1.5 Acrobatic Fight.
+
+[Full batch](runs/2026-12-16.md).
+
 ## 2026-12-15 — 9 curated action / motion references
 
 - **martial-arts (1):** Asmita Wushu League — 51-second Sanda bout highlights.

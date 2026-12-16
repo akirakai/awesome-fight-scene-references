@@ -1,5 +1,19 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-16 — 1 new source-linked references
+
+### Asmita Wushu League — 43-second Taolu Weapon Routine
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/taolu-weapon-routine-at-indias-asmita-wushu-league
+- Date / provenance: 2026-12-15 EUWUSHU.TV 发布，印度武术协会原始录像；不同于昨天的散打精选。
+- Action design / study focus: 腾跃、低姿态与高低重心反差。
+- Camera / edit: 赛事精选，建议选单一连续全身机位，避免将剪辑误当动作跳变。
+- AI takeaway: 稳定落地、道具轮廓与人物全身一致性。
+- Tags: taolu, full-body, rhythm
+- Original Motion Prompt (independent creative suggestion): A theatrical solo martial arts performance, clear full-body silhouette, contrasting high and low poses, stable landings and continuous real-time movement.
+- Full batch: [2026-12-16](runs/2026-12-16.md)
+
 ## Added 2026-12-15 — 1 new source-linked references
 
 ### Asmita Wushu League — 51-second Sanda bout highlights

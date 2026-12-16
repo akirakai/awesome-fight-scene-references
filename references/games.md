@@ -1,5 +1,19 @@
 # Game Action References
 
+## Added 2026-12-16 — 1 new source-linked references
+
+### KINGDOM HEARTS IV — TGA 2026 Trailer
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=IJo8cwH2hYA
+- Date / provenance: 2026-12-10 Square Enix 官方发布；https://thewaltdisneycompany.com/news/game-awards-kingdom-hearts-star-wars/ 。
+- Action design / study focus: Sora 与 Vincent 协同动作及幻想角色运动差异。
+- Camera / edit: 官方多段预告，建议选单一战斗镜头研究跟随摄影与特效层次。
+- AI takeaway: 多人身份锁定、特效不遮挡轮廓、环境锚点。
+- Tags: gameplay, co-op, fantasy
+- Original Motion Prompt (independent creative suggestion): Two distinct original fantasy heroes in a haunted mansion, coordinated theatrical motion, readable silhouettes, consistent spatial anchors and layered magical effects.
+- Full batch: [2026-12-16](runs/2026-12-16.md)
+
 ## Added 2026-12-15 — 2 new source-linked references
 
 ### Soulframe — Open Preludes TGA gameplay trailer

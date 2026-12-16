@@ -1,5 +1,31 @@
 # Film / TV Action References
 
+## Added 2026-12-16 — 2 new source-linked references
+
+### Love Tap — Jill-Michele Meleán
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/1106238664
+- Date / provenance: 导演原作者页面；根据 Nicdali 漫画创作、真实 MMA 演员演出、无对白；发布日期未核实。
+- Action design / study focus: 通过身体表演表达人物关系，无需对白。
+- Camera / edit: 建议观察动作和反应镜头如何传递信息；实际切点未逐帧核实。
+- AI takeaway: 非语言叙事、表情与动作因果、声音与节奏。
+- Tags: silent-storytelling, MMA, reaction
+- Original Motion Prompt (independent creative suggestion): A dialogue-free cinematic stunt scene, distinct adult performers, expressive reactions and readable physical storytelling, consistent screen direction and natural pacing.
+- Full batch: [2026-12-16](runs/2026-12-16.md)
+
+### WASTERS — Awards Trailer (2019 short)
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/393774777
+- Date / provenance: 2019 短片，团队发布获奖预告；导演访谈 https://www.romeprismafilmawards.com/2019/08/30/an-interview-with-molotov-mitchell-director-of-wasters/ 说明除航拍外使用 iPhone 8 拍摄，后期复古处理。
+- Action design / study focus: 末日环境、演员亲自参与特技，人物状态与画面风格结合。
+- Camera / edit: 预告不是完整打斗；导演描述胶片损伤、复古 LUT 和时间扭曲效果，建议研究后期如何表现人物感受。
+- AI takeaway: 把动作、摄影和复古视觉处理分开控制。
+- Tags: retro, trailer, phone-cinematography
+- Original Motion Prompt (independent creative suggestion): Retro post-apocalyptic theatrical action teaser, coherent staging, readable performer silhouettes, restrained film grain and motivated visual distortion.
+- Full batch: [2026-12-16](runs/2026-12-16.md)
+
 ## Added 2026-12-15 — 1 new source-linked references
 
 ### Bellator — Dragon Fight Sequence (Daniel Grudovich)

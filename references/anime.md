@@ -1,5 +1,31 @@
 # Anime Action References
 
+## Added 2026-12-16 — 2 new source-linked references
+
+### DARK MACHINE THE ANIMATION — Episode 10 Battle Preview
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=jXJq4zCAsXU
+- Date / provenance: 2026-12-14 富士电视台动漫官方频道；第三方索引 https://yutura.net/channel/9271/video/jXJq4zCAsXU/ 确认标题日期；YouTube 本次抓取受限；不同于旧第4话。
+- Action design / study focus: 动画战斗片段，建议研究动作节拍与视觉特效关系。
+- Camera / edit: 建议检查镜头方向、构图和运动可读性；具体镜头未验证。
+- AI takeaway: 动画关键姿势、特效层和运动分离。
+- Tags: anime, episode-preview, effects
+- Original Motion Prompt (independent creative suggestion): Stylized animated science-fiction action, readable key poses, coherent screen direction, effects synchronized with motion rather than obscuring it.
+- Full batch: [2026-12-16](runs/2026-12-16.md)
+
+### Fatemeh Ghadyani — 3D Animation Reel 2026 (00:05–00:21)
+
+- Category: anime
+- Watch / source: https://vimeo.com/1185191873
+- Date / provenance: 作者原始作品集，2026 标题；Maya 和 Arnold；作者章节 00:05–00:21 为追逐与打斗，发布日期未核实。
+- Action design / study focus: 全身与面部关键帧动画；动作与角色表演并重。
+- Camera / edit: 作者提供16秒片段范围，建议直接用于短视频预演分析，机位未逐帧核实。
+- AI takeaway: 身体和面部动作同步、动态 Previs、15秒附近裁剪。
+- Tags: keyframes, facial-acting, previs
+- Original Motion Prompt (independent creative suggestion): A 15-second animated theatrical chase and action beat, expressive facial acting synchronized with body movement, clear silhouettes and consistent shot continuity.
+- Full batch: [2026-12-16](runs/2026-12-16.md)
+
 ## Added 2026-12-15 — 2 new source-linked references
 
 ### Fight Scene — Test Animation 001 (Nathan Rennick)

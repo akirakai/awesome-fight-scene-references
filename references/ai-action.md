@@ -1,5 +1,31 @@
 # AI Action References
 
+## Added 2026-12-16 — 2 new source-linked references
+
+### Emily — Seedance 2.0 Shaw Brothers-style tournament
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2038528017878634710/
+- Date / provenance: 2026-03-30，15秒；原帖 https://x.com/IamEmily2050/status/2038528017878634710 ；索引称用两张人物参考图和结构化提示词，未提供完整提示词。
+- Action design / study focus: 复古功夫电影风格、双角色外观与表演动作结合。
+- Camera / edit: 建议观察全身轮廓、动作节奏与画风；单模型展示，未逐帧核实。
+- AI takeaway: 两张角色图+结构化提示词，独立约束动作和复古视觉。
+- Tags: Seedance, character-reference, retro
+- Original Motion Prompt (independent creative suggestion): Two original adult characters in a retro studio martial arts performance, clear full-body framing, distinct costumes, natural motion timing and subtle vintage film texture.
+- Full batch: [2026-12-16](runs/2026-12-16.md)
+
+### Lala — Grok Imagine Video 1.5 Acrobatic Fight
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2067284823442399433/
+- Date / provenance: 2026-06-17，29秒；原帖 https://x.com/keepgoingAnnie/status/2067284823442399433 ；单模型展示，索引提供简短动作提示词。
+- Action design / study focus: 连续高能量特技运动与延长时长。
+- Camera / edit: 建议比较前后半段运动、人物形态和运镜连续性；未核实扩展方式和剪辑。
+- AI takeaway: 测试较长视频的动作漂移和节奏衰减。
+- Tags: Grok, acrobatic, duration, consistency
+- Original Motion Prompt (independent creative suggestion): A continuous high-energy fictional stunt sequence with fluid readable motion, stable character appearance, natural momentum and consistent camera continuity through the ending.
+- Full batch: [2026-12-16](runs/2026-12-16.md)
+
 ## Added 2026-12-15 — 2 new source-linked references
 
 ### Higgsfield AI — Blender to Seedance 2.5 action workflow
