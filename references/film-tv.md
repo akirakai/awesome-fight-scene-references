@@ -1,5 +1,32 @@
 # Film / TV Action References
 
+## Added 2026-12-17 — 2 new source-linked references
+
+### Grassetto — Red Hawk Productions trailer
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/724235856
+- Date / provenance: Hawkin Paleczny 上传的独立电影预告，发布日期未核实。
+- Action design / study focus: 人物遭遇冲突后推动叙事，研究动作与角色态度的反差。
+- Camera / edit: 预告片形式；建议观察反应镜头与动作镜头的叙事衔接。
+- AI takeaway: 以情绪和人物目标驱动虚构特技场景。
+- Tags: trailer, character-acting, reaction
+- Original Motion Prompt (independent creative suggestion): A fictional cinematic stunt sequence with contrasting character attitudes, readable reactions and coherent screen direction, no graphic injury.
+- Full batch: [2026-12-17](runs/2026-12-17.md)
+
+### Footsteps — Barefoot Fight Scene
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/28882635
+- Date / provenance: Rustic Bodomov 原作者；描述从构思到拍摄只有90分钟，发布日期未核实。
+- Action design / study focus: 赤脚人物在走廊被追逐，利用有限空间构成动作叙事。
+- Camera / edit: 建议研究走廊纵深、追逐方向和有限场景的构图；未核实具体切点。
+- AI takeaway: 低成本场景、环境锚点、动作与脚步声同步。
+- Tags: corridor, chase, indie
+- Original Motion Prompt (independent creative suggestion): A fictional corridor chase with a barefoot performer, stable architecture, coherent screen direction, natural movement and synchronized footsteps.
+- Full batch: [2026-12-17](runs/2026-12-17.md)
+
+
 ## Added 2026-12-16 — 2 new source-linked references
 
 ### Love Tap — Jill-Michele Meleán

@@ -1,5 +1,32 @@
 # Anime Action References
 
+## Added 2026-12-17 — 2 new source-linked references
+
+### Three-stage finisher — Zuoyi Zhang
+
+- Category: anime
+- Watch / source: https://vimeo.com/1140418460
+- Date / provenance: 2025英国二维手绘动画，作者负责导演、动画及声音。
+- Action design / study focus: 角色援救同伴、与幻想机器人对抗，研究情绪和运动节拍。
+- Camera / edit: 建议观察关键姿势、镜头强调与音效节奏；具体剪辑未逐帧验证。
+- AI takeaway: 手绘动作预演、非语言叙事、角色和机械体尺度差异。
+- Tags: 2d-animation, robot, previs
+- Original Motion Prompt (independent creative suggestion): Hand-drawn fictional superhero animation, expressive character poses and rhythmic transitions, consistent robot proportions and synchronized cinematic sound.
+- Full batch: [2026-12-17](runs/2026-12-17.md)
+
+### CAT FIGHT — Elizabeth Fijalkowski
+
+- Category: anime
+- Watch / source: https://vimeo.com/345081825
+- Date / provenance: 动画毕业短片，作者页面提示有闪烁画面，发布日期未核实。
+- Action design / study focus: 两只猫偶遇，冲突演变为对不同动作电影的夸张戏仿。
+- Camera / edit: 蒙太奇式风格切换，建议研究切换时的表情和节拍。
+- AI takeaway: 跨画风人物识别、动作喜剧、非语言叙事。
+- Tags: comedy, montage, style-transition
+- Original Motion Prompt (independent creative suggestion): A playful animated confrontation between two cartoon cats, exaggerated expressions and cinematic parody transitions, stable character identities, no injury.
+- Full batch: [2026-12-17](runs/2026-12-17.md)
+
+
 ## Added 2026-12-16 — 2 new source-linked references
 
 ### DARK MACHINE THE ANIMATION — Episode 10 Battle Preview

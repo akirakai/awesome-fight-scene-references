@@ -1,6 +1,20 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-16
+## Latest additions — 2026-12-17
+
+**9 source-linked action references.**
+
+- **martial-arts (1):** Yao Yang — Women's Huaquan (9.510).
+- **film-tv (2):** Grassetto — Red Hawk Productions trailer; Footsteps — Barefoot Fight Scene.
+- **games (2):** Sung Yi — Animation Reel 2025 (Lynked); Jan Sigaya — Gameplay Animation Reel 2025.
+- **anime (2):** Three-stage finisher — Zuoyi Zhang; CAT FIGHT — Elizabeth Fijalkowski.
+- **stunt-choreography (1):** Making a FIGHT scene! — Hollywood Actor Lab.
+- **ai-action (1):** Thanksgiving fight-back — Seedance 2.5 vs Kling 4.0.
+
+Full batch: [2026-12-17](references/runs/2026-12-17.md)
+
+
+## Additions — 2026-12-16
 
 **10 source-linked action references.**
 

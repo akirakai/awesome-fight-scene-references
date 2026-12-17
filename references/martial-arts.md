@@ -1,5 +1,20 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-17 — 1 new source-linked references
+
+### Yao Yang — Women's Huaquan (9.510)
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/womens-huaquan-1st-place-yao-yang-shanxi-9510
+- Date / provenance: 2026-12-15 发布，70秒；全国武术套路锦标赛传统项目冠军，来源 wuyuantang。
+- Action design / study focus: 花拳套路，研究全身姿态、重心及节拍。
+- Camera / edit: 建议选择连续全身构图，观察起落与运动弧线。
+- AI takeaway: 人体比例、稳定足底、姿势连贯。
+- Tags: huaquan, full-body, rhythm
+- Original Motion Prompt (independent creative suggestion): A full-body traditional martial arts performance, preserve the reference timing and natural weight shifts, clear silhouette and stable floor contact.
+- Full batch: [2026-12-17](runs/2026-12-17.md)
+
+
 ## Added 2026-12-16 — 1 new source-linked references
 
 ### Asmita Wushu League — 43-second Taolu Weapon Routine

@@ -1,5 +1,20 @@
 # Stunt & Choreography References
 
+## Added 2026-12-17 — 1 new source-linked references
+
+### Making a FIGHT scene! — Hollywood Actor Lab
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/521126243
+- Date / provenance: Hollywood Actor Lab / Soft Focus Media；Don Zander、Nick Karoglidis 编舞表演，发布日期未核实。
+- Action design / study focus: 专业演员动作表演与制作过程的参考。
+- Camera / edit: 摄影调色与导演剪辑由不同人员承担；建议观察双人构图和剪辑对动作可读性的影响。
+- AI takeaway: 将表演、机位和后期分离，建立动作参考素材。
+- Tags: stunt, choreography, production
+- Original Motion Prompt (independent creative suggestion): Two adult stunt performers in a fictional rehearsal, readable full-body framing, natural reactions and consistent motion timing, no graphic injury.
+- Full batch: [2026-12-17](runs/2026-12-17.md)
+
+
 ## Added 2026-12-16 — 2 new source-linked references
 
 ### THE FIXER — Jerry Quill vs Bryan Sloyer

@@ -1,5 +1,32 @@
 # Game Action References
 
+## Added 2026-12-17 — 2 new source-linked references
+
+### Sung Yi — Animation Reel 2025 (Lynked)
+
+- Category: games
+- Watch / source: https://vimeo.com/1122790865
+- Date / provenance: 2025作品集，作者在 FuzzyBot 的 Lynked: Banner of the Spark 项目。
+- Action design / study focus: 手工关键帧制作的风格化战斗、移动和能力动画。
+- Camera / edit: 建议比较不同动作单元的完整轮廓及镜头内的节奏。
+- AI takeaway: 动作循环、角色运动语言、关键姿势控制。
+- Tags: game-animation, hand-keyed, locomotion
+- Original Motion Prompt (independent creative suggestion): Stylized game character animation with distinct poses, fluid transitions and readable silhouettes, preserving the original animation timing.
+- Full batch: [2026-12-17](runs/2026-12-17.md)
+
+### Jan Sigaya — Gameplay Animation Reel 2025
+
+- Category: games
+- Watch / source: https://vimeo.com/647288159
+- Date / provenance: 作者标注2025更新，Maya、MotionBuilder 等工具；第04段比较写实与风格化人体动作。
+- Action design / study focus: 同类动作在两种表现风格下的姿势与节奏差异。
+- Camera / edit: 建议单独比较第04段；作者列出段落编号，未提供精确时间码。
+- AI takeaway: 控制风格变量，保持运动意图及动作轮廓。
+- Tags: game-animation, keyframe, style-comparison
+- Original Motion Prompt (independent creative suggestion): Render the same fictional performance in realistic and stylized animation, preserving its movement timing and clear body silhouettes.
+- Full batch: [2026-12-17](runs/2026-12-17.md)
+
+
 ## Added 2026-12-16 — 1 new source-linked references
 
 ### KINGDOM HEARTS IV — TGA 2026 Trailer

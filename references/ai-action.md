@@ -1,5 +1,20 @@
 # AI Action References
 
+## Added 2026-12-17 — 1 new source-linked references
+
+### Thanksgiving fight-back — Seedance 2.5 vs Kling 4.0
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2126119170945262033/
+- Date / provenance: 2026-11-27，8.1秒，作者 @SocialSight；原帖 https://x.com/SocialSight/status/2126119170945262033 。
+- Action design / study focus: 感恩节晚餐拟人化反抗的游戏风格动作喜剧。
+- Camera / edit: 并排模型比较；建议观察物体身份、镜头内运动与喜剧节拍，未公开完整提示词。
+- AI takeaway: 非人体角色运动、物体一致性、反差创意；不能作为严格模型排名。
+- Tags: AI-comparison, comedy, object-consistency
+- Original Motion Prompt (independent creative suggestion): A playful video-game-style Thanksgiving dinner comes to life, expressive object animation, stable tabletop layout, brisk comedic pacing and coherent framing.
+- Full batch: [2026-12-17](runs/2026-12-17.md)
+
+
 ## Added 2026-12-16 — 2 new source-linked references
 
 ### Emily — Seedance 2.0 Shaw Brothers-style tournament

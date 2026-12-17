@@ -1,5 +1,17 @@
 # References Index
 
+## 2026-12-17 — 9 curated action / motion references
+
+- **martial-arts (1):** Yao Yang — Women's Huaquan (9.510).
+- **film-tv (2):** Grassetto — Red Hawk Productions trailer; Footsteps — Barefoot Fight Scene.
+- **games (2):** Sung Yi — Animation Reel 2025 (Lynked); Jan Sigaya — Gameplay Animation Reel 2025.
+- **anime (2):** Three-stage finisher — Zuoyi Zhang; CAT FIGHT — Elizabeth Fijalkowski.
+- **stunt-choreography (1):** Making a FIGHT scene! — Hollywood Actor Lab.
+- **ai-action (1):** Thanksgiving fight-back — Seedance 2.5 vs Kling 4.0.
+
+Batch: [references/runs/2026-12-17.md](runs/2026-12-17.md)
+
+
 ## 2026-12-16 — 10 curated action / motion references
 
 - **martial-arts (1):** Asmita Wushu League — 43-second Taolu Weapon Routine.
