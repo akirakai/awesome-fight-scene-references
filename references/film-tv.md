@@ -1,5 +1,31 @@
 # Film / TV Action References
 
+## Added 2026-12-18 — 2 new source-linked references
+
+### Jumper — Mikhail Parkhomenko / Sci-Fi Short
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/1114266938
+- Date / provenance: 导演/制作团队的实验动作短片，发布日期未核实；同片备用 https://vimeo.com/1114806462 。
+- Action design / study focus: 编舞与特殊摄影结合，研究同一人物动作在不同视角下的可读性。
+- Camera / edit: 作者明确列出运动控制机械臂、点云、45台 GoPro 的360度子弹时间、POV及转场。
+- AI takeaway: 将摄影机轨迹、时间变化和人物动作分别控制，保持跨视角几何一致。
+- Tags: motion-control, bullet-time, POV
+- Original Motion Prompt (independent creative suggestion): Render a fictional sci-fi action performance with coherent orbital camera movement, stable character geometry and seamless perspective transitions; preserve reference motion timing.
+- Full batch: [2026-12-18](runs/2026-12-18.md)
+
+### Madonna — Die Another Day (007 music video)
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/899931947
+- Date / provenance: Sword Fights, Inc. 上传的官方音乐录像；原作品为2002年，导演 Traktor，Brian Danner 编舞；上传日期未核实。
+- Action design / study focus: 黑白服装特技替身形成视觉反差；研究角色镜像、表演与音乐节拍。
+- Camera / edit: 音乐录像剪辑；建议对照动作与音乐节拍及黑白人物的视线方向，具体切点未核实。
+- AI takeaway: 同一角色的双重形象、身份区分、音乐驱动剪辑。
+- Tags: music-video, identity, rhythm
+- Original Motion Prompt (independent creative suggestion): Two fictional adult performers in contrasting black and white costumes, mirrored theatrical movements, music-synchronized cuts and coherent screen direction.
+- Full batch: [2026-12-18](runs/2026-12-18.md)
+
 ## Added 2026-12-17 — 2 new source-linked references
 
 ### Grassetto — Red Hawk Productions trailer

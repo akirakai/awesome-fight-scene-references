@@ -1,5 +1,18 @@
 # Awesome Fight Scene References
 
+## Latest additions — 2026-12-18
+
+**10 source-linked action references.**
+
+- **martial-arts (1):** Yao Yang — Women's Long-Tassel Sword (9.456).
+- **film-tv (2):** Jumper — Mikhail Parkhomenko / Sci-Fi Short; Madonna — Die Another Day (007 music video).
+- **games (2):** Fable — Official Combat Gameplay (gamescom 2026); Clifton Hickman — Gameplay Animation Demo Reel 2024.
+- **anime (2):** HINAMATSURI — Supernatural Martial Arts; Sd.feroz — Epic 3D Fight Scene / Meri Rig.
+- **stunt-choreography (1):** Ray Donovan S6 — Big Wez Fight / Rehearsal Comparison.
+- **ai-action (2):** Onlyus Anime — Rooftop chase / Kling 4.0 vs Seedance 2.0; BytePlus Seedance 2.0 — Official Motion Reference demo.
+
+[Full batch](references/runs/2026-12-18.md) · [Dated index](references/INDEX.md).
+
 ## Latest additions — 2026-12-17
 
 **9 source-linked action references.**

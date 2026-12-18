@@ -1,5 +1,19 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-18 — 1 new source-linked references
+
+### Yao Yang — Women's Long-Tassel Sword (9.456)
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/womens-long-tassel-sword-1st-place-yao-yang-shanxi-9456
+- Date / provenance: 2026-12-17 发布，77秒；全国武术套路锦标赛传统项目女子长穗剑冠军，来源 wuyuantang。与前日花拳为不同项目。
+- Action design / study focus: 单人套路与长穗的随动表现；观察完整姿态、运动弧线和道具惯性。
+- Camera / edit: 赛事录像；建议检查全身构图及运动中长穗是否始终可辨，具体机位未核实。
+- AI takeaway: 人物、服装和柔性道具的时序一致性。
+- Tags: taolu, prop-continuity, full-body
+- Original Motion Prompt (independent creative suggestion): Preserve the supplied theatrical performance timing, full-body silhouette and flowing fabric motion, with stable framing and natural inertia.
+- Full batch: [2026-12-18](runs/2026-12-18.md)
+
 ## Added 2026-12-17 — 1 new source-linked references
 
 ### Yao Yang — Women's Huaquan (9.510)

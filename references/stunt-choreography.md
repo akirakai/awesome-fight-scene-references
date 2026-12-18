@@ -1,5 +1,19 @@
 # Stunt & Choreography References
 
+## Added 2026-12-18 — 1 new source-linked references
+
+### Ray Donovan S6 — Big Wez Fight / Rehearsal Comparison
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/414051772
+- Date / provenance: 特技替身 Stephen Koepfer 上传；Showtime Networks 授权来源标注，最终剪辑与排练对照；发布日期未核实。
+- Action design / study focus: 同一段专业表演的排练与成片对照，研究动作轮廓、演员替换与表演一致性。
+- Camera / edit: 明确是最终剪辑与排练对照，适合检查构图、切点和视觉节拍如何改变观感。
+- AI takeaway: 建立成片与参考之间的运动/镜头两层质检标准。
+- Tags: rehearsal, final-cut, match-on-action
+- Original Motion Prompt (independent creative suggestion): Transform the supplied professional theatrical rehearsal into a cinematic scene while preserving movement timing, character identity separation and coherent screen direction.
+- Full batch: [2026-12-18](runs/2026-12-18.md)
+
 ## Added 2026-12-17 — 1 new source-linked references
 
 ### Making a FIGHT scene! — Hollywood Actor Lab

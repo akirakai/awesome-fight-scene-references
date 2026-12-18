@@ -1,5 +1,31 @@
 # Anime Action References
 
+## Added 2026-12-18 — 2 new source-linked references
+
+### HINAMATSURI — Supernatural Martial Arts
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=9S4_W4_3li0
+- Date / provenance: Crunchyroll 官方，2018-06-28 发布，第12集。
+- Action design / study focus: 功夫表演与科幻对手的荒诞反差，研究夸张反应及喜剧节拍。
+- Camera / edit: 建议观察全身动作、表情反应与停顿之间的剪辑关系；具体切点未核实。
+- AI takeaway: 动作喜剧、角色表情、动作与叙事反转同步。
+- Tags: anime, comedy, reaction
+- Original Motion Prompt (independent creative suggestion): An original animated martial arts comedy with a cartoon robot, playful exaggerated reactions and brisk visual punchlines, clear silhouettes and no graphic injury.
+- Full batch: [2026-12-18](runs/2026-12-18.md)
+
+### Sd.feroz — Epic 3D Fight Scene / Meri Rig
+
+- Category: anime
+- Watch / source: https://vimeo.com/1135287561
+- Date / provenance: 作者个人 Maya / Blender 动画练习，使用 Meri Rig，发布日期未核实，非商业用途声明。
+- Action design / study focus: 以动作时间、姿势与写实运动为练习目标，适合检查简化角色的关键姿势和运动弧线。
+- Camera / edit: 建议观察动作阶段与构图关系；未确认机位及剪辑。
+- AI takeaway: 动态 Previs、骨骼姿势对齐、渲染与动作解耦。
+- Tags: 3d, rig, previs
+- Original Motion Prompt (independent creative suggestion): Render the supplied proxy animation using original character designs; preserve key poses, timing, body proportions and camera continuity.
+- Full batch: [2026-12-18](runs/2026-12-18.md)
+
 ## Added 2026-12-17 — 2 new source-linked references
 
 ### Three-stage finisher — Zuoyi Zhang

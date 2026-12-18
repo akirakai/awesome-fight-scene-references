@@ -1,5 +1,31 @@
 # Game Action References
 
+## Added 2026-12-18 — 2 new source-linked references
+
+### Fable — Official Combat Gameplay (gamescom 2026)
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=WWSRiBD2R3c
+- Date / provenance: Xbox 官方 2026-08-28 发布；不同于11月任务演示，可能有部分动作或画面重叠。
+- Action design / study focus: 近身、远程和魔法能力之间的风格切换；研究幻想角色的动作轮廓。
+- Camera / edit: 实机战斗展示，建议观察第三人称摄影、特效与人物动作的可读性。
+- AI takeaway: 运动风格切换、特效分层、环境空间连续性。
+- Tags: gameplay, fantasy, effects
+- Original Motion Prompt (independent creative suggestion): An original fantasy game character transitions between stylized movement modes, with coherent third-person framing, distinct silhouettes and synchronized magical effects.
+- Full batch: [2026-12-18](runs/2026-12-18.md)
+
+### Clifton Hickman — Gameplay Animation Demo Reel 2024
+
+- Category: games
+- Watch / source: https://vimeo.com/871068452
+- Date / provenance: 原作者标题标为2024作品集；使用 Maya、UE5 和手工关键帧，上传日期未核实。
+- Action design / study focus: 动漫式、Spider-Verse 式和生物动作，以及移动循环、动捕单元。
+- Camera / edit: 作品集分段展示而非单一完整剧情；比较动作单元的起止姿势和视角。
+- AI takeaway: 建立可检索运动单元，区分角色类型、循环与风格。
+- Tags: keyframe, gameplay, movement-library
+- Original Motion Prompt (independent creative suggestion): Show distinct original stylized characters in separate motion studies, preserving key poses, movement arcs and coherent loop transitions.
+- Full batch: [2026-12-18](runs/2026-12-18.md)
+
 ## Added 2026-12-17 — 2 new source-linked references
 
 ### Sung Yi — Animation Reel 2025 (Lynked)

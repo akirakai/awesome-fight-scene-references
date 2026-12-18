@@ -1,5 +1,31 @@
 # AI Action References
 
+## Added 2026-12-18 — 2 new source-linked references
+
+### Onlyus Anime — Rooftop chase / Kling 4.0 vs Seedance 2.0
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2114726438406627752/
+- Date / provenance: 2026-10-26，29.1秒双屏对照；原帖 https://x.com/Onlyus_anime/status/2114726438406627752 。
+- Action design / study focus: 同一动漫动作任务，作者指出两模型在连续动作和落地表现上存在差异。
+- Camera / edit: 作者认为 Kling 运镜更突出但动作出现停滞，Seedance 连贯性较好；未独立验证，不代表模型总体排名。
+- AI takeaway: 将摄影机表现力与动作连贯性独立评分；关注落地及时间轴。
+- Tags: model-comparison, anime, motion-continuity
+- Original Motion Prompt (independent creative suggestion): Preserve the supplied animated motion phases and continuous landing timing; maintain original camera trajectory without freezing or resetting poses.
+- Full batch: [2026-12-18](runs/2026-12-18.md)
+
+### BytePlus Seedance 2.0 — Official Motion Reference demo
+
+- Category: ai-action
+- Watch / source: https://docs.byteplus.com/en/docs/modelark/seedance-2-0-prompt-guide?redirect=1
+- Date / provenance: 官方提示词指南，检索索引显示2026-12-16更新/发布（页面日期未独立确认）；含嵌入式动作参考及生成示例。
+- Action design / study focus: 明确区分角色图、视频动作参考和摄影机参考，示例涉及双人动作场景。
+- Camera / edit: 官方文档分别提供动作参考与摄影机参考章节；网页抓取未播放嵌入视频。
+- AI takeaway: 参考素材职责明确，短提示词控制角色映射、动作与镜头。
+- Tags: official-guide, motion-reference, camera-reference
+- Original Motion Prompt (independent creative suggestion): Use the motion and camera language in Video 1, with Image 1 and Image 2 defining the two original performers. Preserve movement timing, spatial relationships and framing.
+- Full batch: [2026-12-18](runs/2026-12-18.md)
+
 ## Added 2026-12-17 — 1 new source-linked references
 
 ### Thanksgiving fight-back — Seedance 2.5 vs Kling 4.0
