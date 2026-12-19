@@ -1,5 +1,31 @@
 # AI Action References
 
+## Added 2026-12-19 — 2 new source-linked references
+
+### Airt — Seedance 2.5 Fight Scenes Just Got CREATIVE
+
+- Category: ai-action
+- Watch / source: https://www.youtube.com/watch?v=FCFW1gg-rVc
+- Date / provenance: 2026-08-01发布；作者汇编多个创作者案例并在说明列出账号；部分原素材可能已收录。
+- Action design / study focus: 重点研究作者所述的模型自主镜头安排与反应镜头。
+- Camera / edit: 对比不同成片的镜头节拍与连续性；单次生成等说法为作者自述，未独立验证。
+- AI-video takeaways: 自动导演、反应镜头、多镜头时序评价。
+- Tags: AI-video, compilation, auto-directing
+- Original Motion Prompt (independent creative suggestion): A cinematic theatrical action sequence with readable silhouettes, coherent reaction shots and motivated camera changes, continuous pacing and consistent character identities.
+- Full batch: [2026-12-19](runs/2026-12-19.md)
+
+### Rubens Soto — Stickman Fight / GPT-6.1 Sol vs GPT-6 Astra
+
+- Category: ai-action
+- Watch / source: https://aivs.tv/p/2118067870361919746/
+- Date / provenance: 2026-11-04发布；30秒对照，原帖 https://x.com/rubenssoto_ai/status/2118067870361919746 。属于代码生成动画，不是视频扩散模型。
+- Action design / study focus: 用简化人形表达运动时间轴，作为动态Previs研究。
+- Camera / edit: 建议比较节奏、构图与运动连续性；作者偏好Astra的结果并称Sol成本更低，未独立复现。
+- AI-video takeaways: 轻量动态预演、视觉外观与运动解耦。
+- Tags: AI-coding, stickman, previs
+- Original Motion Prompt (independent creative suggestion): A simple non-graphic stick-figure theatrical animation, contrasting characters, clear key poses, continuous motion and readable framing; use as a motion-only previs.
+- Full batch: [2026-12-19](runs/2026-12-19.md)
+
 ## Added 2026-12-18 — 2 new source-linked references
 
 ### Onlyus Anime — Rooftop chase / Kling 4.0 vs Seedance 2.0
