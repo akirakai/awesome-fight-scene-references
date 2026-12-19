@@ -1,5 +1,19 @@
 # Stunt & Choreography References
 
+## Added 2026-12-19 — 1 new source-linked references
+
+### Hawaii Five-0 — McGarrett vs Petrov Previs
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/324321255
+- Date / provenance: Paul Lacovara 上传；第8季季终集动作概念预演，作者负责设计、摄影、剪辑并参与现场导演。上传日期未核实。
+- Action design / study focus: 专业真人预演，适合研究编舞如何转化为镜头。
+- Camera / edit: 建议观察演员全身轮廓、机位变化与剪辑连续性；该链接为预演而非最终成片。
+- AI-video takeaways: 真人动作参考、摄影机轨迹、动作匹配剪辑。
+- Tags: stunt, previs, camera
+- Original Motion Prompt (independent creative suggestion): Render a supplied theatrical stunt previs with original reference characters, preserve timing, body poses, camera trajectory and spatial continuity, no graphic injury.
+- Full batch: [2026-12-19](runs/2026-12-19.md)
+
 ## Added 2026-12-18 — 1 new source-linked references
 
 ### Ray Donovan S6 — Big Wez Fight / Rehearsal Comparison
