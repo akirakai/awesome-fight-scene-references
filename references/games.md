@@ -1,5 +1,31 @@
 # Game Action References
 
+## Added 2026-12-19 — 2 new source-linked references
+
+### Martin Chang — Reel 2025
+
+- Category: games
+- Watch / source: https://vimeo.com/1127302163
+- Date / provenance: 作者个人作品集，标注2025；00:52为角色动画及实机演示，01:24切换到下一项目。
+- Action design / study focus: 手工动画和UE5动作系统、特效结合；适合对比待机与连续运动。
+- Camera / edit: 依据作者章节选择00:52–01:24；建议观察游戏视角与动画过渡。
+- AI-video takeaways: 可复用动作单元、人物运动风格、特效触发时间。
+- Tags: gameplay, keyframe, UE5
+- Original Motion Prompt (independent creative suggestion): A stylized fantasy game character, readable full-body poses, seamless animation transitions, consistent character proportions and synchronized non-graphic visual effects.
+- Full batch: [2026-12-19](runs/2026-12-19.md)
+
+### Chris Simon — Game Animation Reel 2026
+
+- Category: games
+- Watch / source: https://vimeo.com/1222935253
+- Date / provenance: 作者2026作品集；第一段为游戏战斗动画，包含待机、近身动作及法术；发布日期未核实。
+- Action design / study focus: 比较同一游戏角色的不同运动状态和轮廓。
+- Camera / edit: 作品集剪辑而非完整对局；建议聚焦第一段与镜头切换前后的动作状态。
+- AI-video takeaways: 角色状态切换、运动循环、法术视觉分层。
+- Tags: gameplay, animation-reel, spell
+- Original Motion Prompt (independent creative suggestion): A stylized game animation showcase, distinct idle and theatrical action poses, smooth timing transitions and coherent magical effects, fixed character identity.
+- Full batch: [2026-12-19](runs/2026-12-19.md)
+
 ## Added 2026-12-18 — 2 new source-linked references
 
 ### Fable — Official Combat Gameplay (gamescom 2026)
