@@ -1,5 +1,19 @@
 # Anime Action References
 
+## Added 2026-12-19 — 1 new source-linked references
+
+### Demon Sword — Team Vanguards
+
+- Category: anime
+- Watch / source: https://vimeo.com/64443968
+- Date / provenance: DigiPen Singapore 学生毕业项目；作者 Bryandt Lyn，具体上传日期未核实。
+- Action design / study focus: 游戏启发的武士与幻想妖怪动作短片；研究不同角色运动语言。
+- Camera / edit: 建议观察夸张关键姿势、人物尺度反差和剪辑节拍。
+- AI-video takeaways: 动画轮廓、角色差异、非写实运动与节奏。
+- Tags: animation, fantasy, stylized
+- Original Motion Prompt (independent creative suggestion): Stylized animated fantasy duel between two original characters, expressive silhouettes, clear scale contrast, coherent screen direction and brisk theatrical rhythm.
+- Full batch: [2026-12-19](runs/2026-12-19.md)
+
 ## Added 2026-12-18 — 2 new source-linked references
 
 ### HINAMATSURI — Supernatural Martial Arts
