@@ -1,5 +1,31 @@
 # Film / TV Action References
 
+## Added 2026-12-19 — 2 new source-linked references
+
+### Avatar: The Last Airbender — Aang vs King Bumi VFX Breakdown
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/923285598
+- Date / provenance: Outpost VFX 官方制作解析；剧集为2024年，上传日期未核实。
+- Action design / study focus: 幻想元素与真人表演结合，研究角色与环境的互动。
+- Camera / edit: 建议对比制作分层、最终合成与演员视线，注意镜头间空间一致性。
+- AI-video takeaways: 元素特效与人体表演分离、遮挡、光影和空间锚点。
+- Tags: vfx, fantasy, compositing
+- Original Motion Prompt (independent creative suggestion): Two original fantasy performers in a theatrical scene, stylized elemental effects synchronized with their gestures, coherent occlusion, stable spatial layout and consistent lighting.
+- Full batch: [2026-12-19](runs/2026-12-19.md)
+
+### RRR — Police Station VFX Breakdown
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/716724828
+- Date / provenance: Makuta VFX 官方制作解析；电影为2022年；作者称该段涉及113个视效镜头。
+- Action design / study focus: 大型群体表演与数字人群扩展，研究主角轮廓和背景运动层次。
+- Camera / edit: 制作方公开场景扫描、数字重建及人群复制；建议比较实拍层与合成层。
+- AI-video takeaways: 多人身份、前中后景分层、环境几何与群体运动连续性。
+- Tags: crowd, vfx, layout
+- Original Motion Prompt (independent creative suggestion): A fictional cinematic crowd spectacle, distinct principal performer, layered background extras, coherent environment geometry and natural crowd motion, no graphic injury.
+- Full batch: [2026-12-19](runs/2026-12-19.md)
+
 ## Added 2026-12-18 — 2 new source-linked references
 
 ### Jumper — Mikhail Parkhomenko / Sci-Fi Short
