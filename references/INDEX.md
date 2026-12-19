@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-19 — 9 curated action / motion references
+
+- **martial-arts (1):** Sun Yiran — Women's Eagle Claw (9.466).
+- **film-tv (2):** Avatar: The Last Airbender — Aang vs King Bumi VFX Breakdown; RRR — Police Station VFX Breakdown.
+- **games (2):** Martin Chang — Reel 2025; Chris Simon — Game Animation Reel 2026.
+- **anime (1):** Demon Sword — Team Vanguards.
+- **stunt-choreography (1):** Hawaii Five-0 — McGarrett vs Petrov Previs.
+- **ai-action (2):** Airt — Seedance 2.5 Fight Scenes Just Got CREATIVE; Rubens Soto — Stickman Fight / GPT-6.1 Sol vs GPT-6 Astra.
+
+Batch: [2026-12-19](runs/2026-12-19.md)
+
 ## 2026-12-18 — 10 curated action / motion references
 
 - **martial-arts (1):** Yao Yang — Women's Long-Tassel Sword (9.456).
