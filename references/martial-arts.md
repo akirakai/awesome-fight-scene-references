@@ -1,5 +1,19 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-19 — 1 new source-linked references
+
+### Sun Yiran — Women's Eagle Claw (9.466)
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/womens-eagle-claw-1st-place-sun-yiran-liaoning-9466
+- Date / provenance: 2026-12-13 发布，77秒；全国武术套路锦标赛传统鹰爪拳冠军，来源 wuyuantang。
+- Action design / study focus: 传统套路的全身轮廓和姿态变化。
+- Camera / edit: 建议观察全身构图与动作段落的自然节奏；未逐帧确认机位。
+- AI-video takeaways: 单人动作参考、重心稳定、手部外观及连续姿势。
+- Tags: taolu, full-body, traditional
+- Original Motion Prompt (independent creative suggestion): A traditional martial arts stage performance, full-body framing, clear silhouette, natural momentum and consistent costume throughout.
+- Full batch: [2026-12-19](runs/2026-12-19.md)
+
 ## Added 2026-12-18 — 1 new source-linked references
 
 ### Yao Yang — Women's Long-Tassel Sword (9.456)
