@@ -1,6 +1,20 @@
 # Awesome Fight Scene References
 
-## Latest additions — 2026-12-19
+## Latest additions — 2026-12-20
+
+**10 source-linked action references.**
+
+- **martial-arts (1):** Gao Xiaobin — Men's Broadsword (9.806).
+- **film-tv (2):** SAKAMOTO DAYS — Live-action Action Making PV 2; Pacific Rim Uprising — Battling Robots Previsualization.
+- **games (2):** J.P. Self — Game Animation Reel 2020; Kurt Futrell — Demo Reel 2026 (Cinematic Animation).
+- **anime (1):** Demon Slayer Infinity Castle I — Shinobu vs Doma.
+- **stunt-choreography (1):** L-Plates — PreVis Comparison.
+- **ai-action (3):** Finding Jet Li — Seedance 2.6 official collaboration; Seedance 2.6 — Parking Garage Long Take (@rovvmut_); Kling 4.5 Preview — Cross-Dimension Duel (@TanLuAI).
+
+Full batch: [`references/runs/2026-12-20.md`](references/runs/2026-12-20.md)
+
+
+## Earlier additions — 2026-12-19
 
 **9 source-linked action references.**
 
