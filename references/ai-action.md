@@ -1,5 +1,41 @@
 # AI Action References
 
+## Added 2026-12-20 — 3 new source-linked references
+
+### Finding Jet Li — Seedance 2.6 official collaboration
+
+- Category: ai-action
+- Watch / source: https://www.douyin.com/video/7719772889506942258
+- Date / provenance: 2026-12-16 李连杰本人抖音发布；同日火山引擎大会首映。补充报道 https://www.ithome.com/1/042/676.htm 及 https://www.blocktempo.com/bytedance-seedance-two-point-six-flagship-flash-native-four-k/ ；官方动作迁移说法未独立复现。
+- Action design / study focus: 多种经典角色造型和运动风格共存；研究相似面孔的角色区分。
+- Camera / edit: 短片以跨时空角色相遇串联场景，建议观察不同人物外观与动作参考映射，具体镜头未逐帧核实。
+- AI takeaway: 角色身份绑定、动作迁移、故事化动作演出；使用自有或获授权角色。
+- Original Motion Prompt (independent creative suggestion): Several original adult martial arts performers with distinct costumes and motion styles meet in a fictional cinematic world; preserve each character's reference identity and timing.
+- Full batch: [2026-12-20](runs/2026-12-20.md)
+
+### Seedance 2.6 — Parking Garage Long Take (@rovvmut_)
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/woman-in-suit-parking-garage-fight-long-take-seedance-2-6
+- Date / provenance: EvalCases 2026-12-17 收录；25秒，公开提示词；原帖 https://x.com/rovvmut_/status/2133258006746087887（本次无法直接访问）。
+- Action design / study focus: 两名角色在有限空间内的戏剧动作与表情。
+- Camera / edit: 作者要求连续长镜头，跟拍、景别及摄影机路径变化；是否完全无切点未验证。
+- AI takeaway: 测试长镜头人物一致性、车辆与环境几何、镜面反射和运动连续性。
+- Original Motion Prompt (independent creative suggestion): A continuous cinematic tracking shot in a fictional parking garage, two distinct adult stunt performers, stable vehicle geometry and reflections, natural movement and coherent camera path.
+- Full batch: [2026-12-20](runs/2026-12-20.md)
+
+### Kling 4.5 Preview — Cross-Dimension Duel (@TanLuAI)
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/cross-dimension-red-vs-black-swordswomen-kling-4-5-preview
+- Date / provenance: EvalCases 2026-12-20 收录，50秒，页面公开两段提示词；原帖 https://x.com/TanLuAI/status/2133900867682336886（本次无法直接访问）。
+- Action design / study focus: 红黑两种人物造型跨越写实、镜像、水墨及二维动画世界。
+- Camera / edit: 以动作关联画风变化，建议比较转场前后运动方向、姿态及摄影机连续性；单次生成未验证。
+- AI takeaway: 跨画风角色锁定、运动匹配转场、分段衔接。
+- Original Motion Prompt (independent creative suggestion): Two original fantasy performers travel through live-action, ink-wash and hand-drawn animation worlds; preserve character identity, motion phase and camera continuity at style transitions.
+- Full batch: [2026-12-20](runs/2026-12-20.md)
+
+
 ## Added 2026-12-19 — 2 new source-linked references
 
 ### Airt — Seedance 2.5 Fight Scenes Just Got CREATIVE
