@@ -1,5 +1,19 @@
 # Anime Action References
 
+## Added 2026-12-20 — 1 new source-linked references
+
+### Demon Slayer Infinity Castle I — Shinobu vs Doma
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=eP_ebTYZzU0
+- Date / provenance: Crunchyroll 官方2026-08-17发布，电影节选。
+- Action design / study focus: 人物情感与风格化运动的结合。
+- Camera / edit: 建议观察人物反应、关键姿势与特效节拍；未核实具体剪辑。
+- AI takeaway: 情绪驱动的动作表现、颜色与人物轮廓一致性。
+- Original Motion Prompt (independent creative suggestion): A stylized animated fantasy confrontation, expressive character reactions, readable silhouettes, coherent screen direction and synchronized visual effects.
+- Full batch: [2026-12-20](runs/2026-12-20.md)
+
+
 ## Added 2026-12-19 — 1 new source-linked references
 
 ### Demon Sword — Team Vanguards
