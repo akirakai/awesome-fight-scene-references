@@ -1,5 +1,19 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-20 — 1 new source-linked references
+
+### Gao Xiaobin — Men's Broadsword (9.806)
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/mens-broadsword-1st-place-gao-xiaobin-guangdong-9806
+- Date / provenance: 2026-12-19 EUWUSHU.TV 发布，88秒，广东选手全国传统武术套路锦标赛第一名；嵌入源为 wuyuantang，https://www.youtube.com/watch?v=x_FGBIgRS5I（嵌入播放未核实）。
+- Action design / study focus: 单人表演的身体与道具运动弧线、重心和节奏。
+- Camera / edit: 赛事录像；建议选取全身和道具均可见的连续段，未核实具体机位。
+- AI takeaway: 稳定道具几何、服装惯性、脚底接触；区分运动模糊和形变。
+- Original Motion Prompt (independent creative suggestion): A theatrical martial arts performance with clear full-body framing, consistent stage prop geometry, natural motion arcs and stable floor contact.
+- Full batch: [2026-12-20](runs/2026-12-20.md)
+
+
 ## Added 2026-12-19 — 1 new source-linked references
 
 ### Sun Yiran — Women's Eagle Claw (9.466)
