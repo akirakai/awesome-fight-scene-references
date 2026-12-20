@@ -1,5 +1,30 @@
 # Film / TV Action References
 
+## Added 2026-12-20 — 2 new source-linked references
+
+### SAKAMOTO DAYS — Live-action Action Making PV 2
+
+- Category: film-tv
+- Watch / source: https://skmtdays-movie.jp/news/037/
+- Date / provenance: 2026-05-07 电影官网发布第二支动作幕后PV；嵌入 https://www.youtube.com/watch?v=3TIQ_CjrfMc，直接抓取受限。
+- Action design / study focus: 演员表演与正式动作场景的制作过程。
+- Camera / edit: 幕后花絮，建议比较排练视角与正式镜头，不假定一一对应。
+- AI takeaway: 动作参考、摄影参考分离，研究演员身份和动作匹配。
+- Original Motion Prompt (independent creative suggestion): A fictional cinematic action rehearsal translated into a polished scene; preserve body timing, character identity and coherent shot continuity.
+- Full batch: [2026-12-20](runs/2026-12-20.md)
+
+### Pacific Rim Uprising — Battling Robots Previsualization
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/250921650
+- Date / provenance: WreckTangle 作者上传，2018 年电影预演动画，上传日期未确认。
+- Action design / study focus: 大型机械角色之间的动作和尺度反差。
+- Camera / edit: 预演动画，建议观察镜头如何交代体型、环境尺度与运动方向。
+- AI takeaway: 机械部件一致性、环境参照物、非人形动作重量感。
+- Original Motion Prompt (independent creative suggestion): Two original giant mechanical performers in a fictional cinematic scene, stable proportions, clear silhouettes, coherent environmental scale and readable momentum.
+- Full batch: [2026-12-20](runs/2026-12-20.md)
+
+
 ## Added 2026-12-19 — 2 new source-linked references
 
 ### Avatar: The Last Airbender — Aang vs King Bumi VFX Breakdown
