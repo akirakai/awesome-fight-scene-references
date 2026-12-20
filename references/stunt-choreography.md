@@ -1,5 +1,19 @@
 # Stunt & Choreography References
 
+## Added 2026-12-20 — 1 new source-linked references
+
+### L-Plates — PreVis Comparison
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/201855670
+- Date / provenance: 导演 Charnstar Anderson 原作者页面；几个月前拍摄的预演与正式成片对比，日期未核实。
+- Action design / study focus: 同一套戏剧动作从排练到成片的转换。
+- Camera / edit: 作者明确为预演与成片对照；建议比较镜头覆盖、动作匹配及视觉节奏。
+- AI takeaway: 建立预演/成片成对数据，分别评估运动、构图、剪辑。
+- Original Motion Prompt (independent creative suggestion): Render a supplied theatrical stunt previs as a polished film scene, preserving movement phases, shot order, screen direction and character identity.
+- Full batch: [2026-12-20](runs/2026-12-20.md)
+
+
 ## Added 2026-12-19 — 1 new source-linked references
 
 ### Hawaii Five-0 — McGarrett vs Petrov Previs
