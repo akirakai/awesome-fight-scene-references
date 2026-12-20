@@ -1,5 +1,30 @@
 # Game Action References
 
+## Added 2026-12-20 — 2 new source-linked references
+
+### J.P. Self — Game Animation Reel 2020
+
+- Category: games
+- Watch / source: https://vimeo.com/359399533
+- Date / provenance: 作者作品集标题为2020；动画全部手工关键帧，无动捕；包含 Viscous Circle 第一/第三人称动作。
+- Action design / study focus: 同一游戏的不同视角运动及角色动作循环。
+- Camera / edit: 作品集非连续场景，按作者编号分开研究第一/第三人称构图。
+- AI takeaway: 分别定义视角、角色运动及循环边界。
+- Original Motion Prompt (independent creative suggestion): An original game-style character motion study, consistent timing and body proportions across separate first-person and third-person camera versions.
+- Full batch: [2026-12-20](runs/2026-12-20.md)
+
+### Kurt Futrell — Demo Reel 2026 (Cinematic Animation)
+
+- Category: games
+- Watch / source: https://vimeo.com/748802917
+- Date / provenance: 作者2026作品集，包含 RWBY、Demon's Souls 和 Star Wars: The Old Republic 的手工动画及动捕清理。
+- Action design / study focus: 关键帧、动捕清理和面部动画对照。
+- Camera / edit: 按作者的镜头清单分段比较，不视为单一连续动作。
+- AI takeaway: 独立测试手工与动捕参考的视觉运动效果。
+- Original Motion Prompt (independent creative suggestion): A fictional cinematic motion study with natural weight, coherent body timing and expressive facial animation.
+- Full batch: [2026-12-20](runs/2026-12-20.md)
+
+
 ## Added 2026-12-19 — 2 new source-linked references
 
 ### Martin Chang — Reel 2025
