@@ -1,5 +1,29 @@
 # Stunt & Choreography References
 
+## Added 2026-12-21 — 2 new source-linked references
+
+### Marvel's Iron Fist: Season 2 — Stunt Action Reel
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/316979526
+- Date / provenance: LBP Stunts Chicago 发布的第二季成片与特技预演并排蒙太奇，日期未核实。
+- Action design / study focus: 相同动作从排练演员到正式人物的转换。
+- Camera / edit: 明确为并排对照，可比较动作节奏、摄影构图及剪辑。
+- AI-video application: 参考视频复刻基准、替换角色、镜头遵循度。
+- Motion prompt (original, untested): Use the supplied stunt rehearsal as a theatrical motion reference; preserve timing, poses and shot transitions while replacing performers with original characters and changing only visual rendering.
+- Full batch: [2026-12-21](runs/2026-12-21.md)
+
+### Brandie Sylfae — One Shot, One Take Fight Scene
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/177332852
+- Date / provenance: 2016年48小时电影项目片段，作者称获2017 OMPA Actor Awards 特技表演特别评审奖。
+- Action design / study focus: 多人表演的连贯动作和反应。
+- Camera / edit: 作者明确整段一镜到底；研究人物进出画面和连续构图。
+- AI-video application: 长镜头、多人物身份一致性、动作不重置。
+- Motion prompt (original, untested): One continuous theatrical stunt performance, distinct adult characters, coherent spatial relationships and uninterrupted reference camera movement, no cuts or graphic injury.
+- Full batch: [2026-12-21](runs/2026-12-21.md)
+
 ## Added 2026-12-20 — 1 new source-linked references
 
 ### L-Plates — PreVis Comparison
