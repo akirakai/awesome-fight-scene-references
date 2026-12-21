@@ -1,5 +1,15 @@
 # References Index
 
+## 2026-12-21 — 10 curated action / motion references
+
+- **film-tv (2):** HAVOC — Best Fight Nomination, Taurus World Stunt Awards 2026; Boxing Short — Kevin Cootauco.
+- **games (2):** NARAKA: BLADEPOINT — Showdown: Gelid Yushan; John Hagaman — Animation Reel 2020.
+- **anime (1):** 2D Animation: Martial Arts Fight — Ariane Lebrun.
+- **stunt-choreography (2):** Marvel's Iron Fist: Season 2 — Stunt Action Reel; Brandie Sylfae — One Shot, One Take Fight Scene.
+- **ai-action (3):** Seedance 2.6 Flash vs Seedance 2.0 — Chaotic Crowd Monster Battle; Seedance 2.6 Flash — 15s Xianxia Swordswoman Combat Test; War of the Paper Warriors — 30s One-Take Origami Battle.
+
+[Full batch](runs/2026-12-21.md)
+
 ## 2026-12-20 — 10 curated action / motion references
 
 - **martial-arts (1):** Gao Xiaobin — Men's Broadsword (9.806).
