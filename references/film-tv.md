@@ -1,5 +1,29 @@
 # Film / TV Action References
 
+## Added 2026-12-21 — 2 new source-linked references
+
+### HAVOC — Best Fight Nomination, Taurus World Stunt Awards 2026
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/1155460865
+- Date / provenance: 动作设计师 Jude Poyer 发布的提名片段；2026 年奖项标题，上传日未核实。
+- Action design / study focus: Gareth Evans 电影的真人动作表演，研究身体重量、反应与戏剧张力。
+- Camera / edit: 建议观察动作匹配剪辑、景别和视觉轴线；未逐帧核实。
+- AI-video application: 电影级动作表现、连续人物反应。
+- Motion prompt (original, untested): Cinematic staged action with distinct adult performers; follow the reference movement and camera timing, natural reactions and coherent screen direction, no graphic injury.
+- Full batch: [2026-12-21](runs/2026-12-21.md)
+
+### Boxing Short — Kevin Cootauco
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/906011695
+- Date / provenance: 作者公开的单镜头动作摄影短片，Rachel Murgel 和 Niles Santos 出演；日期未核实。
+- Action design / study focus: 两名运动员的表演节奏与身体运动。
+- Camera / edit: 作者明确为 one-take，建议研究摄影机随人物运动的构图变化。
+- AI-video application: 不间断运镜、身份稳定、自然运动模糊。
+- Motion prompt (original, untested): A single continuous cinematic shot of two adult performers in a staged boxing scene; preserve reference timing, camera trajectory and consistent identities, no cuts.
+- Full batch: [2026-12-21](runs/2026-12-21.md)
+
 ## Added 2026-12-20 — 2 new source-linked references
 
 ### SAKAMOTO DAYS — Live-action Action Making PV 2
