@@ -1,5 +1,40 @@
 # AI Action References
 
+## Added 2026-12-21 — 3 new source-linked references
+
+### Seedance 2.6 Flash vs Seedance 2.0 — Chaotic Crowd Monster Battle
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/aiwithariel-seedance-2-0-vs-2-6-flash
+- Date / provenance: EvalCases 2026-12-20 收录，@AIwithAriel Dreamina 双模型对照，原帖 https://x.com/AIwithAriel/status/2134535894249927096 （直接抓取受限）。未公开提示词。
+- Action design / study focus: 复杂幻想人群中的主角身份追踪。
+- Camera / edit: 作者明确测试切换到广角后能否继续识别主角，采用上下对照。
+- AI-video application: 拥挤场景身份一致性、跨镜头主体定位；非严格模型排名。
+- Motion prompt (original, untested): A fictional crowded fantasy scene; maintain the same clearly identifiable lead character across close and wide shots, coherent background motion and consistent costume cues.
+- Full batch: [2026-12-21](runs/2026-12-21.md)
+
+### Seedance 2.6 Flash — 15s Xianxia Swordswoman Combat Test
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/yxzrainy-seedance-2-6-flash-first-test
+- Date / provenance: EvalCases 2026-12-20 收录，@YxzRainy，15秒720p；原帖 https://x.com/YxzRainy/status/2133941880064979385 （直接抓取受限）。未公开提示词。
+- Action design / study focus: 银发仙侠角色、流畅运动与发光轨迹的结合。
+- Camera / edit: 建议检查运动节拍、人物轮廓及特效同步；未核实具体运镜。
+- AI-video application: 15秒动作连续性、头发服装一致性、特效与人体运动同步。
+- Motion prompt (original, untested): 15-second original xianxia theatrical performance; preserve the reference character's identity, fluid motion and synchronized luminous trails, keep the original rhythm to the last frame.
+- Full batch: [2026-12-21](runs/2026-12-21.md)
+
+### War of the Paper Warriors — 30s One-Take Origami Battle
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/happy20250912-origami-paper-war-30s
+- Date / provenance: EvalCases 2026-12-20 收录，@happy20250912，Seedance 2.6，30秒，12张参考图；原帖 https://x.com/happy20250912/status/2134195905897369717 （直接抓取受限）。未公开提示词。
+- Action design / study focus: 两张彩纸连续变化为不同幻想角色，研究非人体运动及材质连续性。
+- Camera / edit: 页面描述为一镜到底，建议检查变形过渡和桌面空间锚点。
+- AI-video application: 多参考图时序映射、变形连续性、颜色身份和纸张材质。
+- Motion prompt (original, untested): One continuous tabletop animation of two colored origami characters transforming into whimsical fantasy forms; preserve color identities, paper texture, spatial anchors and continuous transformation timing.
+- Full batch: [2026-12-21](runs/2026-12-21.md)
+
 ## Added 2026-12-20 — 3 new source-linked references
 
 ### Finding Jet Li — Seedance 2.6 official collaboration
