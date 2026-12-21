@@ -1,5 +1,29 @@
 # Game Action References
 
+## Added 2026-12-21 — 2 new source-linked references
+
+### NARAKA: BLADEPOINT — Showdown: Gelid Yushan
+
+- Category: games
+- Watch / source: https://vimeo.com/796233477
+- Date / provenance: Final Frontier 与 Le Cube 为游戏章节制作的二维宣传动画；不是实机。
+- Action design / study focus: 角色协同、人物与巨大幻想生物的尺度差异；动作与人物过去交织。
+- Camera / edit: 作者明确说明战斗与回忆交叉剪辑，适合研究非线性叙事。
+- AI-video application: 动作与情绪结合、二维特效、回忆转场。
+- Motion prompt (original, untested): An original fantasy animation contrasting two distinct heroes with a colossal creature; use coherent screen direction and match the reference's flashback transitions and emotional beats.
+- Full batch: [2026-12-21](runs/2026-12-21.md)
+
+### John Hagaman — Animation Reel 2020
+
+- Category: games
+- Watch / source: https://vimeo.com/480201271
+- Date / provenance: 作者作品集标题2020；包含《最后生还者2》《蜘蛛侠：迈尔斯·莫拉莱斯》和个人练习，Maya 制作。
+- Action design / study focus: 第2段个人打斗全部手工关键帧；第3段游戏动捕清理与手工动作结合。
+- Camera / edit: 第2段摄影机也是手工关键帧，建议对比与动捕片段的节奏差异。
+- AI-video application: 摄影机轨迹独立控制、关键帧和动捕混合。
+- Motion prompt (original, untested): Render the supplied animation reference with new original characters; preserve pose timing and the authored camera path, retain natural momentum and consistent geometry.
+- Full batch: [2026-12-21](runs/2026-12-21.md)
+
 ## Added 2026-12-20 — 2 new source-linked references
 
 ### J.P. Self — Game Animation Reel 2020
