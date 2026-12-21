@@ -1,5 +1,18 @@
 # Anime Action References
 
+## Added 2026-12-21 — 1 new source-linked references
+
+### 2D Animation: Martial Arts Fight — Ariane Lebrun
+
+- Category: anime
+- Watch / source: https://vimeo.com/161060365
+- Date / provenance: 3IS 学习项目，作者为 Ariane Lebrun；两名 Combo Ninos 角色的二维武术动画练习，日期未核实。
+- Action design / study focus: 二维关键姿势、角色轮廓与动作间的过渡。
+- Camera / edit: 建议分析画面方向与动作节拍；具体镜头未核实。
+- AI-video application: 黑白动态预演、二维关键帧、动作与画风解耦。
+- Motion prompt (original, untested): Render the supplied 2D theatrical motion reference with original animated characters; maintain pose silhouettes, spacing, timing and screen direction.
+- Full batch: [2026-12-21](runs/2026-12-21.md)
+
 ## Added 2026-12-20 — 1 new source-linked references
 
 ### Demon Slayer Infinity Castle I — Shinobu vs Doma
