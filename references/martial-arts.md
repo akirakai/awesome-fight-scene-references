@@ -816,3 +816,16 @@ Two adult sanda athletes in a supervised training setting start two metres apart
 - Tags: hung-gar, forms, archival
 - Original Motion Prompt (independent creative suggestion): Three separate traditional martial arts demonstrations, distinct stance and movement rhythms, readable full-body framing, preserve each performer's silhouette and authentic tempo.
 - Full batch: [2026-11-30](runs/2026-11-30.md)
+
+## 2026-12-22 additions
+
+### 8th Nordic Open Wushu Championships — Taolu 2 Afternoon
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/8th-nordic-open-wushu-championships-taolu-2-afternoon-session
+- Date / provenance: 2026-12-05 发布，瑞典武术协会赛事录像；长录像，非单一短片。
+- Action design / study focus: 不同套路表演的姿态、重心、节奏。
+- Camera / edit: 建议截取单一运动员全身可见的连续镜头。
+- AI takeaway: 真实运动基准与稳定落地。
+- Original Motion Prompt (independent creative suggestion): Preserve the solo performer's full-body poses, natural weight shifts and rhythm in a stable wide frame.
+- Full batch: [2026-12-22](runs/2026-12-22.md)
