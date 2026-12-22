@@ -1049,3 +1049,38 @@ An eight-second original non-graphic staged fight between two adult women in a n
 - Tags: ai-video, impact, slow-motion-control
 - Original Motion Prompt (independent creative suggestion): Two original fantasy performers meet in an airborne theatrical pose over a futuristic desert, synchronized light burst and consistent body proportions; use a brief impact accent and maintain readable silhouettes.
 - Full batch: [2026-11-30](runs/2026-11-30.md)
+
+## 2026-12-22 additions
+
+### Seedance 2.6 — Rainstorm Dojo Revenge
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/tl-bellbright-jidaigeki-revenge-30s
+- Date / provenance: EvalCases 2026-12-20 收录；30秒；原帖 https://x.com/TL_bellbright/status/2134517734423908518 直接抓取受限；提示词未公开。
+- Action design / study focus: 雨中时期剧风格表演与冲击帧。
+- Camera / edit: 来源描述平滑跟拍及时间冻结节拍。
+- AI takeaway: 雨水、人物轮廓、速度变化与特效同步。
+- Original Motion Prompt (independent creative suggestion): Rain-soaked theatrical period action, smooth tracking, consistent wet costumes and brief intentional impact accents.
+- Full batch: [2026-12-22](runs/2026-12-22.md)
+
+### Seedance 2.6 vs 2.5 — Samurai vs Demon Anime Battle
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/xueyu1125-seedance-2-6-vs-2-5-test
+- Date / provenance: EvalCases 2026-12-20 收录；30秒上下屏；原帖 https://x.com/xueyu1125/status/2134146685412761908 直接抓取受限，提示词未公开。
+- Action design / study focus: 动漫角色与幻想生物的动作对照。
+- Camera / edit: 上下屏比较，建议检查动作相位、特效遮挡与景别。
+- AI takeaway: 版本对照评测；非严格同条件实测。
+- Original Motion Prompt (independent creative suggestion): Use an identical fictional anime motion reference for each model; compare timing, silhouettes, camera continuity and effect synchronization.
+- Full batch: [2026-12-22](runs/2026-12-22.md)
+
+### Seedance 2.6 — Ichika's One-Second 60-Drone Tapioca Battle Loop
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/szounft-ichika-one-second-drone-battle
+- Date / provenance: EvalCases 2026-12-20 收录；55秒循环CG短片，来源称单张角色设定图；原帖 https://x.com/szounft/status/2133937591359791308 抓取受限。
+- Action design / study focus: 将故事内一秒钟的荒诞冲突扩展为长段动作喜剧。
+- Camera / edit: 建议观察循环首尾及叙事时间与播放时间的反差。
+- AI takeaway: 非人角色一致性、循环闭合和动作喜剧。
+- Original Motion Prompt (independent creative suggestion): A playful sci-fi animated action comedy with consistent character design, exaggerated time perception and a seamless loop.
+- Full batch: [2026-12-22](runs/2026-12-22.md)
