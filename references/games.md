@@ -906,3 +906,27 @@ A cinematic fantasy game-style seven-second encounter: an original armoured gian
 - Tags: browser-game, giant, previs
 - Original Motion Prompt (independent creative suggestion): A fictional giant creature and a small fantasy hero in an open landscape, clear size contrast, continuous camera tracking and readable anticipation poses, stable horizon and environmental anchors.
 - Full batch: [2026-11-30](runs/2026-11-30.md)
+
+## 2026-12-22 additions
+
+### Nicolás Radrigán — Game Animation Demo Reel (2024)
+
+- Category: games
+- Watch / source: https://vimeo.com/919837472
+- Date / provenance: 2024作品集；Cascadeur 手工关键帧、UE5 渲染。
+- Action design / study focus: 模块化动作共享姿势及循环，以实现平滑混合。
+- Camera / edit: 建议观察片段衔接而非把整段当成单镜头。
+- AI takeaway: 模块化动作资产、起止姿势一致性。
+- Original Motion Prompt (independent creative suggestion): Blend short theatrical animation clips through matching end and start poses, without motion resets.
+- Full batch: [2026-12-22](runs/2026-12-22.md)
+
+### Mike Yoo — 3P Demoreel (2024)
+
+- Category: games
+- Watch / source: https://vimeo.com/986205740
+- Date / provenance: 2024；首两段为同一手工动作动画的不同视角。
+- Action design / study focus: 同一运动在第三人称及正交侧视角下的表现。
+- Camera / edit: 作者明确第二段是正交侧视角。
+- AI takeaway: 运镜与人体运动解耦、跨视角姿势一致性。
+- Original Motion Prompt (independent creative suggestion): Render the same staged motion from a new camera angle while preserving pose timing and relative positions.
+- Full batch: [2026-12-22](runs/2026-12-22.md)
