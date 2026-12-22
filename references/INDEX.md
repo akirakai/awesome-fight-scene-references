@@ -1,5 +1,14 @@
 # References Index
 
+## 2026-12-22 — 6 new references
+
+- **martial-arts** — 8th Nordic Open Wushu Championships — Taolu 2 Afternoon
+- **games** — Nicolás Radrigán — Game Animation Demo Reel (2024); Mike Yoo — 3P Demoreel (2024)
+- **ai-action** — Seedance 2.6 — Rainstorm Dojo Revenge; Seedance 2.6 vs 2.5 — Samurai vs Demon Anime Battle; Seedance 2.6 — Ichika's One-Second 60-Drone Tapioca Battle Loop
+
+Full batch: [2026-12-22](runs/2026-12-22.md)
+
+
 ## 2026-12-21 — 10 curated action / motion references
 
 - **film-tv (2):** HAVOC — Best Fight Nomination, Taurus World Stunt Awards 2026; Boxing Short — Kevin Cootauco.
