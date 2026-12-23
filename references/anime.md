@@ -790,3 +790,16 @@ An original cel-shaded urban fantasy duel with two adult fictional characters on
 - Tags: anime, awakening, character-acting
 - Original Motion Prompt (independent creative suggestion): High-energy anime action scene featuring an original character discovering a supernatural ability, expressive reaction poses, synchronized energy effects and coherent screen direction, continuous rhythm.
 - Full batch: [2026-11-30](runs/2026-11-30.md)
+
+## 2026-12-23 additions
+
+### Kill Bill 3D Animated — Colin Mitchell
+
+- Category: anime
+- Watch / source: https://vimeo.com/80374195
+- Date / provenance: 大学动画练习，作者以原电影动作片段为参考制作简化3D动画；非官方电影素材。
+- Action design / study focus: 将电影动作转为低复杂度角色动画，研究姿势和时间匹配。
+- Camera / edit: 作者说明尽可能匹配原片运动；建议对照原始构图，实际逐镜一致性未核实。
+- AI takeaway: 低模动态Previs、运动与材质解耦。
+- Original Motion Prompt (independent creative suggestion): Render a licensed simplified 3D previs in an original visual style while preserving pose timing, shot order, body proportions and screen direction.
+- Full batch: [2026-12-23](runs/2026-12-23.md)
