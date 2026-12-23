@@ -930,3 +930,28 @@ A cinematic fantasy game-style seven-second encounter: an original armoured gian
 - AI takeaway: 运镜与人体运动解耦、跨视角姿势一致性。
 - Original Motion Prompt (independent creative suggestion): Render the same staged motion from a new camera angle while preserving pose timing and relative positions.
 - Full batch: [2026-12-22](runs/2026-12-22.md)
+
+## 2026-12-23 additions
+
+### Dying Light 2 — Gameplay Animation Reel (Eduardo Calderín)
+
+- Category: games
+- Watch / source: https://vimeo.com/1036714805
+- Date / provenance: Techland 动画师2022–2024年作品，作者说明全部镜头来自游戏实机。
+- Action design / study focus: 研究游戏角色的移动、动态表演与环境互动。
+- Camera / edit: 实机作品集并非连续单镜头；选择同一段连续运动观察游戏摄影。
+- AI takeaway: 动作状态衔接、空间连续性、实机运动参考。
+- Original Motion Prompt (independent creative suggestion): Follow a short gameplay motion reference, retaining movement rhythm, body proportions, environmental contact and camera continuity while rendering an original character.
+- Full batch: [2026-12-23](runs/2026-12-23.md)
+
+### Assassin's Creed Valhalla — Gameplay Animation Reel (Àlex Julià)
+
+- Category: games
+- Watch / source: https://vimeo.com/1010519090
+- Original / alternate source: https://youtu.be/Yb8Q45lHks0
+- Date / provenance: Ubisoft Barcelona 动画师作品；游戏2020-11-10发行；备用链接为作者所列。
+- Action design / study focus: 神话巨人 Suttungr 与 The Builder 的角色表演，研究大型角色的运动语言。
+- Camera / edit: 建议比较巨人和普通角色在构图中的比例、景别与运动速度。
+- AI takeaway: 大型角色重量感、尺度锁定、环境几何。
+- Original Motion Prompt (independent creative suggestion): A fictional giant character moves with deliberate weight and consistent scale, grounded environmental contact, coherent camera framing and natural secondary motion.
+- Full batch: [2026-12-23](runs/2026-12-23.md)
