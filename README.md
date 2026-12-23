@@ -1,5 +1,15 @@
 # Awesome Fight Scene References
 
+## 2026-12-23 — 9 new references
+
+- **film-tv (2):** Siren S2 — VFX Breakdown (SPIN VFX); King Arthur: Legend of the Sword — Excalibur Fight Scene (Beranger Maurice).
+- **games (2):** Dying Light 2 — Gameplay Animation Reel (Eduardo Calderín); Assassin's Creed Valhalla — Gameplay Animation Reel (Àlex Julià).
+- **anime (1):** Kill Bill 3D Animated — Colin Mitchell.
+- **stunt-choreography (1):** Back in Action — Tate Fight Previs (Vlad Rimburg).
+- **ai-action (3):** Urban Chase Sequence — Kling 4.5 Preview vs HappyWan; Yuji vs Mahito in Jujutsu Kaisen Modulo — Kling 4.5 Preview; Hirasawa Yui vs Gotoh Hitori — Shonen-Style Battle / Kling 4.5 Preview.
+
+Full batch: [2026-12-23](references/runs/2026-12-23.md)
+
 ## 2026-12-22 — 6 new references
 
 - **martial-arts** — 8th Nordic Open Wushu Championships — Taolu 2 Afternoon
