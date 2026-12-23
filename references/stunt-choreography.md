@@ -959,3 +959,16 @@ Split-screen training visualization of the SAME ORIGINAL non-contact three-beat 
 - Tags: karate, stunt, rhythm
 - Original Motion Prompt (independent creative suggestion): Two professional performers in black and white martial arts uniforms, theatrical karate-style choreography, clear silhouette separation, stable feet and full-body camera coverage, natural pauses and accelerations.
 - Full batch: [2026-11-30](runs/2026-11-30.md)
+
+## 2026-12-23 additions
+
+### Back in Action — Tate Fight Previs (Vlad Rimburg)
+
+- Category: stunt-choreography
+- Watch / source: https://www.youtube.com/watch?v=rZv3ULZXNWI
+- Date / provenance: 动作设计师2025-03-06发布，Netflix电影《Back in Action》UK团队预演；Vlad Rimburg摄影，Godefroy Ryckewaert剪辑及声音设计。
+- Action design / study focus: 专业特技团队的多人表演，研究角色反应和编舞的可读性。
+- Camera / edit: 预演具有独立摄影和剪辑；建议选择完整连续短段分析景别与动作匹配。
+- AI takeaway: 多人身份追踪、表演节奏、预演到成片。
+- Original Motion Prompt (independent creative suggestion): Render a professional theatrical stunt rehearsal as a fictional cinematic scene, retaining performer identities, original timing, screen direction and shot continuity.
+- Full batch: [2026-12-23](runs/2026-12-23.md)
