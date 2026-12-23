@@ -1084,3 +1084,41 @@ An eight-second original non-graphic staged fight between two adult women in a n
 - AI takeaway: 非人角色一致性、循环闭合和动作喜剧。
 - Original Motion Prompt (independent creative suggestion): A playful sci-fi animated action comedy with consistent character design, exaggerated time perception and a seamless loop.
 - Full batch: [2026-12-22](runs/2026-12-22.md)
+
+## 2026-12-23 additions
+
+### Urban Chase Sequence — Kling 4.5 Preview vs HappyWan
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/urban-chase-sequence-kling-4-5-happywan-comparison
+- Original / alternate source: https://x.com/Weeleey6/status/2133958776898130095
+- Date / provenance: EvalCases 2026-12-23收录，@Weeleey6；上方Kling，下方HappyWan；原提示词未公开。
+- Action design / study focus: 跨屋顶、街巷、车库等环境的追逐表演；不是近身格斗，作为动态摄影对照收录。
+- Camera / edit: 上下分屏比较多场景运动与摄影机衔接，具体切点未独立核验。
+- AI takeaway: 跨场景人物一致性、运镜、真实运动及镜头叙事；作者评价不构成独立模型排名。
+- Original Motion Prompt (independent creative suggestion): Create a fictional urban chase montage with an original adult protagonist, coherent running rhythm, consistent appearance, motivated camera tracking and clear transitions between environments.
+- Full batch: [2026-12-23](runs/2026-12-23.md)
+
+### Yuji vs Mahito in Jujutsu Kaisen Modulo — Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/yuji-vs-mahito-jjk-modulo-fight-kling-4-5-preview
+- Original / alternate source: https://x.com/neon_rbx/status/2133906250266251323
+- Date / provenance: EvalCases 2026-12-20收录，@neon_rbx，100秒AI同人视频，非官方动画；提示词未公开，单次生成与否未知。
+- Action design / study focus: 长段动漫动作与对白结合，研究表演节拍及情绪延续。
+- Camera / edit: 多镜头；作者称镜头衔接流畅、拖影较少，未独立测量。
+- AI takeaway: 长视频身份一致性、动作接续、对白与表情同步。
+- Original Motion Prompt (independent creative suggestion): Create an original anime action drama with two distinct adult fictional characters, expressive dialogue beats, coherent screen direction and consistent designs across edited shots.
+- Full batch: [2026-12-23](runs/2026-12-23.md)
+
+### Hirasawa Yui vs Gotoh Hitori — Shonen-Style Battle / Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/yui-vs-bocchi-shonen-battle-kling-4-5
+- Original / alternate source: https://x.com/gezzton/status/2135506766821814773
+- Date / provenance: EvalCases 2026-12-23收录，@gezzton；AI同人，作者称Astra辅助提示词、Illustrious和Nano Banana 3用于首帧。
+- Action design / study focus: 音乐主题的夸张幻想对决，以吉他和能量视觉效果制造反差。
+- Camera / edit: 海上日落背景；建议研究镜头景别和光效如何配合节奏，具体镜头未核验。
+- AI takeaway: 道具一致性、音乐题材动作化、视觉反差与跨镜头身份。
+- Original Motion Prompt (independent creative suggestion): An original animated musical fantasy duel between two adult musicians, with consistent instruments, expressive performance, stylized light effects and rhythmic cinematic edits against a sunset.
+- Full batch: [2026-12-23](runs/2026-12-23.md)
