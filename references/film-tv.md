@@ -1099,3 +1099,27 @@ A fictional rehearsal in a padded martial-arts studio with two adult stunt actor
 - Tags: film, prop, momentum
 - Original Motion Prompt (independent creative suggestion): Cinematic fictional stunt exchange between two distinct performers, one carrying an oversized foam stage prop, readable reactions and contrasting motion rhythms, dynamic but coherent framing, no graphic injury.
 - Full batch: [2026-11-30](runs/2026-11-30.md)
+
+## 2026-12-23 additions
+
+### Siren S2 — VFX Breakdown (SPIN VFX)
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/365758132
+- Date / provenance: SPIN VFX 官方制作解析；第二季，确切上传日期未核实。
+- Action design / study focus: 多名人鱼与水下环境的互动，研究非人类运动与群体表演。
+- Camera / edit: 视效拆解合集；比较合成前后的构图、遮挡与水体变化。
+- AI takeaway: 水体和头发模拟、多角色一致性、环境物理。
+- Original Motion Prompt (independent creative suggestion): Create a fictional underwater fantasy performance with distinct aquatic characters, coherent group movement, synchronized hair and water motion, and stable spatial relationships.
+- Full batch: [2026-12-23](runs/2026-12-23.md)
+
+### King Arthur: Legend of the Sword — Excalibur Fight Scene (Beranger Maurice)
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/420908057
+- Date / provenance: 原动画师发布的全CG镜头，使用动捕与关键帧；布局、摄影机及变速由另一动画师负责。
+- Action design / study focus: 研究人体运动与电影化CG表现之间的关系。
+- Camera / edit: 作者明确摄影机与变速独立制作；观察视角及速度如何影响同一运动的观感。
+- AI takeaway: 动作、运镜、时间重映射分离。
+- Original Motion Prompt (independent creative suggestion): Render a staged fantasy action reference with consistent full-body motion, separately controlled camera movement and intentional cinematic timing, without changing character identities.
+- Full batch: [2026-12-23](runs/2026-12-23.md)
