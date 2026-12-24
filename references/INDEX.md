@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-24 — 8 new references
+
+- **martial-arts (2):** Qin Yi — Women's Shaolin Quan (9.503); Tian Mengru — Women's Rope Dart / Meteor Hammer (9.396).
+- **film-tv (1):** Ninja v Samurai — Maximino Films.
+- **games (1):** Uncharted 4 — Gameplay Animation Reel (Michal Mach).
+- **stunt-choreography (1):** Bourne Girl — Full Fight Scene.
+- **ai-action (3):** BREAKPOINT — Martial Arts Across Styles (Kling 4.5 Preview); Destiny Gundam vs Sazabi — Kling 4.5 Preview; Battle-Scarred Medieval Knight — Seedance 2.6.
+
+[Full annotated batch and original motion prompts](runs/2026-12-24.md). 来源页面与作者描述已核查，未实际逐帧播放视频；具体镜头分析为建议研究方向。AI 原帖抓取受限，保留原始链接；模型信息为作者/案例页自述，未独立复现。公开观看不等于取得商业再利用授权。去重基于 README、INDEX、best-of 及六类文件，不保证全部历史批次无重叠。
+
+
 ## 2026-12-23 — 9 new references
 
 - **film-tv (2):** Siren S2 — VFX Breakdown (SPIN VFX); King Arthur: Legend of the Sword — Excalibur Fight Scene (Beranger Maurice).
