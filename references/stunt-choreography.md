@@ -972,3 +972,17 @@ Split-screen training visualization of the SAME ORIGINAL non-contact three-beat 
 - AI takeaway: 多人身份追踪、表演节奏、预演到成片。
 - Original Motion Prompt (independent creative suggestion): Render a professional theatrical stunt rehearsal as a fictional cinematic scene, retaining performer identities, original timing, screen direction and shot continuity.
 - Full batch: [2026-12-23](runs/2026-12-23.md)
+
+## Added 2026-12-24 — 1 new source-linked references
+
+### Bourne Girl — Full Fight Scene
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/182652821
+- Date / provenance: 演员 Christine Trinh 原始页面；Sebastian Peres 负责编舞、摄影与剪辑，Christine Trinh 与 Naomi Frenette 表演。日期未核实。
+- Action design / study focus: 双人专业表演，研究动作与角色反应的同步。
+- Camera / edit: 同一创作者统筹编舞和镜头剪辑；建议检查动作匹配切点、空间方向。
+- AI takeaway: 真人参考到成片、身份稳定、反应节拍。
+- Original Motion Prompt (independent creative suggestion): Render a licensed professional stunt reference with two distinct fictional adult performers, preserving performance rhythm, shot continuity and readable framing.
+
+- Full batch: [2026-12-24](runs/2026-12-24.md)
