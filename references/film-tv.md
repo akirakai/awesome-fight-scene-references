@@ -1123,3 +1123,17 @@ A fictional rehearsal in a padded martial-arts studio with two adult stunt actor
 - AI takeaway: 动作、运镜、时间重映射分离。
 - Original Motion Prompt (independent creative suggestion): Render a staged fantasy action reference with consistent full-body motion, separately controlled camera movement and intentional cinematic timing, without changing character identities.
 - Full batch: [2026-12-23](runs/2026-12-23.md)
+
+## Added 2026-12-24 — 1 new source-linked references
+
+### Ninja v Samurai — Maximino Films
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/248548462
+- Date / provenance: 导演兼摄影 Maximino Films 原始作品页；Sony A7s II 拍摄，Johnny Fujikawa 与 Toru Uchikado 表演；日期未核实。
+- Action design / study focus: 双人虚构电影动作表演，研究角色轮廓及表演差异。
+- Camera / edit: 摄影团队有独立摄影机操作和 Ronin 技术岗位；建议观察景别与动作匹配，实际镜头轨迹未核验。
+- AI takeaway: 双人身份、摄影构图、电影材质。
+- Original Motion Prompt (independent creative suggestion): Two fictional adult performers in a cinematic staged action scene, distinct silhouettes, coherent reactions and consistent screen direction.
+
+- Full batch: [2026-12-24](runs/2026-12-24.md)
