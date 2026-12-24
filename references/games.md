@@ -955,3 +955,17 @@ A cinematic fantasy game-style seven-second encounter: an original armoured gian
 - AI takeaway: 大型角色重量感、尺度锁定、环境几何。
 - Original Motion Prompt (independent creative suggestion): A fictional giant character moves with deliberate weight and consistent scale, grounded environmental contact, coherent camera framing and natural secondary motion.
 - Full batch: [2026-12-23](runs/2026-12-23.md)
+
+## Added 2026-12-24 — 1 new source-linked references
+
+### Uncharted 4 — Gameplay Animation Reel (Michal Mach)
+
+- Category: games
+- Watch / source: https://vimeo.com/274195643
+- Date / provenance: Naughty Dog 动画师 Michal Mach 原始作品集；作者标注 00:08 开始男性同伴 NPC 移动与战斗动画。
+- Action design / study focus: 同伴角色的移动、反应、手势与动捕制作，适合研究多人同步和状态过渡。
+- Camera / edit: 实机动画作品集；建议观察角色移动和摄影机视角之间的关系。
+- AI takeaway: 多人运动状态、环境交互、自然反应。
+- Original Motion Prompt (independent creative suggestion): Animate fictional companions with natural locomotion, responsive gestures, consistent character identities and grounded environmental contact.
+
+- Full batch: [2026-12-24](runs/2026-12-24.md)
