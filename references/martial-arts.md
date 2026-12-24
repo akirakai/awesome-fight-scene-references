@@ -829,3 +829,27 @@ Two adult sanda athletes in a supervised training setting start two metres apart
 - AI takeaway: 真实运动基准与稳定落地。
 - Original Motion Prompt (independent creative suggestion): Preserve the solo performer's full-body poses, natural weight shifts and rhythm in a stable wide frame.
 - Full batch: [2026-12-22](runs/2026-12-22.md)
+
+## Added 2026-12-24 — 2 new source-linked references
+
+### Qin Yi — Women's Shaolin Quan (9.503)
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/womens-shaolin-quan-1st-place-qin-yi-chongqing-9503
+- Date / provenance: 12月21日 EUWUSHU.TV 发布，66秒；全国传统武术套路锦标赛冠军，嵌入源 wuyuantang：https://www.youtube.com/watch?v=LfQuNkc3Zms
+- Action design / study focus: 单人少林拳，研究全身姿态、重心及节奏。
+- Camera / edit: 建议选择全身可见的连续段落，实际机位未核验。
+- AI takeaway: 人体比例、脚底接触、姿势连续性。
+- Original Motion Prompt (independent creative suggestion): A solo theatrical martial arts performance, stable full-body framing, natural weight shifts and continuous pose timing.
+
+### Tian Mengru — Women's Rope Dart / Meteor Hammer (9.396)
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/womens-rope-dart-meteor-hammer-1st-place-tian-mengru-9396
+- Date / provenance: 12月23日 EUWUSHU.TV 发布，96秒；全国传统武术套路锦标赛冠军，嵌入源 wuyuantang：https://www.youtube.com/watch?v=r8MhFgBW5x4
+- Action design / study focus: 柔性道具的连续运动和人体表演，作为运动物理参考。
+- Camera / edit: 建议观察道具是否出画、运动模糊和全身构图，未逐帧核验。
+- AI takeaway: 柔性物体长度、惯性及身份一致性。
+- Original Motion Prompt (independent creative suggestion): Preserve the continuous motion and shape of the performance prop, natural secondary motion and stable full-body framing.
+
+- Full batch: [2026-12-24](runs/2026-12-24.md)
