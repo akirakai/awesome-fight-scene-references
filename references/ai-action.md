@@ -1122,3 +1122,37 @@ An eight-second original non-graphic staged fight between two adult women in a n
 - AI takeaway: 道具一致性、音乐题材动作化、视觉反差与跨镜头身份。
 - Original Motion Prompt (independent creative suggestion): An original animated musical fantasy duel between two adult musicians, with consistent instruments, expressive performance, stylized light effects and rhythmic cinematic edits against a sunset.
 - Full batch: [2026-12-23](runs/2026-12-23.md)
+
+## Added 2026-12-24 — 3 new source-linked references
+
+### BREAKPOINT — Martial Arts Across Styles (Kling 4.5 Preview)
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/breakpoint-martial-arts-fight-kling-4-5
+- Date / provenance: EvalCases 2026-12-24 收录；@aanggaamc 经 Pollo AI 制作，提示词未公开；原帖 https://x.com/aanggaamc/status/2135967652145496541
+- Action design / study focus: 创作者称融合八类武术及运动风格；研究不同表演风格的视觉差异。
+- Camera / edit: 建议观察风格切换时的景别、画面方向和动作节奏；未核实具体镜头。
+- AI takeaway: 运动风格区分、表演节奏与人物一致性。
+- Original Motion Prompt (independent creative suggestion): A fictional theatrical action montage with distinct movement styles, expressive body language, coherent editing rhythm and consistent character identities.
+
+### Destiny Gundam vs Sazabi — Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/destiny-gundam-vs-sazabi-kling-4-5
+- Date / provenance: EvalCases 2026-12-24 收录；@flow_state_ai 在 Higgsfield 使用 Kling 4.5 制作；原帖 https://x.com/flow_state_ai/status/2135822073633394928；提示词未公开。
+- Action design / study focus: 两个机甲角色的同人动作演出，研究机械运动与角色轮廓差异。
+- Camera / edit: 建议比较远景尺度、主体跟踪及特效遮挡；具体镜头未核验。
+- AI takeaway: 刚性机械结构、体积尺度、特效与动作同步。
+- Original Motion Prompt (independent creative suggestion): Two original fictional mecha in a stylized cinematic action sequence, consistent mechanical geometry, distinct silhouettes and coherent scale across shots.
+
+### Battle-Scarred Medieval Knight — Seedance 2.6
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/kodavid-seedance-2-6-cinematic-preview
+- Date / provenance: EvalCases 2026-12-20 收录，45秒；@kodavid 原帖 https://x.com/kodavid/status/2132943411242299594；提示词未公开。
+- Action design / study focus: 写实中世纪动作预告，包含人物面部细节、锁甲和戏剧化战场节奏。
+- Camera / edit: 来源明确提及面部近景；建议研究近景与全景的衔接和情绪节拍。
+- AI takeaway: 跨景别人物身份、服装材质和情绪连续性。
+- Original Motion Prompt (independent creative suggestion): An original medieval fantasy cinematic sequence, expressive facial close-ups, consistent armor materials and coherent emotional pacing across shots.
+
+- Full batch: [2026-12-24](runs/2026-12-24.md)
