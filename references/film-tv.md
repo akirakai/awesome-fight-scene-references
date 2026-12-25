@@ -1137,3 +1137,17 @@ A fictional rehearsal in a padded martial-arts studio with two adult stunt actor
 - Original Motion Prompt (independent creative suggestion): Two fictional adult performers in a cinematic staged action scene, distinct silhouettes, coherent reactions and consistent screen direction.
 
 - Full batch: [2026-12-24](runs/2026-12-24.md)
+
+## Added 2026-12-25 — 1 new source-linked references
+
+### Asphaltgorillas — Barfight / Action Direction Case Study
+
+- Category: film-tv
+- Watch / source: https://www.slamartist.com/asphaltgorillas-action-direction
+- Date / provenance: Ferdi Fischer 2026-11-24 发布制作解析，电影为2018年；页面包含酒吧场景成片、完整预演与测试片段。
+- Action design / study focus: 用角色的傲慢与失控表达戏剧矛盾，将动作与音乐节拍相结合。
+- Camera / edit: 作者明确说明使用 WarpCam 与隐藏擦拭、变形剪辑形成拟连续长镜头。
+- AI takeaway: 人物情绪驱动动作、音乐同步、隐形转场及场景一致性。
+- Original Motion Prompt (independent creative suggestion, untested): A fictional cinematic performance shaped by character emotion, music-synchronized camera movement, seamless visual transitions and coherent screen direction.
+
+- Full batch: [2026-12-25](runs/2026-12-25.md)
