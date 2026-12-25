@@ -969,3 +969,17 @@ A cinematic fantasy game-style seven-second encounter: an original armoured gian
 - Original Motion Prompt (independent creative suggestion): Animate fictional companions with natural locomotion, responsive gestures, consistent character identities and grounded environmental contact.
 
 - Full batch: [2026-12-24](runs/2026-12-24.md)
+
+## Added 2026-12-25 — 1 new source-linked references
+
+### Star Wars Jedi: Survivor — BX Droid Animation (Michael Padilla)
+
+- Category: games
+- Watch / source: https://vimeo.com/844427355
+- Date / provenance: 游戏动画师 Michael R Padilla 原始作品页；2023年游戏作品，动画为手工关键帧。
+- Action design / study focus: 敏捷机械角色的运动设计与环境互动，研究非人角色的姿势和状态变化。
+- Camera / edit: 作品集形式；建议观察全身轮廓、空间关系与实机视角，具体镜头未逐帧核实。
+- AI takeaway: 刚性机械结构、关节连续性、环境接触。
+- Original Motion Prompt (independent creative suggestion, untested): An original agile robotic character, stable articulated geometry, readable full-body poses, continuous movement and grounded environmental contact.
+
+- Full batch: [2026-12-25](runs/2026-12-25.md)
