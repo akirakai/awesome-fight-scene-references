@@ -853,3 +853,17 @@ Two adult sanda athletes in a supervised training setting start two metres apart
 - Original Motion Prompt (independent creative suggestion): Preserve the continuous motion and shape of the performance prop, natural secondary motion and stable full-body framing.
 
 - Full batch: [2026-12-24](runs/2026-12-24.md)
+
+## Added 2026-12-25 — 1 new source-linked references
+
+### Chen Yu — Women's Double Broadsword (9.526)
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/womens-double-broadsword-1st-place-chen-yu-anhui-9526
+- Date / provenance: 2026-12-25 EUWUSHU.TV 发布，76秒；安徽选手全国传统武术套路锦标赛冠军。嵌入原视频：https://www.youtube.com/watch?v=7moY3o8R_Hs
+- Action design / study focus: 双道具套路表演，研究身体姿势和两件道具的连续性。
+- Camera / edit: 建议选取全身可见的连续片段，检查左右道具是否出画或互相遮挡。
+- AI takeaway: 双道具身份锁定、自然惯性、全身构图。
+- Original Motion Prompt (independent creative suggestion, untested): A staged solo performance, stable full-body framing, consistent paired prop geometry, natural inertia and continuous pose timing.
+
+- Full batch: [2026-12-25](runs/2026-12-25.md)
