@@ -1,5 +1,14 @@
 # References Index
 
+## 2026-12-25 — 7 new references
+
+- **martial-arts (1):** Chen Yu — Women's Double Broadsword (9.526).
+- **film-tv (1):** Asphaltgorillas — Barfight / Action Direction Case Study.
+- **games (1):** Star Wars Jedi: Survivor — BX Droid Animation (Michael Padilla).
+- **ai-action (4):** Tifa Lockhart vs Tsunade Senju — HappyWan Bar Fight; Saitama Fighting in the Infinity Castle — Kling 4.5 Preview; Same 80-Second Film — HappyWan 4K Mode vs Seedance 2.5; Three Generations of Sasuke — Kling 4.5 Preview.
+
+Full batch: [2026-12-25](runs/2026-12-25.md)
+
 ## 2026-12-24 — 8 new references
 
 - **martial-arts (2):** Qin Yi — Women's Shaolin Quan (9.503); Tian Mengru — Women's Rope Dart / Meteor Hammer (9.396).
