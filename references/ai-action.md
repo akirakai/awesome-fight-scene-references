@@ -1156,3 +1156,47 @@ An eight-second original non-graphic staged fight between two adult women in a n
 - Original Motion Prompt (independent creative suggestion): An original medieval fantasy cinematic sequence, expressive facial close-ups, consistent armor materials and coherent emotional pacing across shots.
 
 - Full batch: [2026-12-24](runs/2026-12-24.md)
+
+## Added 2026-12-25 — 4 new source-linked references
+
+### Tifa Lockhart vs Tsunade Senju — HappyWan Bar Fight
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/tifa-lockhart-vs-tsunade-bar-fight-happywan
+- Date / provenance: 2026-12-24 EvalCases 收录，@velvetdefeat 原帖：https://x.com/velvetdefeat/status/2135839603051442498；未公开提示词。
+- Action design / study focus: 跨作品双角色酒吧动作同人，研究角色外观区分及室内互动。
+- Camera / edit: 建议检查切换景别时的身份、空间与背景连续性；实际镜头未核实。
+- AI takeaway: 双人身份保持、场景稳定、动作节拍。
+- Original Motion Prompt (independent creative suggestion, untested): Two distinct original adult fantasy performers in a staged cinematic scene, stable character designs, coherent indoor geometry and continuous motion rhythm.
+
+### Saitama Fighting in the Infinity Castle — Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/kling-4-5-saitama-infinity-castle
+- Date / provenance: 2026-12-25 EvalCases 收录，@Aiminithoughts 原帖：https://x.com/Aiminithoughts/status/2136081854059217281；未公开提示词。
+- Action design / study focus: 跨作品动漫动作，角色置于无限城环境。
+- Camera / edit: 建议观察复杂建筑中的构图方向、视角切换与角色可读性；实际镜头未核实。
+- AI takeaway: 复杂场景几何、动画角色一致性、空间感。
+- Original Motion Prompt (independent creative suggestion, untested): An original anime hero in a surreal architectural environment, stable character silhouette, coherent perspective changes and continuous spatial relationships.
+
+### Same 80-Second Film — HappyWan 4K Mode vs Seedance 2.5
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/happywan-seedance-2-5-armor-film-comparison
+- Date / provenance: 2026-12-25 EvalCases 收录，@manishkumar_dev 原帖：https://x.com/manishkumar_dev/status/2135829151869452385；未公开提示词。
+- Action design / study focus: 80秒同一影片双模型对照，作为动作电影材质和暗部质量补充参考。
+- Camera / edit: 来源明确为并排对照；建议按对应镜头比较盔甲、皮肤及暗部细节。
+- AI takeaway: 低照度细节、材质稳定、跨镜头画质；作者评价非独立测试。
+- Original Motion Prompt (independent creative suggestion, untested): An original cinematic fantasy sequence, consistent armor and skin texture, readable shadow detail, stable lighting and coherent shot-to-shot appearance.
+
+### Three Generations of Sasuke — Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/three-generations-of-sasuke-battle-kling-4-5?lang=en
+- Date / provenance: 2026-12-24 EvalCases 收录，@NACHOS2D_ 原帖：https://x.com/NACHOS2D_/status/2135676795579982147；未公开提示词。
+- Action design / study focus: 同一角色三个时期的动漫对决，研究相似人物的身份区分。
+- Camera / edit: 建议观察剪辑中的年龄、服装、发型与角色对应关系，实际镜头未核实。
+- AI takeaway: 近似角色实例追踪、年龄与服装一致性。
+- Original Motion Prompt (independent creative suggestion, untested): Three distinct age variants of an original fictional character, stable age-specific designs and silhouettes, coherent screen direction and expressive synchronized performance.
+
+- Full batch: [2026-12-25](runs/2026-12-25.md)
