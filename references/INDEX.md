@@ -1,5 +1,15 @@
 # References Index
 
+## 2026-12-26 — 6 new references
+
+- **martial-arts (1):** Women's Jianshu Final — Best Performances (SSB WUSHU TEAM).
+- **games (1):** Hellblade — Jitaik Lim Combat Animation Reel.
+- **anime (1):** A Returner's Magic Should Be Special — One Chop and the Duel Is Over.
+- **ai-action (3):** Winged Warriors Clash in the Dark — HappyWan; Anime-Style Samurai Action Film — Seedance 2.6; Seedance 2.6 and Kling 4.5 Anime Fight Compared.
+
+[Full batch](runs/2026-12-26.md) — source links, study notes and original motion prompts.
+
+
 ## 2026-12-25 — 7 new references
 
 - **martial-arts (1):** Chen Yu — Women's Double Broadsword (9.526).
