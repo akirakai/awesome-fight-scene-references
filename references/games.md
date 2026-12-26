@@ -1,5 +1,18 @@
 # Game Action References
 
+## Added 2026-12-26 — 1 new source-linked references
+
+### Hellblade — Jitaik Lim Combat Animation Reel
+
+- Category: games
+- Watch / source: https://vimeo.com/244747208
+- Date / provenance: 动画师 Jitaik Lim 原始作品集；部分动作未进入正式游戏，上传日期未确认。
+- Action design / study focus: Senua 与敌人的游戏动作动画，研究角色反应、重量感与动作状态。
+- Camera / edit: 作者明确提及狭窄摄影机视角的创作限制；建议观察遮挡和构图。
+- AI-video application: 受限视角下的动作可读性、骨骼运动和角色轮廓。
+- Original motion prompt (untested): Original game-style character animation, readable full-body poses within a constrained third-person camera view, stable silhouettes and continuous motion.
+
+
 ## Added 2026-12-21 — 2 new source-linked references
 
 ### NARAKA: BLADEPOINT — Showdown: Gelid Yushan
