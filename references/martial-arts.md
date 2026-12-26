@@ -1,5 +1,18 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-26 — 1 new source-linked references
+
+### Women's Jianshu Final — Best Performances (SSB WUSHU TEAM)
+
+- Category: martial-arts
+- Watch / source: https://www.youtube.com/watch?v=zKpvJUa33Jc
+- Date / provenance: SSB WUSHU TEAM 2026-08-02 上传，赛事具体级别未独立核实；为表演合集。
+- Action design / study focus: 女子剑术套路，研究全身姿态与道具的协调。
+- Camera / edit: 建议选择单一运动员的全身连续镜头，避免跨运动员剪辑。
+- AI-video application: 自然重心、道具几何、运动连贯性。
+- Original motion prompt (untested): An original athletic wushu-style stage performance, clear full-body framing, consistent prop shape, natural balance and fluid motion.
+
+
 ## Added 2026-12-20 — 1 new source-linked references
 
 ### Gao Xiaobin — Men's Broadsword (9.806)
