@@ -1,5 +1,18 @@
 # Anime Action References
 
+## Added 2026-12-26 — 1 new source-linked references
+
+### A Returner's Magic Should Be Special — One Chop and the Duel Is Over
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=u_vg6TrdB8w
+- Date / provenance: Crunchyroll 官方 2026-12-09 发布；短片标题指向短促对决。
+- Action design / study focus: 研究简洁动作和戏剧性反差，不假定具体动作细节。
+- Camera / edit: 建议观察铺垫与短促动作的剪辑对比、反应镜头。
+- AI-video application: 短时动作节拍与情绪反差、关键帧控制。
+- Original motion prompt (untested): An original anime theatrical duel, concise staged motion, clear anticipation and reaction beats, consistent screen direction and expressive timing.
+
+
 ## Added 2026-12-21 — 1 new source-linked references
 
 ### 2D Animation: Martial Arts Fight — Ariane Lebrun
