@@ -1,5 +1,41 @@
 # AI Action References
 
+## Added 2026-12-26 — 3 new source-linked references
+
+### Winged Warriors Clash in the Dark — HappyWan
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/winged-warriors-clash-happywan
+- Original post: https://x.com/SydneyBlakeAI/status/2136110096845562364（直接抓取受限）
+- Date / provenance: EvalCases 2026-12-26 收录；@SydneyBlakeAI 称通过 GlbGPT 使用 HappyWan。
+- Action design / study focus: 带翼幻想角色在暗色环境中的动作表演；研究翼与身体联动。
+- Camera / edit: 建议研究暗部主体分离、剪影可读性与前后景遮挡。
+- AI-video application: 翅膀连接、次级运动、暗部曝光和角色一致性。
+- Original motion prompt (untested): Two original winged fantasy characters in a dark cinematic staged duel, readable silhouettes, stable wing anatomy, consistent lighting and continuous motion.
+
+### Anime-Style Samurai Action Film — Seedance 2.6
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/anime-samurai-fight-seedance-2-6
+- Original post: https://x.com/manishkumar_dev/status/2136357877879312662（直接抓取受限）
+- Date / provenance: EvalCases 2026-12-26 收录；@manishkumar_dev 使用 Dreamina。
+- Action design / study focus: 动漫武士动作与幻想能量特效结合。
+- Camera / edit: 建议观察特效出现前后的关键姿势、景别及剪辑节拍。
+- AI-video application: 人物轮廓、特效遮挡和运动时间同步。
+- Original motion prompt (untested): Original anime-style staged samurai performance, readable key poses, restrained energy effects synchronized with motion, stable character design and coherent shot rhythm.
+
+### Seedance 2.6 and Kling 4.5 Anime Fight Compared
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/seedance-2-6-kling-4-5-anime-fight-comparison
+- Original post: https://x.com/Teachwilson6/status/2136292290817826851（直接抓取受限）
+- Date / provenance: EvalCases 2026-12-26 收录；@Teachwilson6 双模型对照，参数和提示词未公开。
+- Action design / study focus: 同类动漫动作的双模型表现，作者称 Seedance 2.6 暂停帧的脸部辨识度更好，未经独立验证。
+- Camera / edit: 上下分屏，Seedance 在上，Kling 在下；建议对齐动作相位而非机械对齐帧号。
+- AI-video application: 快速运动中的人物辨识、面部稳定性与运动模糊测试。
+- Original motion prompt (untested): Two visually distinct original animated performers in a staged action sequence, readable faces throughout rapid motion, coherent pose timing, natural motion blur and stable identities.
+
+
 ## Added 2026-12-21 — 3 new source-linked references
 
 ### Seedance 2.6 Flash vs Seedance 2.0 — Chaotic Crowd Monster Battle
