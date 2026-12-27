@@ -1,5 +1,14 @@
 # Awesome Fight Scene References
 
+## 2026-12-27 — 8 new references
+
+- **ai-action (4):** Two Aliens Fight over a Shopping Cart — Seedance 2.6; Greenhouse Storyboard Turns into a Clock-Tower Fight — Seedance 2.6; 30-Second Night Street Wing Chun Martial Arts Action Scene — Seedance 2.6; Brass Robot Workshop Fight — Seedance 2.6 vs Kling 4.5.
+- **film-tv (1):** Assassin's Creed — Cinesite VFX Breakdown Reel.
+- **games (2):** Jedi Survivor Gameplay Reel (2022) — Ricky Robinson; Spider-Man PS4 Keyframe Animation Reel — Chris Lalli.
+- **stunt-choreography (1):** Alexis DawTyne — Stage Combat Reel.
+
+[Full batch](references/runs/2026-12-27.md) — source links, study notes and original motion prompts.
+
 ## 2026-12-26 — 6 new references
 
 - **martial-arts (1):** Women's Jianshu Final — Best Performances (SSB WUSHU TEAM).
