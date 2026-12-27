@@ -1,5 +1,19 @@
 # Stunt & Choreography References
 
+## Added 2026-12-27 — 1 new source-linked references
+
+### Alexis DawTyne — Stage Combat Reel
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/750060321
+- Date / provenance: 原始表演作品集；Daniel Locicero 统筹编舞、摄影及剪辑；上传日未确认。
+- Action design / study focus: 专业舞台特技表演，研究演员配合、反应与身体轮廓。
+- Camera / edit: 合集形式；建议选取完整连续表演段，观察摄影和剪辑衔接。
+- AI takeaway: 真人预演、身份区分、动作节奏和构图。
+- Original motion prompt (untested): Two original adult performers in a non-graphic theatrical stunt scene, clear silhouettes, consistent screen direction and coordinated reactions.
+
+- Full batch: [2026-12-27](runs/2026-12-27.md)
+
 ## Added 2026-12-21 — 2 new source-linked references
 
 ### Marvel's Iron Fist: Season 2 — Stunt Action Reel
