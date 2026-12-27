@@ -1,5 +1,19 @@
 # Film / TV Action References
 
+## Added 2026-12-27 — 1 new source-linked references
+
+### Assassin's Creed — Cinesite VFX Breakdown Reel
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/202003160
+- Date / provenance: Cinesite 官方制作解析；上传日期未确认。
+- Action design / study focus: 真人特技与数字增强结合，包含动作和追逐制作。
+- Camera / edit: 视效解析合集；建议比较实拍、合成和数字场景的透视。
+- AI takeaway: 实拍动作保留、场景重建、光线匹配。
+- Original motion prompt (untested): Render a licensed stunt plate with original digital environment extensions, consistent perspective, lighting and character motion.
+
+- Full batch: [2026-12-27](runs/2026-12-27.md)
+
 ## Added 2026-12-21 — 2 new source-linked references
 
 ### HAVOC — Best Fight Nomination, Taurus World Stunt Awards 2026
