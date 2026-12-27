@@ -1,5 +1,53 @@
 # AI Action References
 
+## Added 2026-12-27 — 4 new source-linked references
+
+### Two Aliens Fight over a Shopping Cart — Seedance 2.6
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/alien-grocery-fight-seedance
+- Original post: https://x.com/razaaitech/status/2136410834163183948（直接抓取受限）
+- Date / provenance: 12月27日案例页收录；作者称使用 Dreamina Canvas。
+- Action design / study focus: 超市中两名银色外星角色围绕购物车展开荒诞动作喜剧。
+- Camera / edit: 建议观察货架、购物车遮挡和景别切换；未核实具体镜头。
+- AI takeaway: 道具持续存在、室内空间稳定、动作喜剧。
+- Original motion prompt (untested): Two original alien characters in a staged comic scene, stable shopping-cart geometry, readable silhouettes and coherent screen direction.
+
+### Greenhouse Storyboard Turns into a Clock-Tower Fight — Seedance 2.6
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/greenhouse-storyboard-seedance
+- Original post: https://x.com/CodeByPoonam/status/2136342394069201234（直接抓取受限）
+- Date / provenance: 12月27日案例页收录；作者称使用 Dreamina Canvas，提示词未公开。
+- Action design / study focus: 玻璃温室到钟楼的幻想动作叙事，包含发光盾牌。
+- Camera / edit: 建议观察建筑空间转换、景别衔接及光效遮挡。
+- AI takeaway: 分镜到视频、跨场景身份和道具一致性。
+- Original motion prompt (untested): Render an original fantasy storyboard with coherent architectural space, stable character designs, consistent luminous effects and smooth shot transitions.
+
+### 30-Second Night Street Wing Chun Martial Arts Action Scene — Seedance 2.6
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/seedance-2-6-street-martial-arts-action-scene
+- Original post: https://x.com/Neary321/status/2136218822336303401（直接抓取受限）
+- Date / provenance: 12月27日案例页收录；公开繁体中文15镜头、30秒分镜提示词。
+- Action design / study focus: 电影武术表演，研究全身姿势、群演身份及表演节拍。
+- Camera / edit: 提示词按2秒划分镜头，设计景别切换、跟拍和环绕；输出遵循度未核实。
+- AI takeaway: 分镜时间轴、人物追踪、镜头指令遵循。
+- Original motion prompt (untested): Follow the supplied fictional storyboard, keep each performer distinct, preserve shot durations and readable framing, maintain spatial continuity and non-graphic theatrical action.
+
+### Brass Robot Workshop Fight — Seedance 2.6 vs Kling 4.5
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/brass-robot-workshop-fight-seedance-vs-kling?lang=en
+- Original post: https://x.com/Isonwardster/status/2136450772816855438（直接抓取受限）
+- Date / provenance: 12月27日案例页收录；提示词未公开。
+- Action design / study focus: 真人与黄铜机器人之间的幻想动作表演，研究刚性和柔性角色差异。
+- Camera / edit: 左右分屏，Seedance 在左，Kling 在右；建议同步对比关键帧。
+- AI takeaway: 机械关节、刚性材质、接触一致性、模型对照。
+- Original motion prompt (untested): An original human and brass automaton in a staged workshop scene, stable articulated geometry, coherent contact, consistent lighting and readable motion.
+
+- Full batch: [2026-12-27](runs/2026-12-27.md)
+
 ## Added 2026-12-26 — 3 new source-linked references
 
 ### Winged Warriors Clash in the Dark — HappyWan
