@@ -1,5 +1,29 @@
 # Game Action References
 
+## Added 2026-12-27 — 2 new source-linked references
+
+### Jedi Survivor Gameplay Reel (2022) — Ricky Robinson
+
+- Category: games
+- Watch / source: https://vimeo.com/725888618
+- Date / provenance: 动画师原始作品集；标题年份2022。
+- Action design / study focus: 基于动捕修整姿势和节奏，并在引擎中反复测试。
+- Camera / edit: 实机测试与作品集视角；建议观察姿势清晰度和状态过渡。
+- AI takeaway: 动捕到生成视频、关键姿势、时间轴修整。
+- Original motion prompt (untested): Render an original motion-capture-based game performance, preserve timing, body proportions and grounded contact, with polished natural transitions.
+
+### Spider-Man PS4 Keyframe Animation Reel — Chris Lalli
+
+- Category: games
+- Watch / source: https://vimeo.com/335051405
+- Date / provenance: 动画师原始作品集；作者称完全手工关键帧。
+- Action design / study focus: 角色和摄影机动画、追逐及交互式动画演出。
+- Camera / edit: 作者负责预演布局及摄影机；建议比较角色与镜头的独立轨迹。
+- AI takeaway: 可编辑动态预演、镜头与运动解耦。
+- Original motion prompt (untested): Render an original stylized superhero previs with stable character silhouettes, coherent camera motion and continuous keyframe timing.
+
+- Full batch: [2026-12-27](runs/2026-12-27.md)
+
 ## Added 2026-12-26 — 1 new source-linked references
 
 ### Hellblade — Jitaik Lim Combat Animation Reel
