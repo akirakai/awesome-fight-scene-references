@@ -1,5 +1,29 @@
 # Anime Action References
 
+## Added 2026-12-28 — 2 new source-linked references
+
+### MURDER DRONES — Episode 3: The Promening | Fight Scene Storyboard
+
+- Category: anime
+- Watch / source: https://vimeo.com/877441629
+- Date / provenance: camari.art 原始动态分镜，作者说明多数分镜由其创作，部分开头镜头来自主创 Liam Vickers；上传日未核实。
+- Action design / study focus: 风格化角色动作与动态分镜设计。
+- Camera / edit: 建议研究关键姿势、镜头节拍和构图；未逐帧核实。
+- AI takeaway: 动态线稿预演、关键帧与画风分离。
+- Original motion prompt (untested): Render an original stylized robotic animatic while retaining storyboard timing, readable poses, shot order and consistent character geometry.
+
+### Agent Elvis Ep. 3 — Drug Deal part 2: Fight (Animatic)
+
+- Category: anime
+- Watch / source: https://vimeo.com/808210915
+- Date / provenance: Spencer Johnson 原始作品；作者参与角色、房间与编舞设计并制作 animatic；上传日未核实。
+- Action design / study focus: 人物表演、室内布景与动作叙事协同。
+- Camera / edit: 作者说明基于音频编辑；建议检查声音与分镜同步。
+- AI takeaway: 音频驱动节拍、室内空间连续性、动态预演。
+- Original motion prompt (untested): Original animated theatrical scene, coherent interior layout, expressive performance, storyboard-driven timing and synchronized sound cues.
+
+- Full batch: [2026-12-28](runs/2026-12-28.md)
+
 ## Added 2026-12-26 — 1 new source-linked references
 
 ### A Returner's Magic Should Be Special — One Chop and the Duel Is Over
