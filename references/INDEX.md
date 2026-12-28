@@ -1,5 +1,15 @@
 # References Index
 
+## 2026-12-28 — 10 new references
+
+- **martial-arts (2):** Wang Yilin — Women's Double Hooks (9.453); Zha Susheng — Men's Sword (9.810).
+- **film-tv (1):** BROTHERS — Railway Station Fight (Animatic).
+- **games (1):** Warrior Combat Animation — Tony SH Yeom.
+- **anime (2):** MURDER DRONES — Episode 3: The Promening | Fight Scene Storyboard; Agent Elvis Ep. 3 — Drug Deal part 2: Fight (Animatic).
+- **ai-action (4):** Noodle Shop Fight Won with Flip-Flops — Seedance 2.5; The Last Bell — Seedance 2.6 vs Kling 4.5 Preview; Mega Charizard Y Faces Mega Charizard X — Kling 4.5 Preview; Steven Seagal vs Butterbean — Painterly Boxing Ring Animation (HappyWan).
+
+[Full batch](runs/2026-12-28.md) — source links, study notes and original motion prompts.
+
 ## 2026-12-27 — 8 new references
 
 - **ai-action (4):** Two Aliens Fight over a Shopping Cart — Seedance 2.6; Greenhouse Storyboard Turns into a Clock-Tower Fight — Seedance 2.6; 30-Second Night Street Wing Chun Martial Arts Action Scene — Seedance 2.6; Brass Robot Workshop Fight — Seedance 2.6 vs Kling 4.5.
