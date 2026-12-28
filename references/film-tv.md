@@ -1,5 +1,19 @@
 # Film / TV Action References
 
+## Added 2026-12-28 — 1 new source-linked references
+
+### BROTHERS — Railway Station Fight (Animatic)
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/1166966084
+- Date / provenance: Petr Fousek 发布的电影项目分镜动态预演，使用 DaVinci Resolve；上传日未核实。
+- Action design / study focus: 车站场景中的戏剧冲突与分镜设计。
+- Camera / edit: 动态分镜形式；建议观察空间建立、景别衔接和节奏。
+- AI takeaway: 以低成本 animatic 约束人物空间和镜头时长。
+- Original motion prompt (untested): Render an original railway-station storyboard as a cinematic fictional scene, preserve shot timing, screen direction and spatial anchors.
+
+- Full batch: [2026-12-28](runs/2026-12-28.md)
+
 ## Added 2026-12-27 — 1 new source-linked references
 
 ### Assassin's Creed — Cinesite VFX Breakdown Reel
