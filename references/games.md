@@ -1,5 +1,19 @@
 # Game Action References
 
+## Added 2026-12-28 — 1 new source-linked references
+
+### Warrior Combat Animation — Tony SH Yeom
+
+- Category: games
+- Watch / source: https://vimeo.com/945009390
+- Date / provenance: 动画师原始页面；作者说明从单人动画练习发展为双人场景，日期未核实。
+- Action design / study focus: 双角色表演与完整身体轮廓。
+- Camera / edit: 作者明确采用全景（long shot），偏游戏视角而非戏剧快剪。
+- AI takeaway: 固定宽构图下的身份、姿态与时间一致性。
+- Original motion prompt (untested): Two original game characters in a staged action performance, wide full-body framing, coherent spacing, continuous motion and stable silhouettes.
+
+- Full batch: [2026-12-28](runs/2026-12-28.md)
+
 ## Added 2026-12-27 — 2 new source-linked references
 
 ### Jedi Survivor Gameplay Reel (2022) — Ricky Robinson
