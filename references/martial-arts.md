@@ -1,5 +1,31 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-28 — 2 new source-linked references
+
+### Wang Yilin — Women's Double Hooks (9.453)
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/womens-double-hooks-1st-place-wang-yilin-shanghai-9453
+- Original / embedded source: https://www.youtube.com/watch?v=NDea-zFX5FU
+- Date / provenance: 2026-12-27发布，73秒；全国传统武术套路锦标赛上海选手第一名。
+- Action design / study focus: 双道具与全身表演的协调，研究自然重心。
+- Camera / edit: 建议截取全身可见连续段，观察道具遮挡；具体机位未核实。
+- AI takeaway: 双道具身份、形状与运动连续性。
+- Original motion prompt (untested): A staged solo performance with two consistent props, readable full-body framing, natural balance and continuous movement.
+
+### Zha Susheng — Men's Sword (9.810)
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/mens-sword-1st-place-zha-susheng-zhejiang-9810
+- Original / embedded source: https://www.youtube.com/watch?v=NNu6k-_A_h4
+- Date / provenance: 2026-12-28发布，94秒；全国传统武术套路锦标赛浙江选手第一名。
+- Action design / study focus: 单人套路的姿势、节奏和重心控制。
+- Camera / edit: 建议选择单一连续全身镜头；具体机位未核实。
+- AI takeaway: 身体与道具的时间一致性、脚底接触。
+- Original motion prompt (untested): A fictional athletic stage routine, consistent prop geometry, grounded foot contact and fluid full-body movement.
+
+- Full batch: [2026-12-28](runs/2026-12-28.md)
+
 ## Added 2026-12-26 — 1 new source-linked references
 
 ### Women's Jianshu Final — Best Performances (SSB WUSHU TEAM)
