@@ -1,5 +1,53 @@
 # AI Action References
 
+## Added 2026-12-28 — 4 new source-linked references
+
+### Noodle Shop Fight Won with Flip-Flops — Seedance 2.5
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/noodle-flipflop-fight-seedance
+- Original / embedded source: https://x.com/sophiawithai/status/2137419719455990105
+- Date / provenance: EvalCases 2026-12-28收录；页面提供44秒分段提示词文本，其措辞显示可能是事后反推，未确认实际生成参数。
+- Action design / study focus: 日常吃面与夸张动作喜剧的反差。
+- Camera / edit: 页面提示词描述手持摄影、快剪及分段节奏；不视为实测镜头。
+- AI takeaway: 统一角色/场景描述、分段生成、日常道具连续性、喜剧回环。
+- Original motion prompt (untested): An original non-graphic action comedy in a late-night shop, consistent costume and props, expressive deadpan reactions, motivated camera movement and a comic ending.
+
+### The Last Bell — Seedance 2.6 vs Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/last-bell-fight-seedance-kling
+- Original / embedded source: https://x.com/xmartsol/status/2137137547235262815
+- Date / provenance: EvalCases 2026-12-27收录；双模型页面，提示词未公开。
+- Action design / study focus: 对决结束后的钟声制造叙事转折。
+- Camera / edit: 页面支持分屏比较；建议观察动作结束至剧情反转的节拍。
+- AI takeaway: 动作与剧情因果、音效节点、结尾一致性。
+- Original motion prompt (untested): An original animated dramatic contest, expressive reactions, a clear transition from action to a surprising bell cue, coherent shot timing.
+
+### Mega Charizard Y Faces Mega Charizard X — Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/mega-charizard-battle-kling
+- Original / embedded source: https://x.com/SarcasticAnnabe/status/2137483964302639190
+- Date / provenance: EvalCases 2026-12-28收录；同人动画，提示词未公开。
+- Action design / study focus: 外观相近但形态不同的幻想生物对决。
+- Camera / edit: 建议观察远近景尺度、轮廓和特效遮挡；未核实机位。
+- AI takeaway: 相似角色实例追踪、翅膀结构、幻想特效。
+- Original motion prompt (untested): Two distinct original winged fantasy creatures, stable anatomy and color identities, coherent scale, readable silhouettes and layered visual effects.
+
+### Steven Seagal vs Butterbean — Painterly Boxing Ring Animation (HappyWan)
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/steven-seagal-vs-butterbean-boxing-ring-animation
+- Original / embedded source: https://x.com/Yamigekii/status/2136144183316373606
+- Date / provenance: EvalCases 2026-12-26收录，47秒，作者使用 Renoise；提示词未公开。
+- Action design / study focus: 绘画风格的擂台表演及体型反差。
+- Camera / edit: 建议观察长时段构图、人物比例和笔触一致性；未核实机位。
+- AI takeaway: 风格稳定、体型身份区分、较长动作视频的漂移。
+- Original motion prompt (untested): Two original adult athletic performers in a painterly fictional ring scene, distinct silhouettes, stable brush textures, continuous performance rhythm and coherent framing.
+
+- Full batch: [2026-12-28](runs/2026-12-28.md)
+
 ## Added 2026-12-27 — 4 new source-linked references
 
 ### Two Aliens Fight over a Shopping Cart — Seedance 2.6
