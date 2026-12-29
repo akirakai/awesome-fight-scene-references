@@ -1,5 +1,16 @@
 # References Index
 
+## 2026-12-29 — 9 new references
+
+- **martial-arts (1):** Yu Dihao — Men's Nandao (9.800).
+- **film-tv (1):** The Witcher — Vine FX 2023 Showreel / One-shot Breakdown.
+- **games (1):** UE5 Implementation of Melee Combat and Sword Animations — Himanshu Varshney.
+- **anime (2):** Blue Eye Samurai — Cliff Fight Animatic Pass with Audio; The Rise of Kyoshi — Rangi Daofei Fight Animatic.
+- **stunt-choreography (1):** Fight Scene — Carlota Reverter / Jasmine Santos / Phoebe Towbin.
+- **ai-action (3):** Quiet Girl Fights Back in a School Cafeteria — Seedance 2.5; Sasuke vs Gojo Anime Fight Over a Childhood Coin — Kling 4.5 Preview; Woman Fights Attackers on a Japanese Subway Platform — Seedance 2.5.
+
+[Full batch — sources, study notes and original motion prompts](runs/2026-12-29.md).
+
 ## 2026-12-28 — 10 new references
 
 - **martial-arts (2):** Wang Yilin — Women's Double Hooks (9.453); Zha Susheng — Men's Sword (9.810).
