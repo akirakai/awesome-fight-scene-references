@@ -1,5 +1,19 @@
 # Game Action References
 
+## Added 2026-12-29 — 1 new source-linked references
+
+### UE5 Implementation of Melee Combat and Sword Animations — Himanshu Varshney
+
+- Category: games
+- Watch / source: https://vimeo.com/995027688
+- Date / provenance: 动画师原始页面；UE5 Animation/Character Blueprint，关键帧与运动匹配技术；作者标明为制作中版本，部分动画来自现成资源。
+- Action design / study focus: 将单个动作模块组成连贯游戏演出，研究不同角色的动画状态。
+- Camera / edit: 建议观察实机视角下的动作轮廓、状态转换与空间连续性。
+- AI takeaway: 模块化动作库、关键帧控制、角色状态机和动作过渡。
+- Original motion prompt (untested): Render a fictional game animation preview with stable character identities, continuous motion between modular poses, consistent camera framing and natural transitions.
+
+核验：已检查来源页面及作者描述，未独立播放或逐帧审阅视频；除来源明确说明的制作特点外，运镜及动作分析为建议观察方向。AI 原帖抓取受限，保留原链接，模型效果未独立复现；提示词为原创未实测。公开观看不代表拥有商业再利用授权。去重基于 README、INDEX、best-of 及六类文件，未穷举历史日期文件。
+
 ## Added 2026-12-28 — 1 new source-linked references
 
 ### Warrior Combat Animation — Tony SH Yeom
