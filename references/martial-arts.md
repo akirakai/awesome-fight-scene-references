@@ -1,5 +1,20 @@
 # Martial Arts / Performance References
 
+## Added 2026-12-29 — 1 new source-linked references
+
+### Yu Dihao — Men's Nandao (9.800)
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/mens-nandao-1st-place-yu-dihao-yunnan-9800
+- Original / embedded source: https://www.youtube.com/watch?v=kYFsFdxZHn4
+- Date / provenance: 2026-12-29发布，96秒，云南选手在全国传统武术套路锦标赛获第一名；EUWUSHU.TV嵌入 wuyuantang 录像。
+- Action design / study focus: 单人套路，研究全身姿态、重心与道具协调。
+- Camera / edit: 建议选择全身可见的连续比赛机位，观察起止姿态及运动节拍。
+- AI takeaway: 脚底接触、道具形状、身体比例与自然惯性。
+- Original motion prompt (untested): A professional martial arts performance on an open stage, full-body framing, coherent weight shifts, stable prop geometry and natural motion cadence.
+
+核验：已检查来源页面及作者描述，未独立播放或逐帧审阅视频；除来源明确说明的制作特点外，运镜及动作分析为建议观察方向。AI 原帖抓取受限，保留原链接，模型效果未独立复现；提示词为原创未实测。公开观看不代表拥有商业再利用授权。去重基于 README、INDEX、best-of 及六类文件，未穷举历史日期文件。
+
 ## Added 2026-12-28 — 2 new source-linked references
 
 ### Wang Yilin — Women's Double Hooks (9.453)
