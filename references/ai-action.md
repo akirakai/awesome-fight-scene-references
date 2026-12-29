@@ -1,5 +1,42 @@
 # AI Action References
 
+## Added 2026-12-29 — 3 new source-linked references
+
+### Quiet Girl Fights Back in a School Cafeteria — Seedance 2.5
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/quiet-girl-cafeteria-fight-seedance
+- Original / embedded source: https://x.com/itsfiazhussain/status/2137508714420859288
+- Date / provenance: EvalCases 2026-12-28收录，12月29日页面显示约39.79万浏览；模型为作者自述，原始提示词未公开。
+- Action design / study focus: 日常食堂场景与人物性格反差，动作作为戏剧情节。
+- Camera / edit: 建议研究环境构图、人物反应与动作节奏；未核实实际切点。
+- AI takeaway: 日常场景叙事、角色身份、多人背景稳定与视觉连续性。
+- Original motion prompt (untested): A fictional cinematic cafeteria confrontation between adult performers, expressive reactions, coherent spatial layout, consistent identities and natural editorial rhythm.
+
+### Sasuke vs Gojo Anime Fight Over a Childhood Coin — Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/kling-4-5-sasuke-vs-gojo-coin-fight
+- Original / embedded source: https://x.com/DRPC777/status/2137606701767692710
+- Date / provenance: EvalCases 2026-12-28收录；页面转述作者使用 Claude Opus 5.6 与 Kling 4.5，原始提示词未公开。
+- Action design / study focus: 以童年硬币连接人物关系与幻想对决。
+- Camera / edit: 建议观察道具特写、人物反应与动作段之间的衔接。
+- AI takeaway: 小道具一致性、跨场景人物身份与动作叙事因果。
+- Original motion prompt (untested): An original animated fantasy rivalry built around a keepsake coin, stable character designs, consistent prop geometry and emotionally motivated cinematic cuts.
+
+### Woman Fights Attackers on a Japanese Subway Platform — Seedance 2.5
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/subway-station-thriller-seedance
+- Original / embedded source: https://x.com/SeeratFatima112/status/2136252493277671846
+- Date / provenance: EvalCases 2026-12-27收录；作者回复提供提示词，页面可查看；模型为作者自述。
+- Action design / study focus: 写实地铁站中的虚构动作片表演，研究主角与繁忙背景的视觉区分。
+- Camera / edit: 建议观察前后景遮挡、画面方向和人物轮廓，实际运镜未逐帧核实。
+- AI takeaway: 复杂背景连续性、服饰与身份稳定、空间布局与镜头控制。
+- Original motion prompt (untested): A fictional action film scene with adult stunt performers on a controlled subway set, coherent background layout, distinct silhouettes, natural motion blur and consistent wardrobe.
+
+核验：已检查来源页面及作者描述，未独立播放或逐帧审阅视频；除来源明确说明的制作特点外，运镜及动作分析为建议观察方向。AI 原帖抓取受限，保留原链接，模型效果未独立复现；提示词为原创未实测。公开观看不代表拥有商业再利用授权。去重基于 README、INDEX、best-of 及六类文件，未穷举历史日期文件。
+
 ## Added 2026-12-28 — 4 new source-linked references
 
 ### Noodle Shop Fight Won with Flip-Flops — Seedance 2.5
