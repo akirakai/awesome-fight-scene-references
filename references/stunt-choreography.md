@@ -1,5 +1,19 @@
 # Stunt & Choreography References
 
+## Added 2026-12-29 — 1 new source-linked references
+
+### Fight Scene — Carlota Reverter / Jasmine Santos / Phoebe Towbin
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/1129349113
+- Date / provenance: 创作者发布的独立特技短片；Reverter导演与制作，Santos编舞并出演，Towbin剪辑并出演。上传日期未核实。
+- Action design / study focus: 研究演员配合与身体反应、人物身份区分。
+- Camera / edit: 建议观察双人表演的景别、动作连续性与剪辑衔接。
+- AI takeaway: 真人参考视频驱动、轮廓可读性、表演节奏与动作匹配。
+- Original motion prompt (untested): Two adult stunt performers in a fictional choreographed scene, readable full-body poses, synchronized reactions and consistent screen direction, natural pacing.
+
+核验：已检查来源页面及作者描述，未独立播放或逐帧审阅视频；除来源明确说明的制作特点外，运镜及动作分析为建议观察方向。AI 原帖抓取受限，保留原链接，模型效果未独立复现；提示词为原创未实测。公开观看不代表拥有商业再利用授权。去重基于 README、INDEX、best-of 及六类文件，未穷举历史日期文件。
+
 ## Added 2026-12-27 — 1 new source-linked references
 
 ### Alexis DawTyne — Stage Combat Reel
