@@ -1,5 +1,29 @@
 # Anime Action References
 
+## Added 2026-12-29 — 2 new source-linked references
+
+### Blue Eye Samurai — Cliff Fight Animatic Pass with Audio
+
+- Category: anime
+- Watch / source: https://vimeo.com/881336611
+- Date / provenance: Charles Ratteray 发布《蓝眼武士》第2集早期动态分镜，含剧集部分音频；导演 Ryan O'Loughlin。上传日期未核实。
+- Action design / study focus: 用早期分镜探索动作表演、人物关系及场景空间。
+- Camera / edit: 已确认分镜与音频组合；建议比较镜头时长、姿势停留和声音节拍。
+- AI takeaway: 音频驱动 Animatic、关键姿态、剪辑节奏、分镜转成片。
+- Original motion prompt (untested): Render the supplied rough animatic into a cinematic animated sequence, preserving composition, shot duration, key poses and audio timing.
+
+### The Rise of Kyoshi — Rangi Daofei Fight Animatic
+
+- Category: anime
+- Watch / source: https://vimeo.com/747537982
+- Date / provenance: Spencer Johnson 原创改编动态分镜，基于 F.C. Yee 小说段落；作者使用《杀死比尔》音效和音乐，非官方动画成片。
+- Action design / study focus: 将文字冲突扩展为视觉化动作叙事，研究角色动机。
+- Camera / edit: 建议观察动作段与反应镜头的分配，以及音效如何建立节拍。
+- AI takeaway: 文本转动态分镜、情绪表演、镜头节奏和原创替换音轨。
+- Original motion prompt (untested): A rough storyboard animatic of a fictional duel, readable silhouettes, expressive reactions and coherent screen direction, edited to an original temporary audio track.
+
+核验：已检查来源页面及作者描述，未独立播放或逐帧审阅视频；除来源明确说明的制作特点外，运镜及动作分析为建议观察方向。AI 原帖抓取受限，保留原链接，模型效果未独立复现；提示词为原创未实测。公开观看不代表拥有商业再利用授权。去重基于 README、INDEX、best-of 及六类文件，未穷举历史日期文件。
+
 ## Added 2026-12-28 — 2 new source-linked references
 
 ### MURDER DRONES — Episode 3: The Promening | Fight Scene Storyboard
