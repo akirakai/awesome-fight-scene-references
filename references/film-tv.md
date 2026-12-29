@@ -1,5 +1,19 @@
 # Film / TV Action References
 
+## Added 2026-12-29 — 1 new source-linked references
+
+### The Witcher — Vine FX 2023 Showreel / One-shot Breakdown
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/896588413
+- Date / provenance: Vine FX 2023年度官方作品集；作者说明含《猎魔人》一镜动作段的特效拆解，采用360度摄影机运动；不是完整独立打斗片段。
+- Action design / study focus: 研究实拍动作、环境扩展与魔法特效的合成关系。
+- Camera / edit: 已确认360度运镜；建议观察合成前后空间关系和遮挡。
+- AI takeaway: 摄影机轨迹、前后景分离、特效与表演同步。
+- Original motion prompt (untested): Continuous circular camera movement around a fictional staged action performance, consistent environment geometry and synchronized stylized effects, no invented cuts.
+
+核验：已检查来源页面及作者描述，未独立播放或逐帧审阅视频；除来源明确说明的制作特点外，运镜及动作分析为建议观察方向。AI 原帖抓取受限，保留原链接，模型效果未独立复现；提示词为原创未实测。公开观看不代表拥有商业再利用授权。去重基于 README、INDEX、best-of 及六类文件，未穷举历史日期文件。
+
 ## Added 2026-12-28 — 1 new source-linked references
 
 ### BROTHERS — Railway Station Fight (Animatic)
