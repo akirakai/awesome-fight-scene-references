@@ -1,5 +1,13 @@
 # Awesome Fight Scene References
 
+## 2026-12-30 — 8 new references
+
+- **ai-action (5):** ARENA ZERO 2 — Higgsfield production workflow; Solo Leveling Multi-Model AI Anime Fight Film; Train Carriage Fight with a Fighting Maid — Kling 4.5 Preview; White-Cloaked Knight Faces a Crimson Monster — MAGI-2.5 vs Kling 4.5; The Red Sash — Seedance 2.6 / Kling 4.5 frame-by-frame comparison.
+- **games (1):** Game Animation Reel — Silina Kannacher.
+- **anime (2):** The Dragon Prince — DPR_305_sc19-20 Animatic; Star Wars Lightsaber Duel Animatic — Charles Navilio.
+
+[Full batch — sources, study notes and original motion prompts](references/runs/2026-12-30.md).
+
 ## 2026-12-29 — 9 new references
 
 - **martial-arts (1):** Yu Dihao — Men's Nandao (9.800).
