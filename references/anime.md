@@ -1,5 +1,33 @@
 # Anime Action References
 
+## Added 2026-12-30 — 2 new source-linked references
+
+### The Dragon Prince — DPR_305_sc19-20 Animatic
+
+- Category: anime
+- Watch / source: https://vimeo.com/378151679
+- Original / embedded source: https://vimeo.com/378151679
+- Date / provenance: Ben McSweeney发布第3季第5集制作分镜；作者说明动作与浪漫情节相结合。
+- Action design / study focus: 角色表演、动作与感情戏共同承担叙事。
+- Camera / edit: 原始动态分镜；建议检查关键姿态、画面停留以及动作段向情感段的节奏变化。
+- AI takeaway: 情绪驱动分镜、动作与剧情转换、多阶段叙事。
+- Original motion prompt (untested): Render the supplied licensed animatic with expressive character acting, coherent shot timing, and a natural transition from action to an emotional beat.
+
+### Star Wars Lightsaber Duel Animatic — Charles Navilio
+
+- Category: anime
+- Watch / source: https://vimeo.com/87651637
+- Original / embedded source: https://vimeo.com/87651637
+- Date / provenance: 作者说明Photoshop绘制、After Effects组装，无声音；发布日期未核实。
+- Action design / study focus: 双角色虚构动作的低成本分镜预演。
+- Camera / edit: 无声动态分镜，适合隔离声音影响观察构图、关键姿势与画面时长。
+- AI takeaway: 静态图时间轴、无声节奏测试、分镜转视频。
+- Original motion prompt (untested): Render an original silent rough animatic into a stylized cinematic sequence, preserving key poses, shot durations and screen direction.
+
+核验：已检索公开来源页面与作者说明，未逐帧播放视频；镜头研究方向不等于已确认的镜头事实。X原帖可能受访问限制，保留原链接。模型与工程数据为作者或平台自述，未独立复现。去重覆盖 README、INDEX、best-of 及全部六类文件，不保证所有历史日期文件无重叠。公开观看不代表取得商业使用授权。
+
+- Full batch: [2026-12-30](runs/2026-12-30.md)
+
 ## Added 2026-12-29 — 2 new source-linked references
 
 ### Blue Eye Samurai — Cliff Fight Animatic Pass with Audio
