@@ -1,5 +1,22 @@
 # Game Action References
 
+## Added 2026-12-30 — 1 new source-linked references
+
+### Game Animation Reel — Silina Kannacher
+
+- Category: games
+- Watch / source: https://vimeo.com/924712159
+- Original / embedded source: https://vimeo.com/924712159
+- Date / provenance: 作者作品集，包含玩家、敌人、四足生物动画以及动捕拼接和清理；发布日期未核实。
+- Action design / study focus: 研究人形与四足角色运动及动捕片段衔接。
+- Camera / edit: 作品集格式；建议挑单个完整片段检查动作间过渡和全身轮廓。
+- AI takeaway: 动捕清理、骨骼动画拼接、非人形角色运动。
+- Original motion prompt (untested): Render an original game animation preview with continuous pose transitions, grounded motion and consistent skeletal proportions.
+
+核验：已检索公开来源页面与作者说明，未逐帧播放视频；镜头研究方向不等于已确认的镜头事实。X原帖可能受访问限制，保留原链接。模型与工程数据为作者或平台自述，未独立复现。去重覆盖 README、INDEX、best-of 及全部六类文件，不保证所有历史日期文件无重叠。公开观看不代表取得商业使用授权。
+
+- Full batch: [2026-12-30](runs/2026-12-30.md)
+
 ## Added 2026-12-29 — 1 new source-linked references
 
 ### UE5 Implementation of Melee Combat and Sword Animations — Himanshu Varshney
