@@ -1,5 +1,20 @@
 # Game Action References
 
+## Added 2026-12-31 — 1 new source-linked references
+
+### Unreal Engine 5 Locomotion MetaHuman Knight ver.01 WIP — Volodymyr Petrutsa
+
+- Category: games
+- Watch / source: https://vimeo.com/915216028
+- Original / embedded source: https://vimeo.com/915216028
+- Date / provenance: 作者技术演示；约70个动画，使用并修改动捕数据，战斗动画手工关键帧；上传日期未核实。
+- Action design / study focus: 研究动捕与手工关键帧之间的过渡，以及动画模块复用。
+- Camera / edit: 建议比较不同运动状态下的构图和动作衔接；不是正式游戏成片。
+- AI takeaway: 动画状态机、root motion、姿势连续性与程序化预演。
+- Original Motion Prompt (independent creative suggestion, untested): Render an original character animation reference with stable proportions, coherent state transitions, natural weight shifts and continuous camera framing.
+
+- Full batch: [2026-12-31](runs/2026-12-31.md)
+
 ## Added 2026-12-30 — 1 new source-linked references
 
 ### Game Animation Reel — Silina Kannacher
