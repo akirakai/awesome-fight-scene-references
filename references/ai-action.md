@@ -1,5 +1,53 @@
 # AI Action References
 
+## Added 2026-12-31 — 4 new source-linked references
+
+### Woman Fights Back Against Nighttime Attackers — HappyWan
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/woman-fights-back-on-night-street
+- Original / embedded source: https://x.com/codewithhajra/status/2138500754813935764
+- Date / provenance: EvalCases 2026-12-31 收录，@codewithhajra；HappyWan，未公开提示词。X 直接抓取受限。
+- Action design / study focus: 夜间街景中的女性角色动作表演；研究情绪与运动关系。
+- Camera / edit: 建议观察低照度下的主体分离与镜头方向，未核实具体机位。
+- AI takeaway: 暗光角色一致性、轮廓清晰度、场景连续性。
+- Original Motion Prompt (independent creative suggestion, untested): An original fictional nighttime action scene, readable character silhouettes, consistent wardrobe, coherent street lighting and natural performance timing.
+
+### Sung Jinwoo Fights Thomas Andre in Solo Leveling — Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/sung-jinwoo-fights-thomas-andre
+- Original / embedded source: https://x.com/kylegtech/status/2138289606235984276
+- Date / provenance: EvalCases 2026-12-30 收录；约7分钟；@kylegtech 转述，索引注明原动画作者 @neon_rbx，使用 Higgsfield；非官方同人动画，提示词未公开；X 抓取受限。
+- Action design / study focus: 长篇动漫对决，研究跨镜头动作表演与角色一致性。
+- Camera / edit: 建议按场景切分后检查角色设计、空间方向及剪辑节奏；非单次生成的证明，镜头数未知。
+- AI takeaway: 长片管理、逐镜质检、跨段连续性。
+- Original Motion Prompt (independent creative suggestion, untested): Create an original animated action sequence with stable character designs and consistent spatial direction across shots; maintain coherent pacing through the ending.
+
+### Comedic Fight Around a Red Pickup Truck — Seedance 2.6
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/comedic-fight-around-a-red-pickup-truck
+- Original / embedded source: https://x.com/iam_chonchol/status/2137966488648880453
+- Date / provenance: EvalCases 2026-12-29 收录，@iam_chonchol；Dreamina Canvas / Seedance 2.6；提示词未公开，X 抓取受限。
+- Action design / study focus: 游戏化真人风格动作喜剧，以红色皮卡作为环境互动道具。
+- Camera / edit: 建议检查车身在不同景别中的比例、人物遮挡和空间连续性；未逐帧核实。
+- AI takeaway: 刚性道具、空间锚点、动作喜剧与场景一致性。
+- Original Motion Prompt (independent creative suggestion, untested): A fictional playful action performance around a red pickup truck; keep vehicle geometry, character identities, spatial layout and rhythmic editing consistent.
+
+### Cartoon Tiger Fights a Bear in the Jungle — Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/cartoon-tiger-fights-bear-in-jungle
+- Original / embedded source: https://x.com/migrok293703/status/2137968348940103724
+- Date / provenance: EvalCases 2026-12-29 收录，@migrok293703；手绘风格生成视频，提示词未公开；X 抓取受限。
+- Action design / study focus: 两种非人类卡通角色的幻想动作表现，研究体型差异与夸张运动。
+- Camera / edit: 建议研究全身轮廓、关键姿势和节拍；未核实实际镜头。
+- AI takeaway: 非人形角色、画风稳定、比例及次级运动。
+- Original Motion Prompt (independent creative suggestion, untested): An original hand-drawn-style cartoon animal action performance, distinct character silhouettes, consistent anatomy, expressive poses and coherent visual timing.
+
+- Full batch: [2026-12-31](runs/2026-12-31.md)
+
 ## Added 2026-12-30 — 5 new source-linked references
 
 ### ARENA ZERO 2 — Higgsfield production workflow
