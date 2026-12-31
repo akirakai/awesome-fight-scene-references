@@ -1,5 +1,20 @@
 # Film / TV Action References
 
+## Added 2026-12-31 — 1 new source-linked references
+
+### SNATCHERS — Christopher Pin / Lester Wu
+
+- Category: film-tv
+- Watch / source: https://vimeo.com/1112726652
+- Original / embedded source: https://vimeo.com/1112726652
+- Date / provenance: 独立动作短片原作者页面，Lester Wu 导演兼摄影，Hoon Park 动作编舞，Sam Lim 剪辑；发布日期未核实。
+- Action design / study focus: 戏剧冲突与专业特技表演的结合。
+- Camera / edit: 建议研究场景建立、反应镜头和剪辑节拍；未逐帧核实具体切点。
+- AI takeaway: 人物动机驱动动作、身份锁定、叙事与表演衔接。
+- Original Motion Prompt (independent creative suggestion, untested): Render a fictional cinematic stunt scene with distinct adult characters, coherent screen direction, expressive reactions and consistent lighting.
+
+- Full batch: [2026-12-31](runs/2026-12-31.md)
+
 ## Added 2026-12-29 — 1 new source-linked references
 
 ### The Witcher — Vine FX 2023 Showreel / One-shot Breakdown
