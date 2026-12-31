@@ -1,5 +1,20 @@
 # Stunt & Choreography References
 
+## Added 2026-12-31 — 1 new source-linked references
+
+### Max Laferriere — Stunt Coordinator Reel 2024
+
+- Category: stunt-choreography
+- Watch / source: https://vimeo.com/914491192
+- Original / embedded source: https://vimeo.com/914491192
+- Date / provenance: 专业特技协调员原始2024作品集；作者介绍电影、电视剧、动捕与舞台特技经历。
+- Action design / study focus: 研究不同影视媒介的特技表演与动作调度。
+- Camera / edit: 作品集剪辑；建议选择单场景连续段而非直接混用多个镜头，具体机位未核实。
+- AI takeaway: 真人动作参考、特技反应、跨镜头连续性。
+- Original Motion Prompt (independent creative suggestion, untested): Use a licensed professional stunt reference with original adult characters, preserve performance rhythm and framing, and maintain coherent reactions.
+
+- Full batch: [2026-12-31](runs/2026-12-31.md)
+
 ## Added 2026-12-29 — 1 new source-linked references
 
 ### Fight Scene — Carlota Reverter / Jasmine Santos / Phoebe Towbin
