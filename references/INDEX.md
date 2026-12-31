@@ -1,5 +1,15 @@
 # References Index
 
+## 2026-12-31 — 8 new references
+
+- **film-tv (1):** SNATCHERS — Christopher Pin / Lester Wu.
+- **games (1):** Unreal Engine 5 Locomotion MetaHuman Knight ver.01 WIP — Volodymyr Petrutsa.
+- **anime (1):** Puss in Boots 217 — Fight Scene Animatic.
+- **stunt-choreography (1):** Max Laferriere — Stunt Coordinator Reel 2024.
+- **ai-action (4):** Woman Fights Back Against Nighttime Attackers — HappyWan; Sung Jinwoo Fights Thomas Andre in Solo Leveling — Kling 4.5 Preview; Comedic Fight Around a Red Pickup Truck — Seedance 2.6; Cartoon Tiger Fights a Bear in the Jungle — Kling 4.5 Preview.
+
+Batch: [2026-12-31](runs/2026-12-31.md)
+
 ## 2026-12-30 — 8 new references
 
 - **ai-action (5):** ARENA ZERO 2 — Higgsfield production workflow; Solo Leveling Multi-Model AI Anime Fight Film; Train Carriage Fight with a Fighting Maid — Kling 4.5 Preview; White-Cloaked Knight Faces a Crimson Monster — MAGI-2.5 vs Kling 4.5; The Red Sash — Seedance 2.6 / Kling 4.5 frame-by-frame comparison.
