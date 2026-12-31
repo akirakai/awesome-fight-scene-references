@@ -1,5 +1,20 @@
 # Anime Action References
 
+## Added 2026-12-31 — 1 new source-linked references
+
+### Puss in Boots 217 — Fight Scene Animatic
+
+- Category: anime
+- Watch / source: https://vimeo.com/225207599
+- Original / embedded source: https://vimeo.com/225207599
+- Date / provenance: Trey Buongiorno 原始作品集；Netflix《Puss in Boots》制作分镜；红色方框标注其他人参与修改的画格；上传日期未核实。
+- Action design / study focus: 研究动画动作的关键姿势与表演节拍。
+- Camera / edit: 原始 animatic；建议逐镜标注景别、时长及构图，实际镜头未逐帧核实。
+- AI takeaway: 静态分镜到动态分镜、多人协作标注、风格化人物运动。
+- Original Motion Prompt (independent creative suggestion, untested): Render the supplied licensed animatic in an original animation style, preserving shot durations, key poses, screen direction and visual rhythm.
+
+- Full batch: [2026-12-31](runs/2026-12-31.md)
+
 ## Added 2026-12-30 — 2 new source-linked references
 
 ### The Dragon Prince — DPR_305_sc19-20 Animatic
