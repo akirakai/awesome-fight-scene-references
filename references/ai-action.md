@@ -1,5 +1,42 @@
 # AI Action References
 
+## Added 2027-01-01 — 3 new source-linked references
+
+### Asta Fights Frieren in an Anime Battle — Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/asta-fights-frieren-anime-battle
+- Original / embedded source: https://x.com/iiamjeph/status/2138693939347533828
+- Date / provenance: EvalCases 2026-12-31 收录；@iiamjeph；模型信息为来源自述，提示词未公开。
+- Action design / study focus: 跨作品幻想动漫对决与大型魔法视觉效果。
+- Camera / edit: 建议比较特效前后人物轮廓、画面方向及镜头节拍。
+- AI takeaway: 角色身份区分、魔法特效时序、动漫风格一致性。
+- Original Motion Prompt (independent creative suggestion, untested): Two distinct original fantasy characters, readable silhouettes amid magical light, consistent visual style and coherent editing rhythm.
+
+### Shang-Chi Battles the Hulk with Glowing Energy Effects — Kling 4.5 Preview
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/shang-chi-fights-hulk-with-energy-effects
+- Original / embedded source: https://x.com/Goyart_studio/status/2138244736943018476
+- Date / provenance: EvalCases 2026-12-30 收录；@Goyart_studio；截至2027-01-01页面显示约20.51万浏览；提示词未公开。
+- Action design / study focus: 体型反差与发光环形幻想特效的视觉演出。
+- Camera / edit: 建议观察特效遮挡、构图重心与角色尺度跨镜头一致性。
+- AI takeaway: 多角色比例、环形特效持续性与光照同步。
+- Original Motion Prompt (independent creative suggestion, untested): Two original fictional characters of contrasting scale, stable body proportions and coherent glowing ring effects, readable framing and consistent lighting.
+
+### White-Haired Swordswoman Fights a Demon — Seedance 2.6
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/white-haired-swordswoman-fights-demon
+- Original / embedded source: https://x.com/azed_ai/status/2137912154233987557
+- Date / provenance: EvalCases 2026-12-29 收录；@azed_ai，Dreamina Canvas；提示词未公开。
+- Action design / study focus: 废墟环境中人形角色与火焰幻想生物的视觉对比。
+- Camera / edit: 建议观察暗背景、火光遮挡、角色比例及剪辑节奏。
+- AI takeaway: 动态光照、非人角色形态保持、服装与发型一致性。
+- Original Motion Prompt (independent creative suggestion, untested): An original white-haired fantasy heroine and a fiery mythical creature in a ruined fortress, stable character designs, coherent fire lighting and readable motion silhouettes.
+
+- Full batch: [2027-01-01](runs/2027-01-01.md)
+
 ## Added 2026-12-31 — 4 new source-linked references
 
 ### Woman Fights Back Against Nighttime Attackers — HappyWan
