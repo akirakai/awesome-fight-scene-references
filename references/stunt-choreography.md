@@ -1,5 +1,20 @@
 # Stunt & Choreography References
 
+## Added 2027-01-01 — 1 new source-linked references
+
+### DJI Ronin — Behind the Scenes of a Previs for a Fight Scene
+
+- Category: stunt-choreography
+- Watch / source: https://www.youtube.com/watch?v=My0fctSsNvQ
+- Original / embedded source: https://www.youtube.com/watch?v=My0fctSsNvQ
+- Date / provenance: DJI Ronin 官方频道，2026-09-05 发布；使用 RS 稳定器拍摄动作预演幕后。
+- Action design / study focus: 专业表演与摄影机协调的预演工作方式。
+- Camera / edit: 官方说明强调事先规划运动及跟随主体；建议研究构图、摄影机速度和主体可读性，未核实具体轨迹。
+- AI takeaway: 摄影机独立轨道、预演与实拍对照、稳定跟拍。
+- Original Motion Prompt (independent creative suggestion, untested): Follow the supplied licensed staged previs, preserving camera rhythm, subject framing and spatial continuity, without invented cuts.
+
+- Full batch: [2027-01-01](runs/2027-01-01.md)
+
 ## Added 2026-12-31 — 1 new source-linked references
 
 ### Max Laferriere — Stunt Coordinator Reel 2024
