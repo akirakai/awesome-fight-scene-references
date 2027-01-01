@@ -1,5 +1,20 @@
 # Martial Arts / Performance References
 
+## Added 2027-01-01 — 1 new source-linked references
+
+### 2026 China Wushu Nationals Men's Changquan — Asian Games Qualifiers
+
+- Category: martial-arts
+- Watch / source: https://www.youtube.com/watch?v=0yX6MbFpb0Q
+- Original / embedded source: https://www.youtube.com/watch?v=0yX6MbFpb0Q
+- Date / provenance: WushuPerformance / Dan Río，2026-05-16 发布；昆明全国武术套路锦标赛及亚运会选拔赛，作者提供选手时间索引。
+- Action design / study focus: 单人长拳竞技表演，重点研究身体伸展、腾跃与落地节拍。
+- Camera / edit: 比赛合集，建议从作者标注的55:22冠军杨亚林段落选择连续全身画面；机位未逐帧核实。
+- AI takeaway: 人体重心、自然惯性、脚底接触和单人动作参考。
+- Original Motion Prompt (independent creative suggestion, untested): A staged solo martial arts performance, readable full-body silhouette, grounded landings, natural inertia and continuous motion timing.
+
+- Full batch: [2027-01-01](runs/2027-01-01.md)
+
 ## Added 2026-12-29 — 1 new source-linked references
 
 ### Yu Dihao — Men's Nandao (9.800)
