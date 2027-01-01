@@ -1,5 +1,20 @@
 # Anime Action References
 
+## Added 2027-01-01 — 1 new source-linked references
+
+### Plastic Man Final Fight Animatic — Ali Lavoie
+
+- Category: anime
+- Watch / source: https://vimeo.com/259389741
+- Original / embedded source: https://vimeo.com/259389741
+- Date / provenance: 作者原始动态分镜，根据1995年《Plastic Man》未拍摄剧本片段创作；上传日期未核实。
+- Action design / study focus: 研究弹性幻想角色的视觉表演与文字转分镜。
+- Camera / edit: 建议观察关键画格、镜头时长、构图及节奏；具体切点未核实。
+- AI takeaway: 夸张形变的可控性、角色身份与动态分镜转视频。
+- Original Motion Prompt (independent creative suggestion, untested): Render an original stylized elastic character from a licensed animatic, preserving composition, key silhouettes and editing rhythm.
+
+- Full batch: [2027-01-01](runs/2027-01-01.md)
+
 ## Added 2026-12-31 — 1 new source-linked references
 
 ### Puss in Boots 217 — Fight Scene Animatic
