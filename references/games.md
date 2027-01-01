@@ -1,5 +1,31 @@
 # Game Action References
 
+## Added 2027-01-01 — 2 new source-linked references
+
+### Assassin's Creed Odyssey — Cinematic Reel (Àlex Julià)
+
+- Category: games
+- Watch / source: https://vimeo.com/321436949
+- Original / embedded source: https://vimeo.com/321436949
+- Date / provenance: 原动画师作品集；游戏2018-10-05发行，视频上传日期未核实；作者负责身体、面部及摄影机动画，以动捕为基础。
+- Action design / study focus: 研究人物个性、表情与电影化动作的协调。
+- Camera / edit: 作品集形式；建议比较表情景别与全身景别的切换、摄影机与人物动作的关系。
+- AI takeaway: 动捕增强、表情一致性、独立摄影机控制。
+- Original Motion Prompt (independent creative suggestion, untested): Render a licensed cinematic animation reference with consistent character expression, original pose timing and coherent camera motion.
+
+### Overkill's The Walking Dead — Animation Reel (Ardian Nicolaus Waelan)
+
+- Category: games
+- Watch / source: https://vimeo.com/334713307
+- Original / embedded source: https://vimeo.com/334713307
+- Date / provenance: 游戏动画师原始作品集；上传日期未核实；作者介绍第三人称与第一人称动画时长匹配及状态混合。
+- Action design / study focus: 研究独立运动模块与状态切换，而非实战动作教学。
+- Camera / edit: 作品集形式；建议观察不同动画状态间的时间匹配与轮廓连续性。
+- AI takeaway: 同一时间轴下多视角一致性、动画混合、可复用运动模块。
+- Original Motion Prompt (independent creative suggestion, untested): Keep the original animation timing across camera views, with stable silhouettes, smooth state transitions and coherent spatial layout.
+
+- Full batch: [2027-01-01](runs/2027-01-01.md)
+
 ## Added 2026-12-31 — 1 new source-linked references
 
 ### Unreal Engine 5 Locomotion MetaHuman Knight ver.01 WIP — Volodymyr Petrutsa
