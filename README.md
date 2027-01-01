@@ -1,5 +1,15 @@
 # Awesome Fight Scene References
 
+## 2027-01-01 — 8 new references
+
+- **martial-arts (1):** 2026 China Wushu Nationals Men's Changquan — Asian Games Qualifiers.
+- **games (2):** Assassin's Creed Odyssey — Cinematic Reel (Àlex Julià); Overkill's The Walking Dead — Animation Reel (Ardian Nicolaus Waelan).
+- **anime (1):** Plastic Man Final Fight Animatic — Ali Lavoie.
+- **stunt-choreography (1):** DJI Ronin — Behind the Scenes of a Previs for a Fight Scene.
+- **ai-action (3):** Asta Fights Frieren in an Anime Battle — Kling 4.5 Preview; Shang-Chi Battles the Hulk with Glowing Energy Effects — Kling 4.5 Preview; White-Haired Swordswoman Fights a Demon — Seedance 2.6.
+
+[Full batch — sources, study notes and original motion prompts](references/runs/2027-01-01.md).
+
 ## 2026-12-31 — 8 new references
 
 - **film-tv (1):** SNATCHERS — Christopher Pin / Lester Wu.
