@@ -1,5 +1,31 @@
 # Anime Action References
 
+## Added 2027-01-02 — 2 new source-linked references
+
+### Arcane-inspired Maya Fighting Animation — Ahmad Firdaus
+
+- Category: anime
+- Watch / source: https://80.lv/articles/this-fighting-animation-made-with-maya-is-inspired-by-arcane
+- Original / embedded source: https://www.linkedin.com/posts/sillymagus_hey-everyone-hope-you-guys-are-doing-great-ugcPost-7528348379752542208-op6_/
+- Date / provenance: 80 Level 2026-11-23报道；Ahmad Firdaus个人 Maya 项目，约一个半月业余制作。
+- Action design / study focus: 借鉴 Vi 与 Sevika 的动画表演，强调夸张惯性与角色反应。
+- Camera / edit: 报道确认动态机位、夸张角度和慢动作停顿。
+- AI takeaway: 关键姿态、镜头节拍、受力动画的风格化表现。
+- Original Motion Prompt (independent creative suggestion, untested): Stylized fictional animation with expressive silhouettes, believable inertia, purposeful camera angles and controlled timing.
+
+### Dockside Execution — Falco Blockland
+
+- Category: anime
+- Watch / source: https://www.youtube.com/watch?v=T6g5cueZ8Wc
+- Original / embedded source: https://www.youtube.com/watch?v=T6g5cueZ8Wc
+- Date / provenance: 2025-01-31 作者 YouTube；独立动作动画练习，作者称参考多部动作片。
+- Action design / study focus: 简化角色与场景下的动作编排研究。
+- Camera / edit: 建议研究动作可读性、镜头方向与剪辑节拍；未核实具体切点。
+- AI takeaway: 低模预演、抽离材质后验证动作轮廓。
+- Original Motion Prompt (independent creative suggestion, untested): A stylized low-poly fictional action previs with readable silhouettes, coherent spatial continuity and consistent timing.
+
+- Full batch: [2027-01-02](runs/2027-01-02.md)
+
 ## Added 2027-01-01 — 1 new source-linked references
 
 ### Plastic Man Final Fight Animatic — Ali Lavoie
