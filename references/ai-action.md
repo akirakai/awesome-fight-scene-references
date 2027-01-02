@@ -1,5 +1,42 @@
 # AI Action References
 
+## Added 2027-01-02 — 3 new source-linked references
+
+### Violinist Battles Dark Magic in a Gothic Hall
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/violinist-battles-dark-magic-in-gothic-hall
+- Original / embedded source: https://x.com/nijokestu/status/2139034647891677396
+- Date / provenance: 2027-01-01 EvalCases 收录；@nijokestu，来源称 Kling 4.5 Preview 一次生成45秒，提示词未公开。
+- Action design / study focus: 乐器表演、蒙面角色与魔法视效结合。
+- Camera / edit: 建议研究音乐节拍、光效时序和人物轮廓；具体切点未核实。
+- AI takeaway: 音乐驱动动作叙事、道具连续性、长时间身份稳定。
+- Original Motion Prompt (independent creative suggestion, untested): A fictional gothic animation with a violinist, consistent instrument geometry, rhythmic magical light and readable silhouettes.
+
+### Saitama versus Hulk Anime Fight
+
+- Category: ai-action
+- Watch / source: https://www.evalcases.com/cases/saitama-versus-hulk-anime-fight
+- Original / embedded source: https://x.com/Alessa_110/status/2139104526582026280
+- Date / provenance: 2027-01-01 EvalCases 收录；@Alessa_110；Kling 4.5 Preview 来源自述，提示词未公开。
+- Action design / study focus: 动漫幻想对决与城市至太空的尺度变化。
+- Camera / edit: 来源描述结尾出现太空视角；建议研究景别升级和视觉方向。
+- AI takeaway: 角色比例、跨尺度构图、环境连续性。
+- Original Motion Prompt (independent creative suggestion, untested): Two original fantasy characters, coherent scale changes from city-wide framing to a distant planetary view, consistent silhouettes.
+
+### ROUND ONE — Sadiq Abdulazeez
+
+- Category: ai-action
+- Watch / source: https://contra.com/community/sEXCTJUE-34-second-3-d-anime-fight-short-with
+- Original / embedded source: https://contra.com/community/sEXCTJUE-34-second-3-d-anime-fight-short-with
+- Date / provenance: 作者 Contra 页面标注10月22日（索引指向2026年）；34秒，Blender blockout + AI 动画 + 音效，模型未公布。
+- Action design / study focus: 双人动画，先搭建空间和摄影机，再用AI动画。
+- Camera / edit: 作者确认 Blender 用于动作与运镜预演，后期加入音效；具体镜头待核。
+- AI takeaway: 几何预演转成片、音画对齐、低成本动作规划。
+- Original Motion Prompt (independent creative suggestion, untested): Render a licensed Blender blockout as stylized animation, keeping timing, framing and spatial layout intact.
+
+- Full batch: [2027-01-02](runs/2027-01-02.md)
+
 ## Added 2027-01-01 — 3 new source-linked references
 
 ### Asta Fights Frieren in an Anime Battle — Kling 4.5 Preview
