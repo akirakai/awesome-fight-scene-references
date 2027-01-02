@@ -1,5 +1,20 @@
 # Game Action References
 
+## Added 2027-01-02 — 1 new source-linked references
+
+### Fable — Combat Gameplay (PlayStation)
+
+- Category: games
+- Watch / source: https://www.youtube.com/watch?v=nf08TspeB6U
+- Original / embedded source: https://www.youtube.com/watch?v=nf08TspeB6U
+- Date / provenance: PlayStation 官方2026-08-28发布，游戏演示。
+- Action design / study focus: 游戏近身、远程、魔法视觉表演的组合。
+- Camera / edit: 建议研究不同技能视觉节拍与第三人称构图；未逐帧核实。
+- AI takeaway: 动画状态转换、魔法粒子时序、角色一致性。
+- Original Motion Prompt (independent creative suggestion, untested): A fictional game-style animation with smooth state transitions, consistent character silhouettes and synchronized fantasy effects.
+
+- Full batch: [2027-01-02](runs/2027-01-02.md)
+
 ## Added 2027-01-01 — 2 new source-linked references
 
 ### Assassin's Creed Odyssey — Cinematic Reel (Àlex Julià)
