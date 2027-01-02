@@ -1,5 +1,14 @@
 # References Index
 
+## 2027-01-02 — 7 new references
+
+- **ai-action (3):** Violinist Battles Dark Magic in a Gothic Hall; Saitama versus Hulk Anime Fight; ROUND ONE — Sadiq Abdulazeez.
+- **anime (2):** Arcane-inspired Maya Fighting Animation — Ahmad Firdaus; Dockside Execution — Falco Blockland.
+- **martial-arts (1):** Taolu Routine at India's Senior Nationals.
+- **games (1):** Fable — Combat Gameplay (PlayStation).
+
+[Full batch — sources, study notes and original motion prompts](runs/2027-01-02.md).
+
 ## 2027-01-01 — 8 new references
 
 - **martial-arts (1):** 2026 China Wushu Nationals Men's Changquan — Asian Games Qualifiers.
