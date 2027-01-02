@@ -1,5 +1,20 @@
 # Martial Arts / Performance References
 
+## Added 2027-01-02 — 1 new source-linked references
+
+### Taolu Routine at India's Senior Nationals
+
+- Category: martial-arts
+- Watch / source: https://euwushu.tv/videos/taolu-routine-at-indias-senior-nationals
+- Original / embedded source: https://www.youtube.com/watch?v=hiG6SvLfF4A
+- Date / provenance: EUWUSHU.TV 2026-12-14页面，35秒；第35届印度全国武术锦标赛，原素材来自 Wushu Association of India。
+- Action design / study focus: 套路表演中的姿态与连续转换。
+- Camera / edit: 建议观察完整人体轮廓与地面接触；播放未核实。
+- AI takeaway: 姿态过渡、自然惯性、运动连续性。
+- Original Motion Prompt (independent creative suggestion, untested): A solo staged athletic routine, stable full-body framing, natural weight shifts and grounded motion.
+
+- Full batch: [2027-01-02](runs/2027-01-02.md)
+
 ## Added 2027-01-01 — 1 new source-linked references
 
 ### 2026 China Wushu Nationals Men's Changquan — Asian Games Qualifiers
